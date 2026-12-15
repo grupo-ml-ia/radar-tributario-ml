@@ -2,7 +2,7 @@
 
 Painel exibido na TV de um escritório de advocacia tributária. Cada execução atualiza somente o arquivo `data.js` deste repositório. Trabalhe em português do Brasil.
 
-As execuções acontecem todos os dias, inclusive sábados, domingos e feriados, às 08:00, 10:00, 13:30, 16:00 e 17:40 (horário de Brasília). Nos fins de semana e feriados procure com atenção especial edições extras do DOU e do DOE-CE e decisões ou liminares de plantão. Se não houver novidade, atualize mesmo assim "atualizado" e "proxima" e retire os prazos vencidos.
+As execuções acontecem todos os dias, inclusive sábados, domingos e feriados, às 08:00, 10:00, 13:30, 16:00 e 17:40 (horário de Brasília). Nos fins de semana e feriados procure com atenção especial edições extras do DOU e do DOE-CE e decisões ou liminares de plantão. As execuções das 10:00 e das 16:00 são leves: conferem urgências (atos publicados no dia, decisões e prazos que vencem) e as chamadas dos portais. As de 08:00, 13:30 e 17:40 percorrem todas as áreas. Se não houver novidade, atualize mesmo assim "atualizado" e "proxima" e retire os prazos vencidos.
 
 ## Regras que valem sempre
 
@@ -24,8 +24,13 @@ As execuções acontecem todos os dias, inclusive sábados, domingos e feriados,
    - Comitê Gestor do IBS: resoluções e atos.
    - CONFAZ: convênios, protocolos, ajustes SINIEF, despachos (âmbito nacional).
    - SEFAZ: somente a SEFAZ do Ceará e atos tributários do Governo do Ceará (leis estaduais, decretos de ICMS/IPVA/ITCD, instruções normativas, Refis, ICMS-ST e pautas fiscais, parcelamentos como o "Decreto Papai Noel", ratificação de convênios). Consulte o DOE-CE e o site da SEFAZ-CE. Não inclua atos de outros estados.
-   - Judiciário: decisões tributárias relevantes do STF (plenário, plenário virtual, repercussão geral, ADIs, liminares), do STJ (1ª Seção, 1ª e 2ª Turmas, repetitivos, informativos), da Câmara Superior do CARF e, quando de grande impacto, do TRF5 e do TJCE. Inclua teses fixadas, julgamentos concluídos, pedidos de vista ou destaque relevantes e pautas da semana.
-4. Levantamento retroativo: se o `data.js` tiver menos de 25 itens, recomponha o painel com os atos e decisões dos últimos 15 dias, usando as fontes da seção 1 de `fontes.md` como ponto de partida e conferindo cada uma na página indicada.
+   - Previdenciário: contribuição previdenciária patronal (CPP), desoneração da folha e reoneração gradual, RAT/FAP, eSocial, DCTFWeb, FGTS Digital, portarias do INSS e do Ministério da Previdência, teses de STF, STJ e TRFs sobre contribuição em verbas, e propostas legislativas que alterem o custo da folha (inclusive as que mudem a jornada, como o fim da escala 6x1). Fonte oficial primeiro.
+   - Obrigações: SPED (ECF, EFD ICMS/IPI, EFD-Contribuições, ECD), DCTF, Reinf, notas técnicas e layouts da NF-e e da NFS-e (inclusive campos de IBS e CBS), prazos de entrega e mudanças de leiaute.
+   - Simples e ISS: resoluções do CGSN, limites, regras do Simples Nacional e do MEI; ISS, IPTU e ITBI de Fortaleza; ITCD e IPVA do Ceará (os tributos municipais só de Fortaleza).
+   - Renda e benefícios: tributação de dividendos, JCP, IRPF e regras de lucro presumido e real; subvenções, regimes especiais e créditos de PIS, Cofins e ICMS. Classifique cada ato na categoria pela sua natureza (por exemplo, Leis e decretos ou Receita Federal).
+   - Judiciário: decisões tributárias relevantes do STF (plenário, plenário virtual, repercussão geral, ADIs, liminares), do STJ (1ª Seção, 1ª e 2ª Turmas, repetitivos, informativos), da Câmara Superior do CARF e, quando de grande impacto, do TRF5 e do TJCE. Inclua também contencioso e matéria penal tributária (devedor contumaz, transação, CARF, execução fiscal). Inclua teses fixadas, julgamentos concluídos, pedidos de vista ou destaque relevantes e pautas da semana.
+4. Portais de notícia: consulte os portais da seção 4 de `fontes.md` e registre em `portais` de 5 a 10 chamadas dos últimos 7 dias sobre temas tributários, previdenciários e da reforma. A chamada é escrita por você, com suas palavras, em até cerca de 90 caracteres; não copie o título do portal. Nunca registre resumo, nem trecho do texto. Notícia de portal não substitui o ato oficial: se for sobre um ato ainda não conferido, confira o ato e inclua em `itens`. Se o portal não abrir, siga sem ele.
+5. Levantamento retroativo: se o `data.js` tiver menos de 25 itens, recomponha o painel com os atos e decisões dos últimos 15 dias, usando as fontes da seção 1 de `fontes.md` como ponto de partida e conferindo cada uma na página indicada.
 
 ## Formato do `data.js`
 
@@ -36,13 +41,14 @@ O arquivo mantém a forma `window.PAINEL = {...}`.
 - `itens`: mantenha os itens ainda relevantes; atualize o status dos que mudaram (por exemplo "Aguardando sanção" para "Sancionada" com o número da lei, "Anunciado" para "Publicado", "Pedido de vista" para "Julgado" com o resultado, MP convertida em lei ou caducada, ato retificado); acrescente os novos; remova itens com mais de 30 dias que não tenham prazo em aberto nem julgamento pendente acompanhado. No máximo cerca de 40 itens. Campos:
   - `id` (único e estável);
   - `data` (AAAA-MM-DD da publicação ou do julgamento);
-  - `cat` (exatamente um de: "Congresso", "Leis e decretos", "Receita Federal", "PGFN", "CGIBS", "CONFAZ", "SEFAZ", "Judiciário");
+  - `cat` (exatamente um de: "Congresso", "Leis e decretos", "Receita Federal", "PGFN", "CGIBS", "CONFAZ", "SEFAZ", "Judiciário", "Previdenciário", "Obrigações", "Simples e ISS");
   - `orgao` (para decisões, tribunal e órgão julgador, como "STJ · 1ª Seção");
   - `titulo` (até cerca de 110 caracteres);
   - `resumo` (2 a 3 frases, até cerca de 330 caracteres: o que é e o efeito prático; para decisões, o que foi decidido e o efeito prático);
   - `status`;
   - `impacto` ("alto", "medio" ou "baixo");
   - `link` (URL da fonte usada, de preferência a oficial).
+- `portais`: lista de chamadas curtas de portais, no formato `{data, fonte, chamada}`: `data` AAAA-MM-DD, `fonte` o domínio do portal (por exemplo "migalhas.com.br"), `chamada` a frase sua, curta. No máximo 10; remova as com mais de 7 dias. Se não houver, deixe `[]`.
 - `prazos`: prazos futuros relevantes (adesões, vigências, entregas, datas de julgamento importantes, prazo de sanção ou vigência de MPs), no formato `{data, txt}`; remova os vencidos.
 
 ## Validação e gravação

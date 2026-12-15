@@ -148,3 +148,35 @@ Em toda execução, a atualização lê primeiro as listas completas de atos rec
 Depois disso, faz buscas por órgão (Congresso, Receita, PGFN, CGIBS, CONFAZ, SEFAZ-CE e Judiciário). No Judiciário, usa como pontos de partida as notícias do STF e do STJ, Conjur, Migalhas, JOTA, Velloza em Pauta e Rota da Jurisprudência.
 
 Por fim, confere o número seguinte de cada tipo de ato até não encontrar mais. Os últimos números conhecidos são: EC 143, LC 241, Lei 15.574, MP 1.407, Decreto 13.202, IN RFB 2.355, Resolução do Senado 61, Resolução CGIBS 24 e Ato Conjunto RFB/CGIBS 12.
+
+
+## 4. Fontes adicionais: previdenciário, obrigações, Simples e ISS, portais
+
+Todas públicas. Se um endereço não abrir, procure o equivalente por busca, registre que não abriu e siga. Não invente conteúdo de página que não foi lida.
+
+Previdenciário e trabalhista
+- Ministério da Previdência Social: https://www.gov.br/previdencia
+- INSS: https://www.gov.br/inss
+- eSocial: https://www.gov.br/esocial
+- DCTFWeb, na Receita Federal: https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/declaracoes-e-demonstrativos/dctfweb
+- FGTS Digital, no Ministério do Trabalho e Emprego: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/fgts-digital
+- Tramitação de propostas sobre jornada e custo da folha: buscar na Câmara (https://www.camara.leg.br) e no Senado (https://www25.senado.leg.br)
+
+Obrigações acessórias e documentos fiscais
+- SPED: http://sped.rfb.gov.br
+- Portal Nacional da NF-e (notas técnicas): https://www.nfe.fazenda.gov.br/portal
+- Portal da NFS-e nacional: buscar "NFS-e padrão nacional gov.br"
+
+Simples Nacional e tributos locais
+- Portal do Simples Nacional (CGSN): https://www8.receita.fazenda.gov.br/SimplesNacional
+- Secretaria de Finanças de Fortaleza (ISS, IPTU, ITBI) e Diário Oficial do Município: buscar "Sefin Fortaleza" e "Diário Oficial do Município de Fortaleza"
+- SEFAZ-CE (IPVA, ITCD): https://www.sefaz.ce.gov.br
+
+Portais de notícia (só para as chamadas de `portais`; notícia de portal não vale como ato)
+- reformatributaria.com
+- migalhas.com.br
+- conjur.com.br
+- jota.info
+- fenacon.org.br
+- contabeis.com.br
+- As páginas de notícias listadas nas seções 1 e 2
