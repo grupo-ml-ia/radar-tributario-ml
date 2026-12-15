@@ -1,6 +1,6 @@
 window.PAINEL = {
   "atualizado": "2026-12-15T17:15:00-03:00",
-  "proxima": "2026-12-15T17:47:00-03:00",
+  "proxima": "2026-12-15T17:40:00-03:00",
   "itens": [
     {
       "id": "cgibs-ato-conjunto-12-2026",
