@@ -252,6 +252,14 @@ function recarregar(){
 }
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){ajusta();cabePrazos()});
 window.addEventListener('resize',function(){ajusta();cabePrazos()});
+
+/* Tela cheia: o navegador so permite depois de uma tecla/clique; basta apertar OK uma vez */
+function telaCheia(){
+  var d=document.documentElement,f=d.requestFullscreen||d.webkitRequestFullscreen||d.webkitRequestFullScreen||d.mozRequestFullScreen||d.msRequestFullscreen;
+  var ja=document.fullscreenElement||document.webkitFullscreenElement;
+  if(f&&!ja){try{var r=f.call(d);if(r&&r.catch)r.catch(function(){})}catch(e){}}
+}
+['keydown','click','touchstart'].forEach(function(ev){document.addEventListener(ev,telaCheia,{once:false,passive:true})});
 recarregar();
 setInterval(recarregar,RECARGA_MIN*60000);
 setTimeout(function(){location.reload()},6*3600*1000);
