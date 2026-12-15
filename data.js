@@ -1,0 +1,23 @@
+window.PAINEL = {
+  "atualizado": "2026-12-14T17:52:00-03:00",
+  "proxima": "2026-12-15T06:47:00-03:00",
+  "itens": [
+    {"id":"cgibs-ato-conjunto-12-2026","data":"2026-12-14","cat":"CGIBS","orgao":"RFB + CGIBS","titulo":"Ato Conjunto RFB/CGIBS nº 12/2026 consolida regras de 18 documentos fiscais eletrônicos","resumo":"Reúne num só normativo as regras de emissão, emitentes, procedimentos e eventos (cancelamento, confirmação, ajustes) de 18 DF-e do IBS/CBS, com NF-e, NFC-e, NFS-e e CT-e. Não muda incidência, base ou alíquotas. Uniformiza prazos de cancelamento, que para nove documentos só valem a partir de 1/1/2028.","status":"Publicado","impacto":"alto","link":"https://www.cgibs.gov.br/atos-conjuntos"},
+    {"id":"ec-143-2026","data":"2026-12-13","cat":"Leis e decretos","orgao":"Congresso Nacional","titulo":"Emenda Constitucional 143/2026 (ajuste fiscal) é promulgada e já vigora","resumo":"Publicada no DOU extra de 13/12. Cria gatilhos quando a dívida sobe em relação ao PIB, entre eles teto agregado de 80% para os gastos tributários federais (redução de 20%, sem corte linear por benefício). Dá base constitucional à Cide sobre serviços digitais, mantém o IPI até o Imposto Seletivo, restringe compensar contribuições previdenciárias.","status":"Em vigor","impacto":"alto","link":"https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"},
+    {"id":"res-sf-61-2026","data":"2026-12-11","cat":"Congresso","orgao":"Senado Federal","titulo":"Resolução SF nº 61/2026 fixa a CBS de referência em 10,5% para 2027","resumo":"Publicada no DOU de 11/12 e em vigor. Também fixa redutor de 39,7% sobre a CBS nas compras da administração pública direta, autarquias e fundações (inclusive importações). Em 2027-2028 a CBS-padrão cai 0,1 p.p. para compensar o IBS-teste de 0,1%, ficando em 10,4%.","status":"Em vigor","impacto":"alto","link":"https://legis.senado.leg.br"},
+    {"id":"pl-6155-2026","data":"2026-12-11","cat":"Congresso","orgao":"Câmara dos Deputados","titulo":"PL 6.155/2026 (ajuste fiscal) aprovado: Cide-Digital, CSLL de bancos e IR sobre títulos isentos","resumo":"Câmara concluiu a votação em 11/12 e o texto foi à sanção. Cria a Cide-Digital para grandes plataformas, eleva a CSLL de bancos e passa a tributar em 5% títulos hoje isentos a partir de 1/1/2027; emitidos e integralizados até 31/12/2026 mantêm a isenção. Permite a bancos converter perdas com inadimplência em crédito tributário (adesão até 31/12/2026).","status":"Aguardando sanção","impacto":"alto","link":"https://www.camara.leg.br/noticias"},
+    {"id":"cgibs-ato-conjunto-11-2026","data":"2026-12-11","cat":"CGIBS","orgao":"RFB + CGIBS","titulo":"Ato Conjunto RFB/CGIBS nº 11/2026: valor de mercado de imóveis para o redutor de ajuste","resumo":"Define como estimar e comprovar o valor de mercado de imóvel sem valor de referência no Cadastro Imobiliário Brasileiro em 31/12/2026, para fixar o redutor de ajuste do IBS/CBS. Vale para contribuintes do regime regular; avaliação com data-base até 31/12/2026, preferencialmente pelo método comparativo, com laudo de profissional habilitado.","status":"Em vigor","impacto":"alto","link":"https://www.cgibs.gov.br/atos-conjuntos"},
+    {"id":"in-rfb-2355-2026","data":"2026-12-11","cat":"Receita Federal","orgao":"Receita Federal","titulo":"IN RFB 2.355/2026: créditos de PIS/Cofins poderão quitar a CBS a partir de 2027","resumo":"Altera a IN 2.055/2021 e cria o Pedido de Utilização de Crédito (PUC) no PER/DCOMP para usar saldos de PIS/Cofins contra débitos da CBS, mesmo os não ressarcíveis. Exige crédito válido na extinção das contribuições, escriturado na EFD-Contribuições e ainda não aproveitado. Também ajusta retificação e cancelamento de pedidos.","status":"Em vigor","impacto":"alto","link":"https://normas.receita.fazenda.gov.br/pesquisa"}
+  ],
+  "prazos": [
+    {"data":"2026-12-15","txt":"Fim do prazo de opção das cooperativas (regulamento CBS/IBS)"},
+    {"data":"2026-12-15","txt":"STJ · 2ª Turma retoma AREsp 2.979.334 (IRRF em remessas ao exterior)"},
+    {"data":"2026-12-23","txt":"Adesão ao parcelamento de MT (Conv. ICMS 146)"},
+    {"data":"2026-12-29","txt":"Adesão ao Edital Conjunto PGFN/RFB 4/2026 até 19h"},
+    {"data":"2026-12-30","txt":"Refis 2026 do Ceará: pagamento da 1ª parcela ou cota única"},
+    {"data":"2026-12-31","txt":"Programa Nacional de Conformidade (IBS/CBS): retificar inconsistências"},
+    {"data":"2026-12-31","txt":"Data-base do valor de mercado de imóveis para o redutor de ajuste (AC 11/2026)"},
+    {"data":"2027-01-01","txt":"CBS de referência 10,5% passa a valer"},
+    {"data":"2027-01-07","txt":"Portaria PGFN 3.603 entra em vigor (aprox.)"}
+  ]
+};
