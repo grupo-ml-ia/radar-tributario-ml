@@ -64,12 +64,12 @@ h1,.titulo,.hora,.prazo-d,.marca-nome{font-family:Sora,Inter,sans-serif}
 .sec .titulo{font-size:2.3vh;margin:.7vh 0 .5vh;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .sec .resumo{font-size:1.8vh}
 .rodape{display:flex;align-items:center;gap:.4vw;margin-top:auto;padding-top:1vh;flex:none}
-.chip{font:600 1.7vh Inter,sans-serif;padding:.5vh .7vw;border-radius:.5vh;background:#f1f0ed;border:1px solid var(--linha)}
+.chip{white-space:nowrap;font:600 1.7vh Inter,sans-serif;padding:.5vh .7vw;border-radius:.5vh;background:#f1f0ed;border:1px solid var(--linha)}
 .sec .chip{font-size:1.45vh;padding:.4vh .6vw}
 .chip.alto{background:var(--destaque);border-color:var(--destaque)}
 .chip.medio{background:#dfe9f6;border-color:#dfe9f6}
 .chip.baixo{background:#ececec;border-color:#ececec;color:var(--cinza)}
-.fonte{margin-left:auto;font-size:1.5vh;color:var(--cinza);text-decoration:underline}
+.fonte{margin-left:auto;font-size:1.5vh;color:var(--cinza);text-decoration:underline;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .progresso{display:flex;align-items:center;gap:.8vw;padding:1vh 0;font-size:1.6vh;color:var(--cinza)}
 .trilho{flex:1;height:.5vh;background:var(--linha);border-radius:3px;overflow:hidden}
 .trilho i{display:block;height:100%;width:0;background:var(--azul)}
