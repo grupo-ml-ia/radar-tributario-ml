@@ -1,7 +1,40 @@
 window.PAINEL = {
-  "atualizado": "2026-12-15T17:24:00-03:00",
-  "proxima": "2026-12-15T17:40:00-03:00",
+  "atualizado": "2026-12-15T17:57:00-03:00",
+  "proxima": "2026-12-16T08:00:00-03:00",
   "itens": [
+    {
+      "id": "stj-tema-1412-pis-cofins-bonificacoes",
+      "data": "2026-12-15",
+      "cat": "Judiciário",
+      "orgao": "STJ · 1ª Seção",
+      "titulo": "Tema 1.412: acórdão exclui descontos e bonificações da compra da base do PIS/Cofins do varejista",
+      "resumo": "Acórdão publicado em 15/12 (julgamento em 11/11, unânime). Descontos e bonificações do fornecedor ligados à compra reduzem o custo de aquisição e não entram na base. Bonificação em dinheiro que seja ingresso novo e definitivo continua tributável. Sem modulação.",
+      "status": "Acórdão publicado",
+      "impacto": "alto",
+      "link": "https://rotadajurisprudencia.com.br/2026/12/tema-1-412-stj-publica-acordao-sobre-exclusao-de-descontos-e-bonificacoes-da-base-do-pis-cofins-com-ressalva-para-bonificacoes-em-dinheiro/"
+    },
+    {
+      "id": "stf-rcl-103725-difal-tema-1093",
+      "data": "2026-12-15",
+      "cat": "Judiciário",
+      "orgao": "STF · Min. Luiz Fux",
+      "titulo": "STF: ADI de entidade de classe vale como ação em curso na ressalva da modulação do Tema 1.093 (DIFAL)",
+      "resumo": "Em reclamação contra decisão do TJCE, o STF a julgou procedente e mandou o tribunal decidir de novo, considerando a ADI proposta antes do julgamento do Tema 1.093 como ação em curso. Com isso, a cobrança do DIFAL de 2021 pode ficar fora da modulação.",
+      "status": "Reclamação procedente",
+      "impacto": "alto",
+      "link": "https://rotadajurisprudencia.com.br/2026/12/stf-reconhece-adi-ajuizada-por-entidade-de-classe-como-acao-em-curso-para-fins-da-ressalva-a-modulacao-dos-efeitos-do-tema-1-093-sobre-icms-difal/"
+    },
+    {
+      "id": "cgibs-ato-conjunto-13-2026",
+      "data": "2026-12-15",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 13/2026: valores dos regulamentos da CBS e do IBS serão corrigidos pelo IPCA",
+      "resumo": "Assinado em 14/12 e divulgado em 15/12. Manda atualizar pelo IPCA valores em reais dos regulamentos, como limite de receita do produtor rural, redutores de imóveis e redutor social. Para 2027 vale o IPCA acumulado de fevereiro de 2025 a outubro de 2026. Os valores atualizados sairão nos sites do CGIBS e da Receita.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
+    },
     {
       "id": "cgibs-ato-conjunto-12-2026",
       "data": "2026-12-14",
@@ -12,6 +45,28 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "alto",
       "link": "https://www.cgibs.gov.br/atos-conjuntos"
+    },
+    {
+      "id": "stf-adis-8053-8071-adiamento-cbs",
+      "data": "2026-12-14",
+      "cat": "Judiciário",
+      "orgao": "STF · Min. Dias Toffoli",
+      "titulo": "ADIs 8.053 e 8.071 pedem ao STF o adiamento da cobrança da CBS",
+      "resumo": "Na ADI 8.071, a Confederação Nacional de Serviços pede cautelar para aplicar a noventena a partir da fixação da alíquota de 10,5%, em 11/12, o que empurraria a cobrança para março. A ADI 8.053, de CNA, CNC e CNT, pede o adiamento do início da reforma. Ainda não há decisão sobre a liminar.",
+      "status": "Liminar pendente",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/"
+    },
+    {
+      "id": "rfb-comunicado-cashback-cbs",
+      "data": "2026-12-14",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "Receita orienta concessionárias sobre o desconto de cashback da CBS nas faturas de 2027",
+      "resumo": "Comunicado dirigido a fornecedores de energia, água, esgoto, gás canalizado e telecomunicações domiciliares. O desconto vale para faturas emitidas a partir de 1/1/2027, com base de elegíveis liberada todo mês a partir do dia 20 e consulta por API. Telefonia móvel pré-paga fica de fora.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
     },
     {
       "id": "ec-143-2026",
@@ -69,6 +124,28 @@ window.PAINEL = {
       "link": "https://normas.receita.fazenda.gov.br/pesquisa"
     },
     {
+      "id": "carf-ac-1401-007966-csll-credito-presumido",
+      "data": "2026-12-11",
+      "cat": "Judiciário",
+      "orgao": "CARF · 1ª Seção",
+      "titulo": "CARF mantém CSLL sobre crédito presumido de ICMS por voto de qualidade (Ac. 1401-007.966)",
+      "resumo": "A 1ª Turma da 4ª Câmara entendeu que o crédito presumido setorial do Paraná não cumpre os requisitos de subvenção para investimento do art. 30 da Lei 12.973/2014. Manteve a glosa do saldo negativo de CSLL de 2013 e negou a restituição complementar.",
+      "status": "Julgado",
+      "impacto": "medio",
+      "link": "https://rotadajurisprudencia.com.br/2026/12/por-voto-de-qualidade-carf-mantem-incidencia-da-csll-sobre-creditos-presumidos-de-icms-por-descumprimento-dos-requisitos-legais-das-subvencoes-para-investimento/"
+    },
+    {
+      "id": "stj-pauta-dezembro-horas-extras-bonus",
+      "data": "2026-12-11",
+      "cat": "Judiciário",
+      "orgao": "STJ · 1ª Seção e 2ª Turma",
+      "titulo": "STJ: em pauta contribuição sobre horas extras, IRRF em remessas e bônus de administradores",
+      "resumo": "A 1ª Seção julga em sessão virtual até 16/12 o REsp 2.273.095 (contribuição previdenciária sobre horas extras e adicionais), com dois votos pela tributação. A 2ª Turma pautou para 15/12 o AREsp 2.979.334 (IRRF em remessas ao exterior) e os REsps 2.258.514 e 2.288.778 (dedução de bônus de administradores).",
+      "status": "Pendente",
+      "impacto": "alto",
+      "link": "https://cesconbarrieu.com.br/minuto-tributario-semana-de-7-a-11-de-dezembro-de-2026/"
+    },
+    {
       "id": "stj-tema-1427-odonto-hospitalar",
       "data": "2026-12-10",
       "cat": "Judiciário",
@@ -78,6 +155,61 @@ window.PAINEL = {
       "status": "Tese fixada",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-11/cirurgias-odontologicas-sao-hospitalares-para-fins-de-tributacao-diz-stj/"
+    },
+    {
+      "id": "stf-adi-7775-moratoria-soja-incentivos",
+      "data": "2026-12-10",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário",
+      "titulo": "STF valida lei de Rondônia que condiciona incentivos fiscais à não adesão à Moratória da Soja (ADI 7.775)",
+      "resumo": "Acórdão publicado em 10/12 (julgamento em 12/08). O STF considerou válida a condição, mas fixou que a perda de incentivos só vale depois da anterioridade geral ou nonagesimal, observada a Súmula 544, sobre isenções concedidas com condição onerosa.",
+      "status": "Acórdão publicado",
+      "impacto": "medio",
+      "link": "https://rotadajurisprudencia.com.br/2026/12/adi-7775-stf-valida-lei-de-rondonia-que-condiciona-incentivos-fiscais-a-nao-adesao-a-moratoria-da-soja/"
+    },
+    {
+      "id": "decreto-13200-2026-combustiveis",
+      "data": "2026-12-10",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "Decreto 13.200/2026 prorroga até 31/12 a redução de PIS/Cofins e Cide sobre gasolina e etanol",
+      "resumo": "Estende de 10/10 a 31/12/2026 a redução de PIS/Pasep e Cofins sobre gasolina (exceto de aviação) e etanol hidratado e mantém em zero a Cide sobre a gasolina. Não há previsão para 2027 no texto, de modo que a desoneração termina no fim do ano se não houver novo ato.",
+      "status": "Em vigor",
+      "impacto": "medio",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13200.htm"
+    },
+    {
+      "id": "confaz-despacho-59-2026-ajustes-sinief",
+      "data": "2026-12-10",
+      "cat": "CONFAZ",
+      "orgao": "CONFAZ",
+      "titulo": "Despacho 59/2026 publica os Ajustes SINIEF 41 a 46 (NF-e, NFC-e, NFCom e EFD)",
+      "resumo": "Cria regras para o DANFE simplificado e para corrigir erros apontados na entrega da NF-e. Na NFC-e, o EPEC deixa de valer como contingência em 5/4/2027. Os estados podem dispensar a escrituração da NFCom em casos específicos e prorrogar a EFD de novembro e dezembro para empresas de Tupanciretã (RS).",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-12-10-federal-despacho-confaz-no-59-2026-publicados-ajustes-sinief-com-alteracoes-em-documentos-fiscais-eletronicos-e-na-efd-i"
+    },
+    {
+      "id": "sefaz-ce-in-123-2026-sorvetes",
+      "data": "2026-12-10",
+      "cat": "SEFAZ",
+      "orgao": "SEFAZ-CE",
+      "titulo": "IN SEFAZ-CE 123/2026 inclui novos sorvetes e picolés na pauta fiscal do ICMS-ST",
+      "resumo": "Publicada no DOE de 10/12, acrescenta quatro produtos de uma marca ao anexo da IN 72/2026, com valores de referência para o cálculo do ICMS por substituição tributária. Produz efeitos desde 14/12/2026.",
+      "status": "Em vigor",
+      "impacto": "baixo",
+      "link": "https://substituicaotributaria.com/SST/substituicao-tributaria/noticia/11/12/2026/ce-acrescentou-pauta-fiscal-de-sorvetes-e-picoles"
+    },
+    {
+      "id": "ce-pec-ibs-reparticao-municipios",
+      "data": "2026-12-10",
+      "cat": "SEFAZ",
+      "orgao": "Governo do Ceará · Alece",
+      "titulo": "Ceará: Alece aprova critérios de repasse do IBS aos municípios e recebe PEC da reforma",
+      "resumo": "Em 8/12 a Assembleia aprovou o projeto que define a divisão da cota municipal do IBS e do Imposto Seletivo (80% por população, mais educação e meio ambiente), com efeitos a partir de 2029; o texto foi à sanção. Em 10/12 o governo enviou PEC que adapta a Constituição estadual ao IBS, com votação prevista para 15/12.",
+      "status": "Em tramitação",
+      "impacto": "medio",
+      "link": "https://diariodonordeste.verdesmares.com.br/pontopoder/reforma-tributaria-governo-do-ceara-envia-a-alece-mudancas-nas-regras-de-distribuicao-de-impostos-1.3811004"
     },
     {
       "id": "stj-tema-1362-habilitacao-credito",
@@ -91,37 +223,147 @@ window.PAINEL = {
       "link": "https://www.migalhas.com.br/quentes/470209/irpj-e-csll-incidem-apos-habilitacao-de-credito-tributario-decide-stj"
     },
     {
-      "id": "stj-tema-1412-pis-cofins-bonificacoes",
-      "data": "2026-12-15",
+      "id": "stj-eresp-2134586-pis-cofins-aliquota-zero",
+      "data": "2026-12-09",
       "cat": "Judiciário",
       "orgao": "STJ · 1ª Seção",
-      "titulo": "Tema 1.412: acórdão exclui descontos e bonificações da compra da base do PIS/Cofins do varejista",
-      "resumo": "Acórdão publicado em 15/12 (julgamento em 11/11, unânime). Descontos e bonificações do fornecedor ligados à compra reduzem o custo de aquisição e não entram na base. Bonificação em dinheiro que seja ingresso novo e definitivo continua tributável. Sem modulação.",
-      "status": "Acórdão publicado",
-      "impacto": "alto",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/tema-1-412-stj-publica-acordao-sobre-exclusao-de-descontos-e-bonificacoes-da-base-do-pis-cofins-com-ressalva-para-bonificacoes-em-dinheiro/"
-    },
-    {
-      "id": "stf-rcl-103725-difal-tema-1093",
-      "data": "2026-12-15",
-      "cat": "Judiciário",
-      "orgao": "STF · Min. Luiz Fux",
-      "titulo": "STF: ADI de entidade de classe vale como ação em curso na ressalva da modulação do Tema 1.093 (DIFAL)",
-      "resumo": "Em reclamação contra decisão do TJCE, o STF a julgou procedente e mandou o tribunal decidir de novo, considerando a ADI proposta antes do julgamento do Tema 1.093 como ação em curso. Com isso, a cobrança do DIFAL de 2021 pode ficar fora da modulação.",
-      "status": "Reclamação procedente",
-      "impacto": "alto",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/stf-reconhece-adi-ajuizada-por-entidade-de-classe-como-acao-em-curso-para-fins-da-ressalva-a-modulacao-dos-efeitos-do-tema-1-093-sobre-icms-difal/"
-    },
-    {
-      "id": "carf-ac-1401-007966-csll-credito-presumido",
-      "data": "2026-12-11",
-      "cat": "Judiciário",
-      "orgao": "CARF · 1ª Seção",
-      "titulo": "CARF mantém CSLL sobre crédito presumido de ICMS por voto de qualidade (Ac. 1401-007.966)",
-      "resumo": "A 1ª Turma da 4ª Câmara entendeu que o crédito presumido setorial do Paraná não cumpre os requisitos de subvenção para investimento do art. 30 da Lei 12.973/2014. Manteve a glosa do saldo negativo de CSLL de 2013 e negou a restituição complementar.",
+      "titulo": "STJ nega crédito de PIS/Cofins sobre insumos com alíquota zero (EREsp 2.134.586 e outros)",
+      "resumo": "Por maioria, a Seção decidiu que não há crédito na não cumulatividade para insumos adquiridos com alíquota zero, mesmo com saída tributada, por falta de previsão legal. Alíquota zero não se equipara a isenção para esse fim. A divergência entre as Turmas foi resolvida a favor da Fazenda.",
       "status": "Julgado",
+      "impacto": "alto",
+      "link": "https://rotadajurisprudencia.com.br/2026/12/stj-rejeita-equiparacao-entre-isencao-e-aliquota-zero-para-fins-de-creditamento-de-pis-e-cofins/"
+    },
+    {
+      "id": "stj-resp-2303951-icms-st-selic",
+      "data": "2026-12-09",
+      "cat": "Judiciário",
+      "orgao": "STJ · 2ª Turma",
+      "titulo": "STJ: restituição de ICMS-ST pago a maior é corrigida pela Selic desde cada recolhimento (REsp 2.303.951/SP)",
+      "resumo": "Julgado em 1/12 por unanimidade, com acórdão publicado em 9/12. A Selic incide desde cada pagamento indevido, e não só depois do trânsito em julgado. A aplicação depende de a lei estadual adotar a Selic, sem cumular índices e respeitada a prescrição.",
+      "status": "Acórdão publicado",
       "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/por-voto-de-qualidade-carf-mantem-incidencia-da-csll-sobre-creditos-presumidos-de-icms-por-descumprimento-dos-requisitos-legais-das-subvencoes-para-investimento/"
+      "link": "https://rotadajurisprudencia.com.br/2026/12/stj-decide-que-restituicao-do-icms-st-deve-ser-atualizada-pela-selic-desde-cada-recolhimento-indevido/"
+    },
+    {
+      "id": "confaz-despacho-58-2026-convenios-140-166",
+      "data": "2026-12-09",
+      "cat": "CONFAZ",
+      "orgao": "CONFAZ",
+      "titulo": "Despacho 58/2026 publica os Convênios ICMS 140 a 166, da 203ª reunião ordinária",
+      "resumo": "Reunião realizada em Fortaleza em 4/12. Traz medidas para Tupanciretã (RS), prorrogações de isenções, programa de parcelamento de MT com adesão até 23/12 e substituição tributária de pneumáticos e medicamentos com efeitos em 1/1/2027. A maioria depende de ratificação nacional; nenhum dos convênios noticiados cita o Ceará.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://atlaspublico.com.br/noticias/confaz-publica-27-convenios-de-icms-com-medidas-para-109055"
+    },
+    {
+      "id": "pl-2331-2022-condecine-streaming",
+      "data": "2026-12-09",
+      "cat": "Congresso",
+      "orgao": "Senado Federal",
+      "titulo": "PL 2.331/2022 (Condecine sobre serviços de streaming) é aprovado e segue para sanção",
+      "resumo": "O Senado aprovou o projeto em 9/12 e o enviou à sanção presidencial. O texto trata da cobrança da Condecine sobre plataformas de vídeo sob demanda. Alíquotas e início da cobrança devem ser conferidos no texto sancionado.",
+      "status": "Aguardando sanção",
+      "impacto": "medio",
+      "link": "https://www.showmetech.com.br/o-que-e-cide-digital-big-techs/"
+    },
+    {
+      "id": "pgfn-portaria-3603-2026-atendimento",
+      "data": "2026-12-08",
+      "cat": "PGFN",
+      "orgao": "PGFN",
+      "titulo": "Portaria PGFN/MF 3.603/2026 muda as regras de atendimento ao contribuinte",
+      "resumo": "Altera a Portaria 838/2023. O e-mail institucional passa a servir só para orientação geral, sem valer como requerimento, e os pedidos seguem a ordem de protocolo, salvo prioridades. Atendimento presencial sobre dívida ativa, certidões e protesto exige protocolo com documentos. Vigora 30 dias após a publicação.",
+      "status": "Publicada",
+      "impacto": "baixo",
+      "link": "https://atlaspublico.com.br/noticias/pgfn-altera-portaria-de-atendimento-e-mail-institucional-108953"
+    },
+    {
+      "id": "cgibs-ato-conjunto-10-2026",
+      "data": "2026-12-07",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 10/2026 adia o pagamento de CBS e IBS em remessas internacionais",
+      "resumo": "Na importação pelo Regime de Tributação Simplificada, o recolhimento passa ao 21º dia após o destinatário pagar o tributo aos Correios, na remessa postal, ou após a liberação no Siscomex Remessa, na remessa expressa de courier certificado como OEA.",
+      "status": "Em vigor",
+      "impacto": "medio",
+      "link": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-e-cgibs-postergam-pagamento-de-cbs-e-ibs-na-importacao-de-remessas-internacionais-sob-rts/"
+    },
+    {
+      "id": "ce-decreto-papai-noel-2026",
+      "data": "2026-12-05",
+      "cat": "SEFAZ",
+      "orgao": "Governo do Ceará",
+      "titulo": "Ceará: governador confirma nova edição do Decreto “Papai Noel” para o ICMS do varejo",
+      "resumo": "Em 5/12 o governador disse que editará em breve o decreto que permite ao varejo parcelar o ICMS das vendas de dezembro, tradicionalmente em três parcelas de janeiro a março. Ainda sem número nem data de publicação; em 2025 o decreto saiu em 24/12.",
+      "status": "Anunciado",
+      "impacto": "medio",
+      "link": "https://mais.opovo.com.br/jornal/dom/2026/12/06/elmano-confirma-nova-edicao-do-decreto-papai-noel-em-breve.html"
+    },
+    {
+      "id": "mp-1404-2026-aereas-irrf",
+      "data": "2026-12-04",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "MP 1.404/2026: IRRF de 3% no leasing de aeronaves até 2027 e crédito para as aéreas",
+      "resumo": "Fixa em 3% o IRRF sobre remessas ao exterior por arrendamento de aeronaves e motores por empresas de transporte aéreo regular, para fatos geradores até 31/12/2027, mediante termo de compromisso com a Receita. A parte tributária vale a partir de 1/1/2027. Também autoriza financiamento de capital de giro ao setor.",
+      "status": "Em vigor (MP)",
+      "impacto": "medio",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1404.htm"
+    },
+    {
+      "id": "in-rfb-2352-2026-regimes-especiais",
+      "data": "2026-12-04",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "IN RFB 2.352/2026 unifica os pedidos de habilitação a regimes especiais e benefícios fiscais",
+      "resumo": "Reúne as regras gerais para pedir habilitação, coabilitação, concessão e reconhecimento de regimes especiais, benefícios e créditos financeiros administrados pela Receita. Os pedidos são digitais e a análise pode ser automatizada, por critério de risco. Vale também para regimes que venham a ser criados.",
+      "status": "Em vigor",
+      "impacto": "medio",
+      "link": "https://fenacon.org.br/noticias/instrucao-normativa-reune-regras-para-pedidos-de-beneficios-fiscais-e-regimes-especiais/"
+    },
+    {
+      "id": "portaria-rfb-767-2026-transacao",
+      "data": "2026-12-04",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "Portaria RFB 767/2026 altera a transação no contencioso administrativo fiscal",
+      "resumo": "Muda a Portaria RFB 555/2025. Admite precatórios e direitos creditórios para amortizar a dívida e define faixas: transação individual a partir de R$ 10 milhões, simplificada entre R$ 1 milhão e R$ 10 milhões e só por edital abaixo disso. A proposta suspende o trâmite dos créditos incluídos.",
+      "status": "Em vigor",
+      "impacto": "alto",
+      "link": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/Port.-RFB-no-767-2026.pdf"
+    },
+    {
+      "id": "sc-cosit-226-2026-incorporadora",
+      "data": "2026-12-04",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal · Cosit",
+      "titulo": "SC Cosit 226/2026: incorporadora pode usar crédito judicial da incorporada, se habilitado antes",
+      "resumo": "A Receita entendeu que a sucessão transfere à incorporadora os créditos reconhecidos em ação transitada em julgado da incorporada. Não ter sido parte no processo não impede a restituição ou a compensação, desde que a sucessão seja comprovada e o crédito passe pela habilitação prévia.",
+      "status": "Publicada",
+      "impacto": "medio",
+      "link": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-admite-aproveitamento-de-creditos-tributarios-judiciais-pela-empresa-incorporadora-desde-que-previamente-habilitados/"
+    },
+    {
+      "id": "pgfn-portaria-3546-2026-execucoes-justica-estadual",
+      "data": "2026-12-04",
+      "cat": "PGFN",
+      "orgao": "PGFN",
+      "titulo": "Portaria PGFN/MF 3.546/2026: desistência de 145 mil execuções fiscais na Justiça Estadual",
+      "resumo": "Regula o encerramento de execuções antigas da União que ainda correm na Justiça Estadual por competência delegada, cerca de R$ 135 bilhões. Não há perdão: a cobrança continua por protesto, negativação e negociação. Seguem os processos com garantia útil ou depósito judicial.",
+      "status": "Publicada",
+      "impacto": "medio",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual"
+    },
+    {
+      "id": "stf-adi-7370-refis-i-parcelas-infimas",
+      "data": "2026-12-04",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário virtual",
+      "titulo": "STF julga se parcela ínfima permite excluir contribuinte do Refis I (ADI 7.370)",
+      "resumo": "Sessão virtual de 4 a 15/12. O relator, ministro Cristiano Zanin, votou por validar a exclusão quando as parcelas não amortizam a dívida, com modulação para os reincluídos pela cautelar de 2024, que ficariam condicionados a repactuar as parcelas. O resultado final ainda precisa ser confirmado.",
+      "status": "Em julgamento",
+      "impacto": "medio",
+      "link": "https://velloza.com.br/?p=16333"
     },
     {
       "id": "stf-adi-3973-icms-tarifa-social",
@@ -135,15 +377,92 @@ window.PAINEL = {
       "link": "https://rotadajurisprudencia.com.br/2026/12/stf-declara-inconstitucional-cobranca-de-icms-sobre-subvencao-da-tarifa-social-de-energia/"
     },
     {
-      "id": "stf-adi-7775-moratoria-soja-incentivos",
-      "data": "2026-12-10",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário",
-      "titulo": "STF valida lei de Rondônia que condiciona incentivos fiscais à não adesão à Moratória da Soja (ADI 7.775)",
-      "resumo": "Acórdão publicado em 10/12 (julgamento em 12/08). O STF considerou válida a condição, mas fixou que a perda de incentivos só vale depois da anterioridade geral ou nonagesimal, observada a Súmula 544, sobre isenções concedidas com condição onerosa.",
-      "status": "Acórdão publicado",
+      "id": "decreto-13194-2026-regulamento-cbs",
+      "data": "2026-12-02",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "Decreto 13.194/2026 revisa o Regulamento da CBS (Decreto 12.955/2026)",
+      "resumo": "Publicado em edição extra de 2/12. Ajusta regras de brindes e doações, pagamento antecipado, ordem de extinção de débitos, ressarcimento, serviços financeiros e correção de erros com substituição do documento fiscal. A maior parte vale desde a publicação; trechos da Zona Franca, a partir de 1/1/2027.",
+      "status": "Em vigor",
+      "impacto": "alto",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
+    },
+    {
+      "id": "cgibs-resolucao-23-2026-regulamento-ibs",
+      "data": "2026-12-02",
+      "cat": "CGIBS",
+      "orgao": "CGIBS",
+      "titulo": "Resolução CGIBS nº 23/2026 atualiza o Regulamento do IBS em linha com o decreto da CBS",
+      "resumo": "Altera a Resolução CGIBS 6/2026 e replica, em grande parte, as mudanças do Decreto 13.194. As diferenças estão na Zona Franca de Manaus e nas áreas de livre comércio, na DeRE e nas revogações. Vale desde 2/12, com artigos que só entram em 1/1/2027 e em 1/1/2029.",
+      "status": "Em vigor",
+      "impacto": "alto",
+      "link": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf"
+    },
+    {
+      "id": "cgibs-ato-conjunto-9-2026-pnct-2027",
+      "data": "2026-12-02",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 9/2026 regulamenta o Programa de Conformidade para 2027",
+      "resumo": "Disciplina o Programa Nacional de Conformidade Tributária na transição do IBS e da CBS em 2027, com diretrizes de prevenção de litígios, harmonização de interpretações, autorregularização e assistência ao contribuinte.",
+      "status": "Publicado",
       "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/adi-7775-stf-valida-lei-de-rondonia-que-condiciona-incentivos-fiscais-a-nao-adesao-a-moratoria-da-soja/"
+      "link": "https://cgibs.gov.br/atos-conjuntos"
+    },
+    {
+      "id": "esocial-jornada-6x1-codigos",
+      "data": "2026-12-01",
+      "cat": "Obrigações",
+      "orgao": "eSocial",
+      "titulo": "eSocial: empregadores devem informar as novas jornadas (fim da escala 6x1) até 15 de janeiro",
+      "resumo": "O leiaute do eSocial tem novos códigos de jornada desde 1/12. A mudança deve ser informada para todos os vínculos ativos, com prazo até 15 de janeiro, segundo o portal.",
+      "status": "Prazo em aberto",
+      "impacto": "alto",
+      "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
+    },
+    {
+      "id": "stf-adi-7945-icms-es-produtos-locais",
+      "data": "2026-11-30",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário virtual",
+      "titulo": "STF derruba regras do Espírito Santo que restringiam benefício de ICMS a produtos locais (ADI 7.945)",
+      "resumo": "Por maioria, foram declaradas inconstitucionais as expressões que condicionavam a redução da base do ICMS de massas, pães, biscoitos e carnes à produção ou ao abate no estado. A Constituição veda diferença tributária por procedência, e a convalidação da LC 160/2017 não salvou as regras.",
+      "status": "Julgado",
+      "impacto": "medio",
+      "link": "https://murayama.com.br/2026/12/09/stf-invalida-regras-do-espirito-santo-que-restringiam-beneficios-de-icms-a-produtos-locais/"
+    },
+    {
+      "id": "confaz-despacho-54-2026-convenios-132-139",
+      "data": "2026-11-18",
+      "cat": "CONFAZ",
+      "orgao": "CONFAZ",
+      "titulo": "Convênios ICMS 132 a 139 adaptam benefícios fiscais à reforma e prorrogam isenções",
+      "resumo": "Da 436ª reunião extraordinária (Despacho 54/2026). O Convênio 132 trata das condições de desoneração federal exigidas em 37 convênios a partir de 1/1/2027, e o 133 prorroga até 31/12/2027 26 benefícios, como medicamentos, equipamentos hospitalares, táxi e PCD.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://rotadajurisprudencia.com.br/?p=84608"
+    },
+    {
+      "id": "pgfn-editais-pgdau-6-10-2026",
+      "data": "2026-10-01",
+      "cat": "PGFN",
+      "orgao": "PGFN",
+      "titulo": "Editais PGDAU 6 e 10/2026: transação da dívida ativa com adesão até 29/1/2027",
+      "resumo": "O Edital 10/2026 prorrogou o Edital 6/2026. Há quatro modalidades por adesão: capacidade de pagamento, débitos de difícil recuperação ou irrecuperáveis, pequeno valor e inscrições garantidas por seguro garantia ou carta fiança. A adesão vai até 19h de 29/1/2027.",
+      "status": "Adesão aberta",
+      "impacto": "alto",
+      "link": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026"
+    },
+    {
+      "id": "pgfn-rfb-edital-conjunto-4-2026-irrf-inr",
+      "data": "2026-09-04",
+      "cat": "PGFN",
+      "orgao": "PGFN + RFB",
+      "titulo": "Edital Conjunto PGFN/RFB 4/2026: transação de IRRF de investidor não residente até 29/12",
+      "resumo": "Transação por adesão no contencioso sobre IRRF em ganho de capital e outros rendimentos de investidor não residente. Descontos de 25% a 65% conforme o número de parcelas e uso de prejuízo fiscal para até 30% do saldo. Adesão até 19h de 29/12/2026.",
+      "status": "Adesão aberta",
+      "impacto": "alto",
+      "link": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/09/EDITAL-DE-TRANSACAO-CONJUNTO-PGFN_RFB-No-4_2026.pdf"
     }
   ],
   "prazos": [
@@ -154,6 +473,10 @@ window.PAINEL = {
     {
       "data": "2026-12-15",
       "txt": "STJ · 2ª Turma retoma AREsp 2.979.334 (IRRF em remessas ao exterior)"
+    },
+    {
+      "data": "2026-12-16",
+      "txt": "STJ · 1ª Seção encerra sessão virtual do REsp 2.273.095 (contribuição sobre horas extras)"
     },
     {
       "data": "2026-12-23",
@@ -176,12 +499,79 @@ window.PAINEL = {
       "txt": "Data-base do valor de mercado de imóveis para o redutor de ajuste (AC 11/2026)"
     },
     {
+      "data": "2026-12-31",
+      "txt": "Fim da redução de PIS/Cofins e Cide sobre gasolina e etanol (Decreto 13.200)"
+    },
+    {
       "data": "2027-01-01",
       "txt": "CBS de referência 10,5% passa a valer"
     },
     {
+      "data": "2027-01-01",
+      "txt": "Cashback da CBS: desconto nas faturas de energia, água, gás e telecom"
+    },
+    {
       "data": "2027-01-07",
       "txt": "Portaria PGFN 3.603 entra em vigor (aprox.)"
+    },
+    {
+      "data": "2027-01-11",
+      "txt": "Fim da consulta pública do MPS sobre a nova metodologia do NTEP"
+    },
+    {
+      "data": "2027-01-15",
+      "txt": "eSocial: informar as novas jornadas (fim da escala 6x1)"
+    },
+    {
+      "data": "2027-01-29",
+      "txt": "Adesão aos Editais PGDAU 6 e 10/2026 (transação PGFN) até 19h"
+    }
+  ],
+  "portais": [
+    {
+      "data": "2026-12-15",
+      "fonte": "rotadajurisprudencia.com.br",
+      "chamada": "Valores em reais dos regulamentos do IBS e da CBS passam a ser corrigidos pelo IPCA"
+    },
+    {
+      "data": "2026-12-15",
+      "fonte": "rotadajurisprudencia.com.br",
+      "chamada": "STJ mantém extinção de débito em transação que usou prejuízo fiscal"
+    },
+    {
+      "data": "2026-12-15",
+      "fonte": "rotadajurisprudencia.com.br",
+      "chamada": "Cosit trata de isenções ligadas à Marinha Mercante para empresas do Simples"
+    },
+    {
+      "data": "2026-12-14",
+      "fonte": "conjur.com.br",
+      "chamada": "Ministro Mendonça alerta para onda de processos com a reforma tributária"
+    },
+    {
+      "data": "2026-12-14",
+      "fonte": "conjur.com.br",
+      "chamada": "Setor de serviços vai ao STF para adiar a CBS com base na noventena"
+    },
+    {
+      "data": "2026-12-14",
+      "fonte": "rotadajurisprudencia.com.br",
+      "chamada": "CARF cancela, por maioria, autuação sobre ágio em reorganização societária"
+    },
+    {
+      "data": "2026-12-14",
+      "fonte": "rotadajurisprudencia.com.br",
+      "chamada": "STJ barra uso do valor de mercado das quotas como base do ITCMD em SP"
+    },
+    {
+      "data": "2026-12-11",
+      "fonte": "reformatributaria.com",
+      "chamada": "Pacote fiscal com Cide-Digital, CSLL de bancos e IR sobre LCI e LCA vai à sanção"
+    },
+    {
+      "data": "2026-12-11",
+      "fonte": "gov.br",
+      "chamada": "Receita libera novas APIs da apuração da CBS e fecha o ambiente de testes"
     }
   ]
 };
