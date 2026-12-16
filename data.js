@@ -1,7 +1,40 @@
 window.PAINEL = {
-  "atualizado": "2026-12-15T17:57:00-03:00",
-  "proxima": "2026-12-16T08:00:00-03:00",
+  "atualizado": "2026-12-16T09:27:00-03:00",
+  "proxima": "2026-12-16T10:00:00-03:00",
   "itens": [
+    {
+      "id": "stf-adis-8053-8071-adiamento-cbs",
+      "data": "2026-12-16",
+      "cat": "Judiciário",
+      "orgao": "STF · Min. Dias Toffoli",
+      "titulo": "STF: Toffoli nega liminares que pediam o adiamento da CBS (ADIs 8.053 e 8.071)",
+      "resumo": "Em decisão de 16/12, o relator negou as cautelares das confederações que invocavam a noventena para adiar a reforma. Entendeu que a anterioridade anual já protege o contribuinte e que não há urgência demonstrada. A CBS segue prevista para 1/1/2027. Ele pediu sessão extraordinária do plenário virtual para análise colegiada, ainda sem data.",
+      "status": "Liminar negada",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/"
+    },
+    {
+      "id": "pl-6155-2026",
+      "data": "2026-12-16",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "Lei 15.588/2026 (ajuste fiscal, PL 6.155) sancionada: Cide-Digital, CSLL de bancos e IR de 5% sobre LCI e LCA",
+      "resumo": "Publicada no DOU de 16/12, sem veto indicado no texto do Planalto. Cria a Cide-Digital de 5% para grandes grupos de serviços digitais e fixa a CSLL de bancos em 25%, ambas a partir de abril de 2027. IRRF de 5% sobre LCI, LCA, CRI, CRA e LIG de pessoas físicas desde 1/1/2027; títulos emitidos até 31/12/2026 seguem a regra antiga.",
+      "status": "Sancionada",
+      "impacto": "alto",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+    },
+    {
+      "id": "lei-15588-2026-imposto-seletivo",
+      "data": "2026-12-16",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "Lei 15.588/2026 fixa as alíquotas do Imposto Seletivo para 2027, com início em 2/2/2027",
+      "resumo": "O capítulo do Imposto Seletivo adota implementação gradual, com alíquotas em anexos para bebidas, fumígenos, veículos, aeronaves e embarcações. Caminhões ficam fora e bens minerais têm alíquota zero até 31/12/2027. O governo deve enviar até 31/5/2027 projeto com as alíquotas de 2028.",
+      "status": "Sancionada",
+      "impacto": "alto",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+    },
     {
       "id": "stj-tema-1412-pis-cofins-bonificacoes",
       "data": "2026-12-15",
@@ -36,6 +69,17 @@ window.PAINEL = {
       "link": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
     },
     {
+      "id": "ce-pec-ibs-reparticao-municipios",
+      "data": "2026-12-15",
+      "cat": "SEFAZ",
+      "orgao": "Governo do Ceará · Alece",
+      "titulo": "Ceará: Alece aprova em dois turnos a PEC que adapta a Constituição estadual ao IBS",
+      "resumo": "Aprovada por aclamação em 15/12. Cria capítulo sobre o IBS, prevê que o Estado fixe suas alíquotas e ajusta a repartição com os municípios (25% do IBS estadual, 50% do IPVA). Promulgação ainda não noticiada. O projeto dos critérios de repasse da cota municipal, aprovado em 8/12 e com efeitos a partir de 2029, aguardava sanção.",
+      "status": "Aprovada na Alece",
+      "impacto": "medio",
+      "link": "https://diariodonordeste.verdesmares.com.br/pontopoder/reforma-tributaria-alece-aprova-pec-do-governo-do-ceara-que-muda-regras-de-distribuicao-de-impostos-1.3812038"
+    },
+    {
       "id": "cgibs-ato-conjunto-12-2026",
       "data": "2026-12-14",
       "cat": "CGIBS",
@@ -45,17 +89,6 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "alto",
       "link": "https://www.cgibs.gov.br/atos-conjuntos"
-    },
-    {
-      "id": "stf-adis-8053-8071-adiamento-cbs",
-      "data": "2026-12-14",
-      "cat": "Judiciário",
-      "orgao": "STF · Min. Dias Toffoli",
-      "titulo": "ADIs 8.053 e 8.071 pedem ao STF o adiamento da cobrança da CBS",
-      "resumo": "Na ADI 8.071, a Confederação Nacional de Serviços pede cautelar para aplicar a noventena a partir da fixação da alíquota de 10,5%, em 11/12, o que empurraria a cobrança para março. A ADI 8.053, de CNA, CNC e CNT, pede o adiamento do início da reforma. Ainda não há decisão sobre a liminar.",
-      "status": "Liminar pendente",
-      "impacto": "alto",
-      "link": "https://conjur.com.br/2026-dez-14/acao-no-stf-cita-noventena-e-pede-adiamento-da-cobranca-da-cbs-para-marco/"
     },
     {
       "id": "rfb-comunicado-cashback-cbs",
@@ -80,6 +113,17 @@ window.PAINEL = {
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"
     },
     {
+      "id": "ce-decreto-isencao-icms-leite-2026",
+      "data": "2026-12-12",
+      "cat": "SEFAZ",
+      "orgao": "Governo do Ceará",
+      "titulo": "Ceará renova a isenção de ICMS para derivados de leite fabricados no estado",
+      "resumo": "O governador assinou em 12/12 decreto que renova a isenção para leite em pó, bebidas lácteas, leite condensado, compostos lácteos e outros derivados produzidos no Ceará, voltada a laticínios que compram o leite de produtores cearenses. As notícias não trazem o número do decreto nem o prazo; conferir no DOE.",
+      "status": "Assinado",
+      "impacto": "medio",
+      "link": "https://diariodonordeste.verdesmares.com.br/negocios/agro/governo-do-estado-prorroga-isencao-do-icms-de-derivados-de-leite-produzidos-no-ceara-1.3811622"
+    },
+    {
       "id": "res-sf-61-2026",
       "data": "2026-12-11",
       "cat": "Congresso",
@@ -89,17 +133,6 @@ window.PAINEL = {
       "status": "Em vigor",
       "impacto": "alto",
       "link": "https://legis.senado.leg.br"
-    },
-    {
-      "id": "pl-6155-2026",
-      "data": "2026-12-11",
-      "cat": "Congresso",
-      "orgao": "Câmara dos Deputados",
-      "titulo": "PL 6.155/2026 (ajuste fiscal) aprovado: Cide-Digital, CSLL de bancos e IR sobre títulos isentos",
-      "resumo": "Câmara concluiu a votação em 11/12 e o texto foi à sanção. Cria a Cide-Digital para grandes plataformas, eleva a CSLL de bancos e passa a tributar em 5% títulos hoje isentos a partir de 1/1/2027; emitidos e integralizados até 31/12/2026 mantêm a isenção. Permite a bancos converter perdas com inadimplência em crédito tributário (adesão até 31/12/2026).",
-      "status": "Aguardando sanção",
-      "impacto": "alto",
-      "link": "https://www.camara.leg.br/noticias"
     },
     {
       "id": "cgibs-ato-conjunto-11-2026",
@@ -190,28 +223,6 @@ window.PAINEL = {
       "link": "https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-12-10-federal-despacho-confaz-no-59-2026-publicados-ajustes-sinief-com-alteracoes-em-documentos-fiscais-eletronicos-e-na-efd-i"
     },
     {
-      "id": "sefaz-ce-in-123-2026-sorvetes",
-      "data": "2026-12-10",
-      "cat": "SEFAZ",
-      "orgao": "SEFAZ-CE",
-      "titulo": "IN SEFAZ-CE 123/2026 inclui novos sorvetes e picolés na pauta fiscal do ICMS-ST",
-      "resumo": "Publicada no DOE de 10/12, acrescenta quatro produtos de uma marca ao anexo da IN 72/2026, com valores de referência para o cálculo do ICMS por substituição tributária. Produz efeitos desde 14/12/2026.",
-      "status": "Em vigor",
-      "impacto": "baixo",
-      "link": "https://substituicaotributaria.com/SST/substituicao-tributaria/noticia/11/12/2026/ce-acrescentou-pauta-fiscal-de-sorvetes-e-picoles"
-    },
-    {
-      "id": "ce-pec-ibs-reparticao-municipios",
-      "data": "2026-12-10",
-      "cat": "SEFAZ",
-      "orgao": "Governo do Ceará · Alece",
-      "titulo": "Ceará: Alece aprova critérios de repasse do IBS aos municípios e recebe PEC da reforma",
-      "resumo": "Em 8/12 a Assembleia aprovou o projeto que define a divisão da cota municipal do IBS e do Imposto Seletivo (80% por população, mais educação e meio ambiente), com efeitos a partir de 2029; o texto foi à sanção. Em 10/12 o governo enviou PEC que adapta a Constituição estadual ao IBS, com votação prevista para 15/12.",
-      "status": "Em tramitação",
-      "impacto": "medio",
-      "link": "https://diariodonordeste.verdesmares.com.br/pontopoder/reforma-tributaria-governo-do-ceara-envia-a-alece-mudancas-nas-regras-de-distribuicao-de-impostos-1.3811004"
-    },
-    {
       "id": "stj-tema-1362-habilitacao-credito",
       "data": "2026-12-09",
       "cat": "Judiciário",
@@ -265,17 +276,6 @@ window.PAINEL = {
       "status": "Aguardando sanção",
       "impacto": "medio",
       "link": "https://www.showmetech.com.br/o-que-e-cide-digital-big-techs/"
-    },
-    {
-      "id": "pgfn-portaria-3603-2026-atendimento",
-      "data": "2026-12-08",
-      "cat": "PGFN",
-      "orgao": "PGFN",
-      "titulo": "Portaria PGFN/MF 3.603/2026 muda as regras de atendimento ao contribuinte",
-      "resumo": "Altera a Portaria 838/2023. O e-mail institucional passa a servir só para orientação geral, sem valer como requerimento, e os pedidos seguem a ordem de protocolo, salvo prioridades. Atendimento presencial sobre dívida ativa, certidões e protesto exige protocolo com documentos. Vigora 30 dias após a publicação.",
-      "status": "Publicada",
-      "impacto": "baixo",
-      "link": "https://atlaspublico.com.br/noticias/pgfn-altera-portaria-de-atendimento-e-mail-institucional-108953"
     },
     {
       "id": "cgibs-ato-conjunto-10-2026",
@@ -359,11 +359,22 @@ window.PAINEL = {
       "data": "2026-12-04",
       "cat": "Judiciário",
       "orgao": "STF · Plenário virtual",
-      "titulo": "STF julga se parcela ínfima permite excluir contribuinte do Refis I (ADI 7.370)",
-      "resumo": "Sessão virtual de 4 a 15/12. O relator, ministro Cristiano Zanin, votou por validar a exclusão quando as parcelas não amortizam a dívida, com modulação para os reincluídos pela cautelar de 2024, que ficariam condicionados a repactuar as parcelas. O resultado final ainda precisa ser confirmado.",
-      "status": "Em julgamento",
+      "titulo": "STF: pedido de vista suspende de novo o julgamento da exclusão do Refis I por parcela ínfima (ADI 7.370)",
+      "resumo": "Zanin (relator) e Gilmar Mendes votaram por validar a exclusão quando as parcelas não amortizam a dívida, com repactuação para os reincluídos. André Mendonça divergiu, para proibir a exclusão. Nunes Marques pediu vista em 4/12. A liminar que mantém os contribuintes no programa segue valendo até o julgamento do mérito.",
+      "status": "Pedido de vista",
       "impacto": "medio",
-      "link": "https://velloza.com.br/?p=16333"
+      "link": "https://conjur.com.br/2026-dez-04/stf-suspende-novamente-analise-sobre-exclusao-do-refis-em-casos-de-parcelas-infimas/"
+    },
+    {
+      "id": "stj-tema-1415-transmissoras-presuncao",
+      "data": "2026-12-03",
+      "cat": "Judiciário",
+      "orgao": "STJ · 1ª Seção",
+      "titulo": "STJ (Tema 1.415): obras de transmissoras de energia não usam o coeficiente de 32% no IRPJ e na CSLL",
+      "resumo": "Em repetitivo julgado em 3/12, por maioria, a Seção decidiu que obras de construção, reforma e melhoria da infraestrutura das concessionárias de transmissão são acessórias à atividade e seguem os coeficientes de presunção da transmissão. Afasta o entendimento da Receita em soluções de consulta. Sem notícia de modulação.",
+      "status": "Tese fixada",
+      "impacto": "medio",
+      "link": "https://rotadajurisprudencia.com.br/2026/12/stj-julga-tema-1-415-e-afasta-coeficiente-de-32-de-irpj-e-csll-sobre-obras-realizadas-por-transmissoras-de-energia-eletrica/"
     },
     {
       "id": "stf-adi-3973-icms-tarifa-social",
@@ -421,26 +432,15 @@ window.PAINEL = {
       "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
     },
     {
-      "id": "stf-adi-7945-icms-es-produtos-locais",
-      "data": "2026-11-30",
+      "id": "stf-re-1538549-cofins-importacao-noventena",
+      "data": "2026-12-01",
       "cat": "Judiciário",
-      "orgao": "STF · Plenário virtual",
-      "titulo": "STF derruba regras do Espírito Santo que restringiam benefício de ICMS a produtos locais (ADI 7.945)",
-      "resumo": "Por maioria, foram declaradas inconstitucionais as expressões que condicionavam a redução da base do ICMS de massas, pães, biscoitos e carnes à produção ou ao abate no estado. A Constituição veda diferença tributária por procedência, e a convalidação da LC 160/2017 não salvou as regras.",
-      "status": "Julgado",
+      "orgao": "STF · Plenário",
+      "titulo": "STF reconhece repercussão geral sobre a volta do adicional de 1% da Cofins-Importação (RE 1.538.549)",
+      "resumo": "Por unanimidade, o Plenário vai decidir se a retomada do adicional, após a perda de eficácia das MPs 774 e 794 de 2017, devia respeitar a noventena. O mérito não foi julgado e não há data. O resultado afeta a cobrança do período discutido e pedidos de restituição de importadores.",
+      "status": "Repercussão geral reconhecida",
       "impacto": "medio",
-      "link": "https://murayama.com.br/2026/12/09/stf-invalida-regras-do-espirito-santo-que-restringiam-beneficios-de-icms-a-produtos-locais/"
-    },
-    {
-      "id": "confaz-despacho-54-2026-convenios-132-139",
-      "data": "2026-11-18",
-      "cat": "CONFAZ",
-      "orgao": "CONFAZ",
-      "titulo": "Convênios ICMS 132 a 139 adaptam benefícios fiscais à reforma e prorrogam isenções",
-      "resumo": "Da 436ª reunião extraordinária (Despacho 54/2026). O Convênio 132 trata das condições de desoneração federal exigidas em 37 convênios a partir de 1/1/2027, e o 133 prorroga até 31/12/2027 26 benefícios, como medicamentos, equipamentos hospitalares, táxi e PCD.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/?p=84608"
+      "link": "https://rotadajurisprudencia.com.br/2026/12/stf-reconhece-repercussao-geral-sobre-restabelecimento-da-cobranca-do-adicional-de-1-da-cofins-importacao-e-aplicacao-da-noventena/"
     },
     {
       "id": "pgfn-editais-pgdau-6-10-2026",
@@ -467,16 +467,16 @@ window.PAINEL = {
   ],
   "prazos": [
     {
-      "data": "2026-12-15",
-      "txt": "Fim do prazo de opção das cooperativas (regulamento CBS/IBS)"
-    },
-    {
-      "data": "2026-12-15",
-      "txt": "STJ · 2ª Turma retoma AREsp 2.979.334 (IRRF em remessas ao exterior)"
-    },
-    {
       "data": "2026-12-16",
       "txt": "STJ · 1ª Seção encerra sessão virtual do REsp 2.273.095 (contribuição sobre horas extras)"
+    },
+    {
+      "data": "2026-12-18",
+      "txt": "DCTFWeb anual do 13º salário e recolhimento previdenciário do 13º"
+    },
+    {
+      "data": "2026-12-20",
+      "txt": "Simples Nacional 2027: cancelar pedido de opção e revisar receitas no PGDAS-D"
     },
     {
       "data": "2026-12-23",
@@ -503,12 +503,20 @@ window.PAINEL = {
       "txt": "Fim da redução de PIS/Cofins e Cide sobre gasolina e etanol (Decreto 13.200)"
     },
     {
+      "data": "2026-12-31",
+      "txt": "Bancos: opção pelo crédito de perdas com inadimplência (Lei 15.588)"
+    },
+    {
       "data": "2027-01-01",
       "txt": "CBS de referência 10,5% passa a valer"
     },
     {
       "data": "2027-01-01",
       "txt": "Cashback da CBS: desconto nas faturas de energia, água, gás e telecom"
+    },
+    {
+      "data": "2027-01-01",
+      "txt": "IRRF de 5% sobre LCI, LCA, CRI, CRA e LIG emitidos a partir desta data (Lei 15.588)"
     },
     {
       "data": "2027-01-07",
@@ -525,13 +533,41 @@ window.PAINEL = {
     {
       "data": "2027-01-29",
       "txt": "Adesão aos Editais PGDAU 6 e 10/2026 (transação PGFN) até 19h"
+    },
+    {
+      "data": "2027-02-02",
+      "txt": "Imposto Seletivo passa a valer (Lei 15.588)"
+    },
+    {
+      "data": "2027-04-01",
+      "txt": "Cide-Digital e CSLL de 25% para bancos passam a valer (Lei 15.588)"
     }
   ],
   "portais": [
     {
+      "data": "2026-12-16",
+      "fonte": "conjur.com.br",
+      "chamada": "Toffoli rejeita adiar a reforma e quer o caso no plenário virtual do STF"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "atlaspublico.com.br",
+      "chamada": "Receita reafirma presunção de 8% e 12% para serviços hospitalares de sociedade empresária"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "atlaspublico.com.br",
+      "chamada": "Solução de consulta detalha períodos, CNAEs e Cadastur exigidos para o Perse"
+    },
+    {
+      "data": "2026-12-15",
+      "fonte": "diariodonordeste.verdesmares.com.br",
+      "chamada": "Assembleia do Ceará aprova PEC que leva o IBS à Constituição estadual"
+    },
+    {
       "data": "2026-12-15",
       "fonte": "rotadajurisprudencia.com.br",
-      "chamada": "Valores em reais dos regulamentos do IBS e da CBS passam a ser corrigidos pelo IPCA"
+      "chamada": "STJ mantém IRPJ e CSLL sobre benefícios de ICMS após a Lei 14.789/2023"
     },
     {
       "data": "2026-12-15",
@@ -545,33 +581,18 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-14",
+      "fonte": "mais.opovo.com.br",
+      "chamada": "Governo do Ceará renova isenção de ICMS para a cadeia do leite"
+    },
+    {
+      "data": "2026-12-14",
       "fonte": "conjur.com.br",
       "chamada": "Ministro Mendonça alerta para onda de processos com a reforma tributária"
     },
     {
       "data": "2026-12-14",
-      "fonte": "conjur.com.br",
-      "chamada": "Setor de serviços vai ao STF para adiar a CBS com base na noventena"
-    },
-    {
-      "data": "2026-12-14",
       "fonte": "rotadajurisprudencia.com.br",
       "chamada": "CARF cancela, por maioria, autuação sobre ágio em reorganização societária"
-    },
-    {
-      "data": "2026-12-14",
-      "fonte": "rotadajurisprudencia.com.br",
-      "chamada": "STJ barra uso do valor de mercado das quotas como base do ITCMD em SP"
-    },
-    {
-      "data": "2026-12-11",
-      "fonte": "reformatributaria.com",
-      "chamada": "Pacote fiscal com Cide-Digital, CSLL de bancos e IR sobre LCI e LCA vai à sanção"
-    },
-    {
-      "data": "2026-12-11",
-      "fonte": "gov.br",
-      "chamada": "Receita libera novas APIs da apuração da CBS e fecha o ambiente de testes"
     }
   ]
 };
