@@ -1,5 +1,5 @@
 window.PAINEL = {
-  "atualizado": "2026-12-16T10:09:00-03:00",
+  "atualizado": "2026-12-16T10:21:00-03:00",
   "proxima": "2026-12-16T13:30:00-03:00",
   "itens": [
     {
@@ -45,6 +45,17 @@ window.PAINEL = {
       "status": "Comunicado",
       "impacto": "baixo",
       "link": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/"
+    },
+    {
+      "id": "cgibs-ato-conjunto-14-2026",
+      "data": "2026-12-16",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 14/2026: margens presumidas na importação de serviços financeiros",
+      "resumo": "Assinado em 14/12 e divulgado no site do CGIBS em 16/12. Fixa a margem presumida sobre a receita do fornecedor no exterior, base da CBS e do IBS: 15% em crédito e títulos, 65% em arrendamento financeiro, 40% em securitização e faturização, 42% em seguros, 21% em previdência privada e 37% em capitalização. Vale desde 1/1/2027.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf"
     },
     {
       "id": "stj-tema-1412-pis-cofins-bonificacoes",
@@ -117,9 +128,9 @@ window.PAINEL = {
       "data": "2026-12-15",
       "cat": "Previdenciário",
       "orgao": "STF · Plenário virtual",
-      "titulo": "STF forma maioria para manter o início da transição da jornada 6x1 em 16/12 (EC 141/2026)",
-      "resumo": "Nas ações de confederações empresariais, o relator, Flávio Dino, rejeitou adiar o prazo de adaptação e foi acompanhado pela maioria até a noite de 15/12; o placar final ainda não foi conferido. A transição começa em 16/12, com 42 horas semanais e dois dias de descanso, e há 90 dias para renegociar acordos coletivos. Afeta o custo da folha.",
-      "status": "Maioria formada",
+      "titulo": "STF mantém o início da transição da jornada 6x1 em 16/12, por 7 votos a 3 (EC 141/2026)",
+      "resumo": "O plenário virtual encerrou em 15/12 o julgamento das ações de confederações empresariais e seguiu o relator, Flávio Dino, que rejeitou adiar a adaptação e fixou parâmetros de transição. Desde 16/12 valem 42 horas semanais e dois dias de descanso, e há 90 dias para renegociar acordos coletivos. Afeta o custo da folha.",
+      "status": "Julgado",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-15/embarg-stf-forma-maioria-para-manter-cronograma-que-reduz-jornada-6x1/"
     },
@@ -133,6 +144,28 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "baixo",
       "link": "https://atlaspublico.com.br/noticias/confaz-publica-cinco-protocolos-de-icms-sobre-racoes-e-111164"
+    },
+    {
+      "id": "cgibs-ato-conjunto-15-2026",
+      "data": "2026-12-15",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 15/2026: prazo maior para pagar CBS e IBS de janeiro a outubro de 2027",
+      "resumo": "Saiu em edição extra do DOU de 15/12. O saldo definitivo vence no último dia útil do 2º mês seguinte (apurações até maio) ou no dia 15 do 2º mês (junho a outubro); o IBS de janeiro a março vence no fim de abril. No mês seguinte à apuração paga-se um valor estimado, dispensado para quem quitar tudo nessa data. Não vale para importação de bens.",
+      "status": "Em vigor",
+      "impacto": "alto",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
+    },
+    {
+      "id": "pl-5742-2026-copa-feminina-isencoes",
+      "data": "2026-12-15",
+      "cat": "Congresso",
+      "orgao": "Senado Federal",
+      "titulo": "PL 5.742/2026: Senado aprova isenções federais para a Copa do Mundo Feminina de 2027 e texto vai à sanção",
+      "resumo": "Aprovado no Plenário em 15/12. Dispensa IR, IOF, IPI, CSLL, PIS/Cofins e contribuições previdenciárias e de intervenção para a Fifa, subsidiárias, confederações e prestadores de serviços do evento, e isenta a importação de bens destinados à competição. A renúncia estimada pelo governo é de R$ 123,97 milhões entre 2026 e 2028.",
+      "status": "Aguardando sanção",
+      "impacto": "baixo",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-isencoes-tributarias-para-copa-feminina-de-futebol-de-2027"
     },
     {
       "id": "cgibs-ato-conjunto-12-2026",
@@ -278,17 +311,6 @@ window.PAINEL = {
       "link": "https://rotadajurisprudencia.com.br/2026/12/stj-rejeita-equiparacao-entre-isencao-e-aliquota-zero-para-fins-de-creditamento-de-pis-e-cofins/"
     },
     {
-      "id": "stj-resp-2303951-icms-st-selic",
-      "data": "2026-12-09",
-      "cat": "Judiciário",
-      "orgao": "STJ · 2ª Turma",
-      "titulo": "STJ: restituição de ICMS-ST pago a maior é corrigida pela Selic desde cada recolhimento (REsp 2.303.951/SP)",
-      "resumo": "Julgado em 1/12 por unanimidade, com acórdão publicado em 9/12. A Selic incide desde cada pagamento indevido, e não só depois do trânsito em julgado. A aplicação depende de a lei estadual adotar a Selic, sem cumular índices e respeitada a prescrição.",
-      "status": "Acórdão publicado",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/stj-decide-que-restituicao-do-icms-st-deve-ser-atualizada-pela-selic-desde-cada-recolhimento-indevido/"
-    },
-    {
       "id": "confaz-despacho-58-2026-convenios-140-166",
       "data": "2026-12-09",
       "cat": "CONFAZ",
@@ -366,17 +388,6 @@ window.PAINEL = {
       "link": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/Port.-RFB-no-767-2026.pdf"
     },
     {
-      "id": "pgfn-portaria-3546-2026-execucoes-justica-estadual",
-      "data": "2026-12-04",
-      "cat": "PGFN",
-      "orgao": "PGFN",
-      "titulo": "Portaria PGFN/MF 3.546/2026: desistência de 145 mil execuções fiscais na Justiça Estadual",
-      "resumo": "Regula o encerramento de execuções antigas da União que ainda correm na Justiça Estadual por competência delegada, cerca de R$ 135 bilhões. Não há perdão: a cobrança continua por protesto, negativação e negociação. Seguem os processos com garantia útil ou depósito judicial.",
-      "status": "Publicada",
-      "impacto": "medio",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual"
-    },
-    {
       "id": "stf-adi-7370-refis-i-parcelas-infimas",
       "data": "2026-12-04",
       "cat": "Judiciário",
@@ -386,17 +397,6 @@ window.PAINEL = {
       "status": "Pedido de vista",
       "impacto": "medio",
       "link": "https://conjur.com.br/2026-dez-04/stf-suspende-novamente-analise-sobre-exclusao-do-refis-em-casos-de-parcelas-infimas/"
-    },
-    {
-      "id": "stj-tema-1415-transmissoras-presuncao",
-      "data": "2026-12-03",
-      "cat": "Judiciário",
-      "orgao": "STJ · 1ª Seção",
-      "titulo": "STJ (Tema 1.415): obras de transmissoras de energia não usam o coeficiente de 32% no IRPJ e na CSLL",
-      "resumo": "Em repetitivo julgado em 3/12, por maioria, a Seção decidiu que obras de construção, reforma e melhoria da infraestrutura das concessionárias de transmissão são acessórias à atividade e seguem os coeficientes de presunção da transmissão. Afasta o entendimento da Receita em soluções de consulta. Sem notícia de modulação.",
-      "status": "Tese fixada",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/stj-julga-tema-1-415-e-afasta-coeficiente-de-32-de-irpj-e-csll-sobre-obras-realizadas-por-transmissoras-de-energia-eletrica/"
     },
     {
       "id": "decreto-13194-2026-regulamento-cbs",
@@ -543,6 +543,10 @@ window.PAINEL = {
       "txt": "Imposto Seletivo passa a valer (Lei 15.588)"
     },
     {
+      "data": "2027-02-26",
+      "txt": "CBS de janeiro: valor estimado até o último dia útil de fevereiro (AC 15/2026)"
+    },
+    {
       "data": "2027-04-01",
       "txt": "Cide-Digital e CSLL de 25% para bancos passam a valer (Lei 15.588)"
     }
@@ -569,6 +573,11 @@ window.PAINEL = {
       "chamada": "Juíza estende imunidade de ITBI a todo o capital integralizado em imóveis"
     },
     {
+      "data": "2026-12-16",
+      "fonte": "fenacon.org.br",
+      "chamada": "Receita publica a documentação da nova API do PGDAS-D, que estreia em fevereiro"
+    },
+    {
       "data": "2026-12-15",
       "fonte": "diariodonordeste.verdesmares.com.br",
       "chamada": "Assembleia do Ceará aprova PEC que leva o IBS à Constituição estadual"
@@ -585,18 +594,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-15",
-      "fonte": "rotadajurisprudencia.com.br",
-      "chamada": "Cosit trata de isenções ligadas à Marinha Mercante para empresas do Simples"
+      "fonte": "reformatributaria.com",
+      "chamada": "Projeto que tira IBS e CBS da base de outros tributos deve ficar para 2027"
     },
     {
       "data": "2026-12-15",
       "fonte": "migalhas.com.br",
       "chamada": "STJ aceita dedução de remuneração variável de administradores no IRPJ"
-    },
-    {
-      "data": "2026-12-15",
-      "fonte": "atlaspublico.com.br",
-      "chamada": "Americanas fecha transação com a Receita para reestruturar R$ 7,5 bilhões em tributos"
     }
   ]
 };
