@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-16T10:23:00-03:00",
-  "proxima": "2026-12-16T13:30:00-03:00",
+  "atualizado": "2026-12-16T13:37:00-03:00",
+  "proxima": "2026-12-16T16:00:00-03:00",
   "itens": [
     {
       "id": "stf-adis-8053-8071-adiamento-cbs",
@@ -34,6 +34,17 @@ window.PAINEL = {
       "status": "Sancionada",
       "impacto": "alto",
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+    },
+    {
+      "id": "adi-rfb-10-2026-simples-credito-presumido-cbs",
+      "data": "2026-12-16",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "ADI RFB 10/2026: optante do Simples no regime regular da CBS tem crédito presumido sobre estoques",
+      "resumo": "Publicado no DOU de 16/12, o ato reconhece que a empresa do Simples que optar por recolher a CBS pelo regime regular pode tomar o crédito presumido sobre o estoque existente em 1/1/2027. Pela LC 214, o crédito é de 9,25% nas compras internas, deve ser apropriado até 30/6/2027 e usado em 12 parcelas, só para abater a CBS.",
+      "status": "Publicado",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/"
     },
     {
       "id": "dere-fechamento-mensal-ajuste-temporario",
@@ -133,17 +144,6 @@ window.PAINEL = {
       "status": "Julgado",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-15/embarg-stf-forma-maioria-para-manter-cronograma-que-reduz-jornada-6x1/"
-    },
-    {
-      "id": "confaz-despacho-60-2026-protocolos-157-161",
-      "data": "2026-12-15",
-      "cat": "CONFAZ",
-      "orgao": "CONFAZ",
-      "titulo": "Despacho 60/2026 publica os Protocolos ICMS 157 a 161, sobre rações e tintas",
-      "resumo": "Publicado no DOU de 15/12, com vigência imediata. Segundo a notícia, os protocolos retiram São Paulo de acordos de substituição tributária de rações e de tintas e revogam três acordos bilaterais sobre rações. Há menção a acordos de que o Ceará participa; o alcance para o estado deve ser conferido no texto do DOU.",
-      "status": "Publicado",
-      "impacto": "baixo",
-      "link": "https://atlaspublico.com.br/noticias/confaz-publica-cinco-protocolos-de-icms-sobre-racoes-e-111164"
     },
     {
       "id": "cgibs-ato-conjunto-15-2026",
@@ -564,6 +564,10 @@ window.PAINEL = {
     {
       "data": "2027-04-01",
       "txt": "Cide-Digital e CSLL de 25% para bancos passam a valer (Lei 15.588)"
+    },
+    {
+      "data": "2027-06-30",
+      "txt": "Crédito presumido de CBS sobre estoques: apurar e apropriar até esta data (LC 214)"
     }
   ],
   "portais": [
@@ -574,13 +578,23 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-16",
-      "fonte": "atlaspublico.com.br",
-      "chamada": "Receita reafirma presunção de 8% e 12% para serviços hospitalares de sociedade empresária"
+      "fonte": "conjur.com.br",
+      "chamada": "Receita reconhece crédito presumido de CBS sobre estoques a empresas do Simples"
     },
     {
       "data": "2026-12-16",
-      "fonte": "atlaspublico.com.br",
-      "chamada": "Solução de consulta detalha períodos, CNAEs e Cadastur exigidos para o Perse"
+      "fonte": "reformatributaria.com",
+      "chamada": "Secretário da Receita admite na Câmara que a transição da reforma não será tranquila"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "reformatributaria.com",
+      "chamada": "Pesquisa: só 4% das grandes empresas terminaram de rever contratos para a CBS"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "migalhas.com.br",
+      "chamada": "Advogado autônomo em 2027: o que muda com o CNPJ obrigatório e os novos tributos"
     },
     {
       "data": "2026-12-16",
@@ -589,28 +603,18 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-16",
-      "fonte": "fenacon.org.br",
-      "chamada": "Receita publica a documentação da nova API do PGDAS-D, que estreia em fevereiro"
+      "fonte": "atlaspublico.com.br",
+      "chamada": "Solução de consulta detalha períodos, CNAEs e Cadastur exigidos para o Perse"
     },
     {
       "data": "2026-12-15",
-      "fonte": "diariodonordeste.verdesmares.com.br",
-      "chamada": "Assembleia do Ceará aprova PEC que leva o IBS à Constituição estadual"
+      "fonte": "migalhas.com.br",
+      "chamada": "STJ mantém ISS sobre intermediação de contratos de imagem de jogador de futebol"
     },
     {
       "data": "2026-12-15",
-      "fonte": "rotadajurisprudencia.com.br",
-      "chamada": "STJ mantém IRPJ e CSLL sobre benefícios de ICMS após a Lei 14.789/2023"
-    },
-    {
-      "data": "2026-12-15",
-      "fonte": "rotadajurisprudencia.com.br",
-      "chamada": "STJ mantém extinção de débito em transação que usou prejuízo fiscal"
-    },
-    {
-      "data": "2026-12-15",
-      "fonte": "reformatributaria.com",
-      "chamada": "Projeto que tira IBS e CBS da base de outros tributos deve ficar para 2027"
+      "fonte": "migalhas.com.br",
+      "chamada": "STJ: alíquota zero de PIS/Cofins vale para óleo de soja destinado a biodiesel"
     },
     {
       "data": "2026-12-15",
