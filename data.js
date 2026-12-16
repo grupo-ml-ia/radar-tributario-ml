@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-16T16:09:00-03:00",
-  "proxima": "2026-12-16T17:40:00-03:00",
+  "atualizado": "2026-12-16T17:43:00-03:00",
+  "proxima": "2026-12-17T08:00:00-03:00",
   "itens": [
     {
       "id": "stf-adis-8053-8071-adiamento-cbs",
@@ -78,6 +78,17 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "medio",
       "link": "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf"
+    },
+    {
+      "id": "simples-2027-receitas-anteriores-opcao",
+      "data": "2026-12-16",
+      "cat": "Simples e ISS",
+      "orgao": "Receita Federal",
+      "titulo": "Simples Nacional 2027: quem entra no regime em janeiro deve conferir receitas anteriores até 20/12",
+      "resumo": "Alerta da Receita de 16/12: empresas que ingressam no Simples em 1/1/2027 e ficaram fora do regime, ou só parte de 2026 nele, ou saíram do Simei, devem conferir receita bruta e folha de dezembro de 2025 a novembro de 2026 no PGDAS-D até 20/12; dezembro, até 20/1/2027. Sem ajuste, vale o dado pré-preenchido no cálculo da alíquota efetiva.",
+      "status": "Prazo em aberto",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
     },
     {
       "id": "stj-tema-1412-pis-cofins-bonificacoes",
@@ -561,6 +572,10 @@ window.PAINEL = {
       "txt": "DeRE: entrega dos eventos de dezembro de 2026"
     },
     {
+      "data": "2027-01-20",
+      "txt": "Simples Nacional: informar no PGDAS-D a receita e a folha de dezembro de 2026 (Receitas Anteriores à Opção)"
+    },
+    {
       "data": "2027-01-29",
       "txt": "Adesão aos Editais PGDAU 6 e 10/2026 (transação PGFN) até 19h"
     },
@@ -586,6 +601,16 @@ window.PAINEL = {
     }
   ],
   "portais": [
+    {
+      "data": "2026-12-16",
+      "fonte": "fenacon.org.br",
+      "chamada": "MEI: serviços migram para o app da Receita e PGMEI e DASN-SIMEI se unem em fevereiro"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "contabeis.com.br",
+      "chamada": "Americanas fecha transação de R$ 7,5 bi com a Receita, usando prejuízo fiscal e descontos"
+    },
     {
       "data": "2026-12-16",
       "fonte": "conjur.com.br",
@@ -625,16 +650,6 @@ window.PAINEL = {
       "data": "2026-12-16",
       "fonte": "contabeis.com.br",
       "chamada": "Projeto aprovado na Câmara fixa IBS e CBS da passagem aérea na data de emissão do bilhete"
-    },
-    {
-      "data": "2026-12-15",
-      "fonte": "migalhas.com.br",
-      "chamada": "STJ mantém ISS sobre intermediação de contratos de imagem de jogador de futebol"
-    },
-    {
-      "data": "2026-12-15",
-      "fonte": "migalhas.com.br",
-      "chamada": "STJ mantém IR na fonte sobre valor pago pelo Flamengo a clube francês por jogador"
     }
   ]
 };
