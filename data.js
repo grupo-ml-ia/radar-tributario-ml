@@ -1,5 +1,5 @@
 window.PAINEL = {
-  "atualizado": "2026-12-16T10:21:00-03:00",
+  "atualizado": "2026-12-16T10:23:00-03:00",
   "proxima": "2026-12-16T13:30:00-03:00",
   "itens": [
     {
@@ -168,6 +168,28 @@ window.PAINEL = {
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-isencoes-tributarias-para-copa-feminina-de-futebol-de-2027"
     },
     {
+      "id": "simples-2027-cancelamento-opcoes-20-12",
+      "data": "2026-12-15",
+      "cat": "Simples e ISS",
+      "orgao": "Receita Federal · CGSN",
+      "titulo": "Simples Nacional 2027: prazo para cancelar a opção pelo regime e pelo IBS/CBS regular acaba em 20/12",
+      "resumo": "A Receita lembra que domingo, 20/12, é o último dia para cancelar o pedido de opção pelo Simples de 2027 e a opção por recolher IBS e CBS fora do DAS no 1º semestre de 2027 (Simples híbrido). As escolhas são independentes e o cancelamento é irretratável. Quem cancela só o regime regular continua no Simples e paga tudo no DAS.",
+      "status": "Prazo em aberto",
+      "impacto": "alto",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
+    },
+    {
+      "id": "simples-pgdas-d-2027-api-documentacao",
+      "data": "2026-12-15",
+      "cat": "Simples e ISS",
+      "orgao": "Receita Federal · CGSN",
+      "titulo": "PGDAS-D 2027: Receita divulga a documentação da nova API e material de apoio à nova versão",
+      "resumo": "A documentação técnica está no portal Receita Integra e o material de apoio, no Portal do Simples Nacional. A nova versão muda a classificação de atividades por causa da reforma do consumo. A API passa a funcionar em 1/2/2027, para as declarações da apuração de janeiro de 2027; até lá, escritórios e desenvolvedores devem adaptar os sistemas.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
       "id": "cgibs-ato-conjunto-12-2026",
       "data": "2026-12-14",
       "cat": "CGIBS",
@@ -256,6 +278,28 @@ window.PAINEL = {
       "link": "https://cesconbarrieu.com.br/minuto-tributario-semana-de-7-a-11-de-dezembro-de-2026/"
     },
     {
+      "id": "mte-portaria-2184-2026-compensacao-folgas",
+      "data": "2026-12-11",
+      "cat": "Previdenciário",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "titulo": "Portaria MTE 2.184/2026 estende a outras categorias a compensação de folgas na nova jornada",
+      "resumo": "Altera as Portarias MTE 2.041 e 2.141. Por 180 dias contados da vigência da EC 141, acordo ou convenção coletiva pode adotar o regime especial de compensação de repousos em categorias ainda não abrangidas, quando a atividade inviabilizar duas folgas na mesma semana. Fixa acréscimo de 19,05% no repouso dos avulsos até 15/12/2027 e de 20% depois.",
+      "status": "Publicada",
+      "impacto": "medio",
+      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas"
+    },
+    {
+      "id": "mps-consulta-publica-ntep-prorrogada",
+      "data": "2026-12-11",
+      "cat": "Previdenciário",
+      "orgao": "Ministério da Previdência Social",
+      "titulo": "Previdência prorroga até 11/1/2027 a consulta pública sobre a nova metodologia do NTEP",
+      "resumo": "O nexo técnico epidemiológico cruza dados de afastamentos para presumir a relação entre doença e atividade econômica do empregador. A revisão busca atualizar a Lista C do Anexo II do Decreto 3.048/1999, com reflexo em benefícios acidentários e nos encargos ligados à acidentalidade. Contribuições pela plataforma Brasil Participativo.",
+      "status": "Consulta aberta",
+      "impacto": "medio",
+      "link": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep"
+    },
+    {
       "id": "stj-tema-1427-odonto-hospitalar",
       "data": "2026-12-10",
       "cat": "Judiciário",
@@ -311,17 +355,6 @@ window.PAINEL = {
       "link": "https://rotadajurisprudencia.com.br/2026/12/stj-rejeita-equiparacao-entre-isencao-e-aliquota-zero-para-fins-de-creditamento-de-pis-e-cofins/"
     },
     {
-      "id": "confaz-despacho-58-2026-convenios-140-166",
-      "data": "2026-12-09",
-      "cat": "CONFAZ",
-      "orgao": "CONFAZ",
-      "titulo": "Despacho 58/2026 publica os Convênios ICMS 140 a 166, da 203ª reunião ordinária",
-      "resumo": "Reunião realizada em Fortaleza em 4/12. Traz medidas para Tupanciretã (RS), prorrogações de isenções, programa de parcelamento de MT com adesão até 23/12 e substituição tributária de pneumáticos e medicamentos com efeitos em 1/1/2027. A maioria depende de ratificação nacional; nenhum dos convênios noticiados cita o Ceará.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://atlaspublico.com.br/noticias/confaz-publica-27-convenios-de-icms-com-medidas-para-109055"
-    },
-    {
       "id": "pl-2331-2022-condecine-streaming",
       "data": "2026-12-09",
       "cat": "Congresso",
@@ -331,17 +364,6 @@ window.PAINEL = {
       "status": "Aguardando sanção",
       "impacto": "medio",
       "link": "https://www.showmetech.com.br/o-que-e-cide-digital-big-techs/"
-    },
-    {
-      "id": "cgibs-ato-conjunto-10-2026",
-      "data": "2026-12-07",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 10/2026 adia o pagamento de CBS e IBS em remessas internacionais",
-      "resumo": "Na importação pelo Regime de Tributação Simplificada, o recolhimento passa ao 21º dia após o destinatário pagar o tributo aos Correios, na remessa postal, ou após a liberação no Siscomex Remessa, na remessa expressa de courier certificado como OEA.",
-      "status": "Em vigor",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-e-cgibs-postergam-pagamento-de-cbs-e-ibs-na-importacao-de-remessas-internacionais-sob-rts/"
     },
     {
       "id": "ce-decreto-papai-noel-2026",
@@ -364,17 +386,6 @@ window.PAINEL = {
       "status": "Em vigor (MP)",
       "impacto": "medio",
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1404.htm"
-    },
-    {
-      "id": "in-rfb-2352-2026-regimes-especiais",
-      "data": "2026-12-04",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal",
-      "titulo": "IN RFB 2.352/2026 unifica os pedidos de habilitação a regimes especiais e benefícios fiscais",
-      "resumo": "Reúne as regras gerais para pedir habilitação, coabilitação, concessão e reconhecimento de regimes especiais, benefícios e créditos financeiros administrados pela Receita. Os pedidos são digitais e a análise pode ser automatizada, por critério de risco. Vale também para regimes que venham a ser criados.",
-      "status": "Em vigor",
-      "impacto": "medio",
-      "link": "https://fenacon.org.br/noticias/instrucao-normativa-reune-regras-para-pedidos-de-beneficios-fiscais-e-regimes-especiais/"
     },
     {
       "id": "portaria-rfb-767-2026-transacao",
@@ -537,6 +548,10 @@ window.PAINEL = {
     {
       "data": "2027-01-29",
       "txt": "Adesão aos Editais PGDAU 6 e 10/2026 (transação PGFN) até 19h"
+    },
+    {
+      "data": "2027-02-01",
+      "txt": "Nova API do PGDAS-D entra em operação (apuração de janeiro de 2027)"
     },
     {
       "data": "2027-02-02",
