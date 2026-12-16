@@ -12,9 +12,16 @@ As execuções acontecem todos os dias, inclusive sábados, domingos e feriados,
 - Escreva os resumos com suas próprias palavras, sem copiar trechos das fontes.
 - Não use credencial de outra conta. Se não conseguir clonar ou gravar, informe o erro com clareza e pare.
 
+## Como ler as páginas (importante)
+
+- Não use a ferramenta WebFetch: ela pede autorização por site e a execução não tem quem autorize. Leia as páginas pelo shell, com `curl -sL --max-time 40 -A "Mozilla/5.0" URL` (ou `python3` com `urllib`), e extraia o texto retirando as etiquetas HTML (por exemplo com `python3` e `re` ou `html.parser`). Se houver erro de certificado, siga o `~/.ccr/README.md`; nunca desative a verificação TLS.
+- Use a WebSearch (modo "standard") para descobrir notícias, atos e decisões específicas. A busca não pede autorização por site.
+- Se um domínio for recusado pelo proxy ou a página não abrir, não insista nem tente contornar: tente achar a mesma informação pela WebSearch, e registre no relatório final quais páginas não abriram.
+- Páginas que só funcionam com JavaScript (por exemplo `normasinternet2.receita.fazenda.gov.br`) podem não renderizar pelo shell; use as alternativas por busca ou a página de notícias da Receita.
+
 ## Consulta
 
-1. Leia `instrucoes/fontes.md`. Consulte sempre, com WebFetch, as fontes da seção 3 antes das buscas genéricas, pedindo a lista completa de atos recentes e não um resumo.
+1. Leia `instrucoes/fontes.md`. Consulte sempre as fontes da seção 3 antes das buscas genéricas, pedindo a lista completa de atos recentes e não um resumo.
 2. Verificação por sequência numérica, para não perder atos: a partir dos maiores números já presentes no `data.js` (ou, no mínimo, os últimos conhecidos listados em `fontes.md`), procure um a um o número seguinte de Emenda Constitucional, Lei Complementar, Lei, Medida Provisória, Decreto, IN RFB, Resolução do Senado, Resolução CGIBS e Ato Conjunto RFB/CGIBS, até não encontrar mais. Faça o mesmo com Portarias RFB e PGFN. Registre só o que tiver conteúdo tributário.
 3. Pesquise na web (WebSearch, modo "standard"; use "extended" se vier pouco) as novidades desde o campo "atualizado" e nos últimos 3 dias, separadamente por área:
    - Congresso: PECs, PLs e PLPs tributários aprovados ou com movimentação relevante; resoluções do Senado; promulgações.
