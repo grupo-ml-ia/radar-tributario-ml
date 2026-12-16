@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-16T13:37:00-03:00",
-  "proxima": "2026-12-16T16:00:00-03:00",
+  "atualizado": "2026-12-16T16:09:00-03:00",
+  "proxima": "2026-12-16T17:40:00-03:00",
   "itens": [
     {
       "id": "stf-adis-8053-8071-adiamento-cbs",
@@ -8,8 +8,8 @@ window.PAINEL = {
       "cat": "Judiciário",
       "orgao": "STF · Min. Dias Toffoli",
       "titulo": "STF: Toffoli nega liminares que pediam o adiamento da CBS (ADIs 8.053 e 8.071)",
-      "resumo": "Em decisão de 16/12, o relator negou as cautelares das confederações que invocavam a noventena para adiar a reforma. Entendeu que a anterioridade anual já protege o contribuinte e que não há urgência demonstrada. A CBS segue prevista para 1/1/2027. Ele pediu sessão extraordinária do plenário virtual para análise colegiada, ainda sem data.",
-      "status": "Liminar negada",
+      "resumo": "Em 16/12, o relator negou as cautelares das confederações que invocavam a noventena para adiar a reforma: a anterioridade anual já protegeria o contribuinte e não haveria urgência. A CBS segue prevista para 1/1/2027. A decisão vai a referendo em sessão extraordinária do plenário virtual, com início noticiado para 17/12, às 11h.",
+      "status": "Liminar negada; referendo a partir de 17/12",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/"
     },
@@ -56,6 +56,17 @@ window.PAINEL = {
       "status": "Comunicado",
       "impacto": "baixo",
       "link": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/"
+    },
+    {
+      "id": "rfb-portal-rtc-indisponivel-ate-31-12",
+      "data": "2026-12-16",
+      "cat": "Obrigações",
+      "orgao": "Receita Federal",
+      "titulo": "Portal Tributação sobre o Consumo fica indisponível até 31/12; opção pelo regime regular segue acessível",
+      "resumo": "A Receita avisou que o Portal RTC fica fora do ar até 31/12/2026 para preparar os sistemas da reforma. A opção pelo regime regular do IBS e da CBS, o cancelamento de opções e o histórico de pedidos continuam disponíveis pelo Portal do Simples Nacional e pelo Portal de Serviços da Receita. O prazo de cancelamento até 20/12 não muda.",
+      "status": "Comunicado",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel"
     },
     {
       "id": "cgibs-ato-conjunto-14-2026",
@@ -268,14 +279,14 @@ window.PAINEL = {
     },
     {
       "id": "stj-pauta-dezembro-horas-extras-bonus",
-      "data": "2026-12-11",
+      "data": "2026-12-15",
       "cat": "Judiciário",
       "orgao": "STJ · 1ª Seção e 2ª Turma",
-      "titulo": "STJ: em pauta contribuição sobre horas extras, IRRF em remessas e bônus de administradores",
-      "resumo": "A 1ª Seção julga em sessão virtual até 16/12 o REsp 2.273.095 (contribuição previdenciária sobre horas extras e adicionais), com dois votos pela tributação. A 2ª Turma pautou para 15/12 o AREsp 2.979.334 (IRRF em remessas ao exterior) e os REsps 2.258.514 e 2.288.778 (dedução de bônus de administradores).",
-      "status": "Pendente",
+      "titulo": "STJ · 2ª Turma: bônus de administradores é dedutível do IRPJ e IRRF incide em remessa a clube estrangeiro",
+      "resumo": "Em 15/12, a 2ª Turma admitiu deduzir do lucro real a remuneração variável de administradores e conselheiros contratados, sem exigir que seja fixa e mensal (REsps 2.288.778 e 2.258.514), e manteve o IRRF sobre remessa ao exterior pela contratação de atleta (AREsp 2.979.334). Na 1ª Seção, o REsp 2.273.095 (horas extras) segue sem resultado divulgado.",
+      "status": "Julgado em parte",
       "impacto": "alto",
-      "link": "https://cesconbarrieu.com.br/minuto-tributario-semana-de-7-a-11-de-dezembro-de-2026/"
+      "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
     },
     {
       "id": "mte-portaria-2184-2026-compensacao-folgas",
@@ -482,6 +493,10 @@ window.PAINEL = {
       "txt": "STJ · 1ª Seção encerra sessão virtual do REsp 2.273.095 (contribuição sobre horas extras)"
     },
     {
+      "data": "2026-12-17",
+      "txt": "STF: plenário virtual começa a analisar o referendo da decisão que negou adiar a CBS (ADIs 8.053 e 8.071)"
+    },
+    {
       "data": "2026-12-18",
       "txt": "DCTFWeb anual do 13º salário e recolhimento previdenciário do 13º"
     },
@@ -574,11 +589,6 @@ window.PAINEL = {
     {
       "data": "2026-12-16",
       "fonte": "conjur.com.br",
-      "chamada": "Toffoli rejeita adiar a reforma e quer o caso no plenário virtual do STF"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "conjur.com.br",
       "chamada": "Receita reconhece crédito presumido de CBS sobre estoques a empresas do Simples"
     },
     {
@@ -607,6 +617,16 @@ window.PAINEL = {
       "chamada": "Solução de consulta detalha períodos, CNAEs e Cadastur exigidos para o Perse"
     },
     {
+      "data": "2026-12-16",
+      "fonte": "jota.info",
+      "chamada": "STF começa na quinta (17/12) a analisar a decisão que manteve a CBS em janeiro"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "contabeis.com.br",
+      "chamada": "Projeto aprovado na Câmara fixa IBS e CBS da passagem aérea na data de emissão do bilhete"
+    },
+    {
       "data": "2026-12-15",
       "fonte": "migalhas.com.br",
       "chamada": "STJ mantém ISS sobre intermediação de contratos de imagem de jogador de futebol"
@@ -614,12 +634,7 @@ window.PAINEL = {
     {
       "data": "2026-12-15",
       "fonte": "migalhas.com.br",
-      "chamada": "STJ: alíquota zero de PIS/Cofins vale para óleo de soja destinado a biodiesel"
-    },
-    {
-      "data": "2026-12-15",
-      "fonte": "migalhas.com.br",
-      "chamada": "STJ aceita dedução de remuneração variável de administradores no IRPJ"
+      "chamada": "STJ mantém IR na fonte sobre valor pago pelo Flamengo a clube francês por jogador"
     }
   ]
 };
