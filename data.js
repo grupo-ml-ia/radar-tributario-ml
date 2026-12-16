@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-16T09:27:00-03:00",
-  "proxima": "2026-12-16T10:00:00-03:00",
+  "atualizado": "2026-12-16T10:09:00-03:00",
+  "proxima": "2026-12-16T13:30:00-03:00",
   "itens": [
     {
       "id": "stf-adis-8053-8071-adiamento-cbs",
@@ -34,6 +34,17 @@ window.PAINEL = {
       "status": "Sancionada",
       "impacto": "alto",
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+    },
+    {
+      "id": "dere-fechamento-mensal-ajuste-temporario",
+      "data": "2026-12-16",
+      "cat": "Obrigações",
+      "orgao": "CGIBS + Receita Federal",
+      "titulo": "DeRE: retorno do fechamento mensal sai temporariamente sem totalizadores, sem efeito no prazo",
+      "resumo": "Comunicado conjunto informa que, desde 15/12, o retorno do fechamento mensal da DeRE vem sem os totalizadores por regime e com o total de tributos zerado, acompanhado de aviso que não indica erro. Não há mudança de leiaute nem necessidade de reenvio. A entrega de dezembro vai até 15/1/2027.",
+      "status": "Comunicado",
+      "impacto": "baixo",
+      "link": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/"
     },
     {
       "id": "stj-tema-1412-pis-cofins-bonificacoes",
@@ -78,6 +89,50 @@ window.PAINEL = {
       "status": "Aprovada na Alece",
       "impacto": "medio",
       "link": "https://diariodonordeste.verdesmares.com.br/pontopoder/reforma-tributaria-alece-aprova-pec-do-governo-do-ceara-que-muda-regras-de-distribuicao-de-impostos-1.3812038"
+    },
+    {
+      "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
+      "data": "2026-12-15",
+      "cat": "Congresso",
+      "orgao": "Câmara dos Deputados",
+      "titulo": "PLP 321/2026: Câmara aprova crédito presumido maior de IBS/CBS para recicláveis e outros incentivos",
+      "resumo": "Aprovado em 15/12 na forma de substitutivo, segue ao Senado. Eleva em 30,76% o crédito presumido de CBS e IBS na compra de resíduos de coletores e cooperativas e prevê diferimento nessas operações. Também traz regras de IRPJ e CSLL para cultura e saúde, ajustes para o transporte aéreo e créditos da CBS ligados à Copa Feminina de 2027.",
+      "status": "Aprovado na Câmara",
+      "impacto": "medio",
+      "link": "https://www.camara.leg.br/noticias/1329982-camara-aprova-incentivos-para-compra-de-reciclaveis-e-para-setores-como-cultura-saude-e-transporte-aereo"
+    },
+    {
+      "id": "pl-1361-2025-incentivo-reciclagem",
+      "data": "2026-12-15",
+      "cat": "Congresso",
+      "orgao": "Senado Federal",
+      "titulo": "PL 1.361/2025: Senado torna permanente o incentivo fiscal à reciclagem e vai à sanção",
+      "resumo": "Aprovado no Plenário em 15/12. Retira o prazo final do incentivo da Lei 14.260/2021, que acabaria em 2026, e eleva de 1% para 4% do imposto devido o limite de dedução no IRPJ das empresas do lucro real que financiam projetos de reciclagem aprovados pelo Ministério do Meio Ambiente. O limite das pessoas físicas não muda.",
+      "status": "Aguardando sanção",
+      "impacto": "medio",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem"
+    },
+    {
+      "id": "stf-adis-jornada-6x1-cronograma",
+      "data": "2026-12-15",
+      "cat": "Previdenciário",
+      "orgao": "STF · Plenário virtual",
+      "titulo": "STF forma maioria para manter o início da transição da jornada 6x1 em 16/12 (EC 141/2026)",
+      "resumo": "Nas ações de confederações empresariais, o relator, Flávio Dino, rejeitou adiar o prazo de adaptação e foi acompanhado pela maioria até a noite de 15/12; o placar final ainda não foi conferido. A transição começa em 16/12, com 42 horas semanais e dois dias de descanso, e há 90 dias para renegociar acordos coletivos. Afeta o custo da folha.",
+      "status": "Maioria formada",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-15/embarg-stf-forma-maioria-para-manter-cronograma-que-reduz-jornada-6x1/"
+    },
+    {
+      "id": "confaz-despacho-60-2026-protocolos-157-161",
+      "data": "2026-12-15",
+      "cat": "CONFAZ",
+      "orgao": "CONFAZ",
+      "titulo": "Despacho 60/2026 publica os Protocolos ICMS 157 a 161, sobre rações e tintas",
+      "resumo": "Publicado no DOU de 15/12, com vigência imediata. Segundo a notícia, os protocolos retiram São Paulo de acordos de substituição tributária de rações e de tintas e revogam três acordos bilaterais sobre rações. Há menção a acordos de que o Ceará participa; o alcance para o estado deve ser conferido no texto do DOU.",
+      "status": "Publicado",
+      "impacto": "baixo",
+      "link": "https://atlaspublico.com.br/noticias/confaz-publica-cinco-protocolos-de-icms-sobre-racoes-e-111164"
     },
     {
       "id": "cgibs-ato-conjunto-12-2026",
@@ -157,17 +212,6 @@ window.PAINEL = {
       "link": "https://normas.receita.fazenda.gov.br/pesquisa"
     },
     {
-      "id": "carf-ac-1401-007966-csll-credito-presumido",
-      "data": "2026-12-11",
-      "cat": "Judiciário",
-      "orgao": "CARF · 1ª Seção",
-      "titulo": "CARF mantém CSLL sobre crédito presumido de ICMS por voto de qualidade (Ac. 1401-007.966)",
-      "resumo": "A 1ª Turma da 4ª Câmara entendeu que o crédito presumido setorial do Paraná não cumpre os requisitos de subvenção para investimento do art. 30 da Lei 12.973/2014. Manteve a glosa do saldo negativo de CSLL de 2013 e negou a restituição complementar.",
-      "status": "Julgado",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/por-voto-de-qualidade-carf-mantem-incidencia-da-csll-sobre-creditos-presumidos-de-icms-por-descumprimento-dos-requisitos-legais-das-subvencoes-para-investimento/"
-    },
-    {
       "id": "stj-pauta-dezembro-horas-extras-bonus",
       "data": "2026-12-11",
       "cat": "Judiciário",
@@ -188,17 +232,6 @@ window.PAINEL = {
       "status": "Tese fixada",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-11/cirurgias-odontologicas-sao-hospitalares-para-fins-de-tributacao-diz-stj/"
-    },
-    {
-      "id": "stf-adi-7775-moratoria-soja-incentivos",
-      "data": "2026-12-10",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário",
-      "titulo": "STF valida lei de Rondônia que condiciona incentivos fiscais à não adesão à Moratória da Soja (ADI 7.775)",
-      "resumo": "Acórdão publicado em 10/12 (julgamento em 12/08). O STF considerou válida a condição, mas fixou que a perda de incentivos só vale depois da anterioridade geral ou nonagesimal, observada a Súmula 544, sobre isenções concedidas com condição onerosa.",
-      "status": "Acórdão publicado",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/adi-7775-stf-valida-lei-de-rondonia-que-condiciona-incentivos-fiscais-a-nao-adesao-a-moratoria-da-soja/"
     },
     {
       "id": "decreto-13200-2026-combustiveis",
@@ -333,17 +366,6 @@ window.PAINEL = {
       "link": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/Port.-RFB-no-767-2026.pdf"
     },
     {
-      "id": "sc-cosit-226-2026-incorporadora",
-      "data": "2026-12-04",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal · Cosit",
-      "titulo": "SC Cosit 226/2026: incorporadora pode usar crédito judicial da incorporada, se habilitado antes",
-      "resumo": "A Receita entendeu que a sucessão transfere à incorporadora os créditos reconhecidos em ação transitada em julgado da incorporada. Não ter sido parte no processo não impede a restituição ou a compensação, desde que a sucessão seja comprovada e o crédito passe pela habilitação prévia.",
-      "status": "Publicada",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/receita-federal-admite-aproveitamento-de-creditos-tributarios-judiciais-pela-empresa-incorporadora-desde-que-previamente-habilitados/"
-    },
-    {
       "id": "pgfn-portaria-3546-2026-execucoes-justica-estadual",
       "data": "2026-12-04",
       "cat": "PGFN",
@@ -377,17 +399,6 @@ window.PAINEL = {
       "link": "https://rotadajurisprudencia.com.br/2026/12/stj-julga-tema-1-415-e-afasta-coeficiente-de-32-de-irpj-e-csll-sobre-obras-realizadas-por-transmissoras-de-energia-eletrica/"
     },
     {
-      "id": "stf-adi-3973-icms-tarifa-social",
-      "data": "2026-12-02",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário",
-      "titulo": "STF afasta ICMS sobre a subvenção da tarifa social de energia (ADI 3.973)",
-      "resumo": "Acórdão publicado em 2/12. Por maioria, o Plenário deu interpretação conforme ao Convênio ICMS 60/2007: a base do imposto é o valor da operação entre a concessionária e o consumidor final, sem a subvenção federal. O alcance e eventual modulação dependem do inteiro teor.",
-      "status": "Acórdão publicado",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/stf-declara-inconstitucional-cobranca-de-icms-sobre-subvencao-da-tarifa-social-de-energia/"
-    },
-    {
       "id": "decreto-13194-2026-regulamento-cbs",
       "data": "2026-12-02",
       "cat": "Leis e decretos",
@@ -408,17 +419,6 @@ window.PAINEL = {
       "status": "Em vigor",
       "impacto": "alto",
       "link": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf"
-    },
-    {
-      "id": "cgibs-ato-conjunto-9-2026-pnct-2027",
-      "data": "2026-12-02",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 9/2026 regulamenta o Programa de Conformidade para 2027",
-      "resumo": "Disciplina o Programa Nacional de Conformidade Tributária na transição do IBS e da CBS em 2027, com diretrizes de prevenção de litígios, harmonização de interpretações, autorregularização e assistência ao contribuinte.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://cgibs.gov.br/atos-conjuntos"
     },
     {
       "id": "esocial-jornada-6x1-codigos",
@@ -531,6 +531,10 @@ window.PAINEL = {
       "txt": "eSocial: informar as novas jornadas (fim da escala 6x1)"
     },
     {
+      "data": "2027-01-15",
+      "txt": "DeRE: entrega dos eventos de dezembro de 2026"
+    },
+    {
       "data": "2027-01-29",
       "txt": "Adesão aos Editais PGDAU 6 e 10/2026 (transação PGFN) até 19h"
     },
@@ -560,6 +564,11 @@ window.PAINEL = {
       "chamada": "Solução de consulta detalha períodos, CNAEs e Cadastur exigidos para o Perse"
     },
     {
+      "data": "2026-12-16",
+      "fonte": "conjur.com.br",
+      "chamada": "Juíza estende imunidade de ITBI a todo o capital integralizado em imóveis"
+    },
+    {
       "data": "2026-12-15",
       "fonte": "diariodonordeste.verdesmares.com.br",
       "chamada": "Assembleia do Ceará aprova PEC que leva o IBS à Constituição estadual"
@@ -580,19 +589,14 @@ window.PAINEL = {
       "chamada": "Cosit trata de isenções ligadas à Marinha Mercante para empresas do Simples"
     },
     {
-      "data": "2026-12-14",
-      "fonte": "mais.opovo.com.br",
-      "chamada": "Governo do Ceará renova isenção de ICMS para a cadeia do leite"
+      "data": "2026-12-15",
+      "fonte": "migalhas.com.br",
+      "chamada": "STJ aceita dedução de remuneração variável de administradores no IRPJ"
     },
     {
-      "data": "2026-12-14",
-      "fonte": "conjur.com.br",
-      "chamada": "Ministro Mendonça alerta para onda de processos com a reforma tributária"
-    },
-    {
-      "data": "2026-12-14",
-      "fonte": "rotadajurisprudencia.com.br",
-      "chamada": "CARF cancela, por maioria, autuação sobre ágio em reorganização societária"
+      "data": "2026-12-15",
+      "fonte": "atlaspublico.com.br",
+      "chamada": "Americanas fecha transação com a Receita para reestruturar R$ 7,5 bilhões em tributos"
     }
   ]
 };
