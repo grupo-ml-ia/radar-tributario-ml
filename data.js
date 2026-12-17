@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-17T13:38:00-03:00",
-  "proxima": "2026-12-17T16:00:00-03:00",
+  "atualizado": "2026-12-17T16:09:00-03:00",
+  "proxima": "2026-12-17T17:40:00-03:00",
   "itens": [
+    {
+      "id": "cgibs-atos-conjuntos-16-17-18-2026",
+      "data": "2026-12-17",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Atos Conjuntos RFB/CGIBS nº 16, 17 e 18/2026: retorno de bens exportados, drawback e Reporto",
+      "resumo": "Assinados em 15/12 e divulgados pelo CGIBS em 17/12. O nº 16 dá 360 dias para a volta, sem CBS e IBS, de bens exportados em consignação e não vendidos (720 para joias e pedras). O nº 17 dispensa até 30/6/2027 a habilitação no drawback suspensão: basta o ato concessório. O nº 18 regula a venda de bens do Reporto antes de 5 anos.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://cgibs.gov.br/atos-conjuntos"
+    },
     {
       "id": "stj-resp-2273095-horas-extras-contribuicao",
       "data": "2026-12-16",
@@ -30,8 +41,8 @@ window.PAINEL = {
       "cat": "Judiciário",
       "orgao": "STF · Min. Dias Toffoli",
       "titulo": "STF: Toffoli nega liminares que pediam o adiamento da CBS (ADIs 8.053 e 8.071)",
-      "resumo": "Em 16/12, o relator negou as cautelares das confederações que invocavam a noventena para adiar a reforma: a anterioridade anual já protegeria o contribuinte e não haveria urgência. A CBS segue prevista para 1/1/2027. O referendo começou em 17/12, em sessão extraordinária do plenário virtual, que termina em 18/12, às 12h.",
-      "status": "Liminar negada; referendo em julgamento até 18/12",
+      "resumo": "Em 16/12, o relator negou as cautelares das confederações que invocavam a noventena para adiar a reforma: a anterioridade anual já protegeria o contribuinte. A CBS segue prevista para 1/1/2027. No referendo, em sessão virtual extraordinária até 18/12, às 12h, Dino, Zanin, Cármen Lúcia e Moraes já acompanharam o relator.",
+      "status": "Liminar negada; referendo com 5 votos a favor, até 18/12",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/"
     },
@@ -605,18 +616,37 @@ window.PAINEL = {
     {
       "data": "2027-06-30",
       "txt": "Crédito presumido de CBS sobre estoques: apurar e apropriar até esta data (LC 214)"
+    },
+    {
+      "data": "2027-06-30",
+      "txt": "Drawback suspensão: fim da dispensa de habilitação para CBS e IBS (AC 17/2026)"
     }
   ],
   "portais": [
     {
       "data": "2026-12-17",
       "fonte": "migalhas.com.br",
-      "chamada": "Juiz de Goiânia nega liminar para tirar IBS e CBS da base do ICMS a partir de 2027"
+      "chamada": "Juíza de SP tira IBS e CBS da base do ICMS em liminar; em Goiânia, pedido igual foi negado"
     },
     {
       "data": "2026-12-17",
       "fonte": "conjur.com.br",
-      "chamada": "STF julga até sexta, ao meio-dia, o referendo da decisão que manteve a CBS em 2027"
+      "chamada": "STF já tem cinco votos para manter a CBS em 2027; sessão virtual vai até sexta, ao meio-dia"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "conjur.com.br",
+      "chamada": "Parecer da Receita barra o uso de crédito judicial de PIS/Cofins para quitar a CBS"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "reformatributaria.com",
+      "chamada": "Receita fecha transações de cerca de R$ 30 bi com os grupos Americanas e Raízen"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "contabeis.com.br",
+      "chamada": "Relatório do PLP do Simples prevê contribuição patronal para quem contratar MEI"
     },
     {
       "data": "2026-12-17",
@@ -630,18 +660,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-17",
-      "fonte": "contabeis.com.br",
-      "chamada": "Ministério do Trabalho lança portal com regras e dúvidas sobre o fim da escala 6x1"
-    },
-    {
-      "data": "2026-12-17",
       "fonte": "conjur.com.br",
       "chamada": "STJ mantém a contribuição previdenciária sobre horas extras pagas por empresas privadas"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "fenacon.org.br",
-      "chamada": "STF fecha julgamento da nova jornada e admite dia de até 8h24 sem hora extra na transição"
     },
     {
       "data": "2026-12-17",
@@ -652,11 +672,6 @@ window.PAINEL = {
       "data": "2026-12-17",
       "fonte": "fenacon.org.br",
       "chamada": "Senado fecha o ano com ajustes na reforma: reciclagem, aviação regional e produtor rural"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "contabeis.com.br",
-      "chamada": "Americanas fecha transação de R$ 7,5 bi com a Receita, usando prejuízo fiscal e descontos"
     }
   ]
 };
