@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-17T08:12:00-03:00",
-  "proxima": "2026-12-17T10:00:00-03:00",
+  "atualizado": "2026-12-17T10:09:00-03:00",
+  "proxima": "2026-12-17T13:30:00-03:00",
   "itens": [
+    {
+      "id": "stj-resp-2273095-horas-extras-contribuicao",
+      "data": "2026-12-16",
+      "cat": "Previdenciário",
+      "orgao": "STJ · 1ª Seção",
+      "titulo": "STJ reafirma: contribuição previdenciária incide sobre horas extras nas empresas privadas (REsp 2.273.095)",
+      "resumo": "Em sessão virtual encerrada em 16/12, a 1ª Seção fixou tese no rito da relevância, reafirmando sua jurisprudência: a Lei 13.485/2017, que tratou as horas extras como indenizatórias só na revisão de dívidas previdenciárias de municípios, não mudou a natureza remuneratória da verba. Segue valendo o Tema 687.",
+      "status": "Tese fixada",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-17/contribuicao-previdenciaria-ainda-incide-sobre-horas-extras-para-empresas-privadas/"
+    },
     {
       "id": "plp-342-2026-diferimento-produtor-rural",
       "data": "2026-12-16",
@@ -172,8 +183,8 @@ window.PAINEL = {
       "data": "2026-12-15",
       "cat": "Previdenciário",
       "orgao": "STF · Plenário virtual",
-      "titulo": "STF mantém o início da transição da jornada 6x1 em 16/12, por 7 votos a 3 (EC 141/2026)",
-      "resumo": "O plenário virtual encerrou em 15/12 o julgamento das ações de confederações empresariais e seguiu o relator, Flávio Dino, que rejeitou adiar a adaptação e fixou parâmetros de transição. Desde 16/12 valem 42 horas semanais e dois dias de descanso, e há 90 dias para renegociar acordos coletivos. Afeta o custo da folha.",
+      "titulo": "STF mantém o início da transição da jornada 6x1 em 16/12 e flexibiliza regras do período (EC 141/2026)",
+      "resumo": "O plenário virtual encerrou em 15/12 o julgamento das ações de confederações empresariais: só dois ministros votaram pelo adiamento, e sete seguiram por inteiro o relator, Flávio Dino. Desde 16/12 valem 42 horas semanais em cinco dias, que podem ter até 8h24 sem hora extra. Há 90 dias para renegociar acordos coletivos.",
       "status": "Julgado",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-15/embarg-stf-forma-maioria-para-manter-cronograma-que-reduz-jornada-6x1/"
@@ -226,10 +237,10 @@ window.PAINEL = {
       "id": "stj-pauta-dezembro-horas-extras-bonus",
       "data": "2026-12-15",
       "cat": "Judiciário",
-      "orgao": "STJ · 1ª Seção e 2ª Turma",
+      "orgao": "STJ · 2ª Turma",
       "titulo": "STJ · 2ª Turma: bônus de administradores é dedutível do IRPJ e IRRF incide em remessa a clube estrangeiro",
-      "resumo": "Em 15/12, a 2ª Turma admitiu deduzir do lucro real a remuneração variável de administradores e conselheiros contratados, sem exigir que seja fixa e mensal (REsps 2.288.778 e 2.258.514), e manteve o IRRF sobre remessa ao exterior pela contratação de atleta (AREsp 2.979.334). Na 1ª Seção, o REsp 2.273.095 (horas extras) segue sem resultado divulgado.",
-      "status": "Julgado em parte",
+      "resumo": "Em 15/12, a 2ª Turma admitiu deduzir do lucro real a remuneração variável de administradores e conselheiros contratados, sem exigir que seja fixa e mensal (REsps 2.288.778 e 2.258.514), e manteve o IRRF sobre remessa ao exterior pela contratação de atleta (AREsp 2.979.334).",
+      "status": "Julgado",
       "impacto": "alto",
       "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
     },
@@ -599,6 +610,16 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-17",
+      "fonte": "conjur.com.br",
+      "chamada": "STJ mantém a contribuição previdenciária sobre horas extras pagas por empresas privadas"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "fenacon.org.br",
+      "chamada": "STF fecha julgamento da nova jornada e admite dia de até 8h24 sem hora extra na transição"
+    },
+    {
+      "data": "2026-12-17",
       "fonte": "reformatributaria.com",
       "chamada": "Apuração assistida terá janela mensal, no dia 16, para informar operações não captadas"
     },
@@ -614,18 +635,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-16",
-      "fonte": "contabeis.com.br",
-      "chamada": "Fazenda perde o prazo para divulgar a avaliação do fim da “taxa das blusinhas”"
-    },
-    {
-      "data": "2026-12-16",
       "fonte": "fenacon.org.br",
       "chamada": "CNI prevê corte de 300 mil vagas do Senai com a retenção maior do Sistema S pela Receita"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "contabeis.com.br",
-      "chamada": "Empregador doméstico tem até 15/1 para atualizar a jornada no eSocial"
     },
     {
       "data": "2026-12-16",
@@ -639,13 +650,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-16",
-      "fonte": "fenacon.org.br",
-      "chamada": "MEI: serviços migram para o app da Receita e PGMEI e DASN-SIMEI se unem em fevereiro"
-    },
-    {
-      "data": "2026-12-16",
       "fonte": "migalhas.com.br",
       "chamada": "Advogado autônomo em 2027: o que muda com o CNPJ obrigatório e os novos tributos"
+    },
+    {
+      "data": "2026-12-15",
+      "fonte": "reformatributaria.com",
+      "chamada": "Receita abre página sobre o CNPJ técnico e indica quem deve se inscrever em 2027"
     }
   ]
 };
