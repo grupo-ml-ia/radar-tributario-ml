@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-17T10:09:00-03:00",
-  "proxima": "2026-12-17T13:30:00-03:00",
+  "atualizado": "2026-12-17T13:38:00-03:00",
+  "proxima": "2026-12-17T16:00:00-03:00",
   "itens": [
     {
       "id": "stj-resp-2273095-horas-extras-contribuicao",
@@ -30,10 +30,10 @@ window.PAINEL = {
       "cat": "Judiciário",
       "orgao": "STF · Min. Dias Toffoli",
       "titulo": "STF: Toffoli nega liminares que pediam o adiamento da CBS (ADIs 8.053 e 8.071)",
-      "resumo": "Em 16/12, o relator negou as cautelares das confederações que invocavam a noventena para adiar a reforma: a anterioridade anual já protegeria o contribuinte e não haveria urgência. A CBS segue prevista para 1/1/2027. A decisão vai a referendo em sessão extraordinária do plenário virtual, com início noticiado para 17/12, às 11h.",
-      "status": "Liminar negada; referendo a partir de 17/12",
+      "resumo": "Em 16/12, o relator negou as cautelares das confederações que invocavam a noventena para adiar a reforma: a anterioridade anual já protegeria o contribuinte e não haveria urgência. A CBS segue prevista para 1/1/2027. O referendo começou em 17/12, em sessão extraordinária do plenário virtual, que termina em 18/12, às 12h.",
+      "status": "Liminar negada; referendo em julgamento até 18/12",
       "impacto": "alto",
-      "link": "https://conjur.com.br/2026-dez-16/toffoli-nega-adiamento-da-reforma-tributaria-e-pede-sessao-extraordinaria/"
+      "link": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/"
     },
     {
       "id": "pl-6155-2026",
@@ -111,6 +111,28 @@ window.PAINEL = {
       "status": "Aguardando sanção",
       "impacto": "medio",
       "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-incentivos-para-compra-de-reciclados-de-cooperativas-de-catadores"
+    },
+    {
+      "id": "plp-45-2026-filantropicas-creditos-ibs-cbs",
+      "data": "2026-12-16",
+      "cat": "Congresso",
+      "orgao": "Senado Federal",
+      "titulo": "PLP 45/2026: Senado aprova crédito de IBS e CBS para entidades filantrópicas e texto vai à Câmara",
+      "resumo": "Aprovado em 16/12, o projeto altera a LC 214/2025 para que filantrópicas de saúde, educação e assistência social, inclusive as mantidas por entidades religiosas, deixem de anular os créditos de IBS e CBS das suas compras. O objetivo é evitar aumento de carga na transição da reforma. Falta a votação na Câmara.",
+      "status": "Aprovado no Senado; vai à Câmara",
+      "impacto": "medio",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas"
+    },
+    {
+      "id": "rfb-decripto-leiaute-2-0",
+      "data": "2026-12-16",
+      "cat": "Obrigações",
+      "orgao": "Receita Federal",
+      "titulo": "DeCripto: Receita publica a versão 2.0 do leiaute e atualiza o manual da declaração de criptoativos",
+      "resumo": "Publicada em 16/12, a nova versão vale só para prestadoras de serviços de criptoativos e detalha os vínculos da empresa com o Brasil e com outros países que trocam informações pelo padrão internacional Crypto-Asset Reporting Framework. Deve ser usada a partir da apuração de dezembro de 2026, com entrega em janeiro de 2027.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto"
     },
     {
       "id": "ce-alece-ipva-apps-itcmd-devedor-contumaz",
@@ -201,17 +223,6 @@ window.PAINEL = {
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
     },
     {
-      "id": "pl-5742-2026-copa-feminina-isencoes",
-      "data": "2026-12-15",
-      "cat": "Congresso",
-      "orgao": "Senado Federal",
-      "titulo": "PL 5.742/2026: Senado aprova isenções federais para a Copa do Mundo Feminina de 2027 e texto vai à sanção",
-      "resumo": "Aprovado no Plenário em 15/12. Dispensa IR, IOF, IPI, CSLL, PIS/Cofins e contribuições previdenciárias e de intervenção para a Fifa, subsidiárias, confederações e prestadores de serviços do evento, e isenta a importação de bens destinados à competição. A renúncia estimada pelo governo é de R$ 123,97 milhões entre 2026 e 2028.",
-      "status": "Aguardando sanção",
-      "impacto": "baixo",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-aprova-isencoes-tributarias-para-copa-feminina-de-futebol-de-2027"
-    },
-    {
       "id": "simples-2027-cancelamento-opcoes-20-12",
       "data": "2026-12-15",
       "cat": "Simples e ISS",
@@ -254,17 +265,6 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "alto",
       "link": "https://www.cgibs.gov.br/atos-conjuntos"
-    },
-    {
-      "id": "rfb-comunicado-cashback-cbs",
-      "data": "2026-12-14",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal",
-      "titulo": "Receita orienta concessionárias sobre o desconto de cashback da CBS nas faturas de 2027",
-      "resumo": "Comunicado dirigido a fornecedores de energia, água, esgoto, gás canalizado e telecomunicações domiciliares. O desconto vale para faturas emitidas a partir de 1/1/2027, com base de elegíveis liberada todo mês a partir do dia 20 e consulta por API. Telefonia móvel pré-paga fica de fora.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-cashback-desconto-da-contribuicao-sobre-bens-e-servicos-cbs"
     },
     {
       "id": "ec-143-2026",
@@ -511,12 +511,12 @@ window.PAINEL = {
   ],
   "prazos": [
     {
-      "data": "2026-12-17",
-      "txt": "STF: plenário virtual começa a analisar o referendo da decisão que negou adiar a CBS (ADIs 8.053 e 8.071)"
+      "data": "2026-12-18",
+      "txt": "DCTFWeb anual do 13º salário e recolhimento previdenciário do 13º"
     },
     {
       "data": "2026-12-18",
-      "txt": "DCTFWeb anual do 13º salário e recolhimento previdenciário do 13º"
+      "txt": "STF: termina às 12h a sessão virtual do referendo da decisão que negou adiar a CBS (ADIs 8.053 e 8.071)"
     },
     {
       "data": "2026-12-20",
@@ -610,6 +610,31 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-17",
+      "fonte": "migalhas.com.br",
+      "chamada": "Juiz de Goiânia nega liminar para tirar IBS e CBS da base do ICMS a partir de 2027"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "conjur.com.br",
+      "chamada": "STF julga até sexta, ao meio-dia, o referendo da decisão que manteve a CBS em 2027"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "contabeis.com.br",
+      "chamada": "EFD-Contribuições ganha versão 6.2.1 do programa; a 6.2.0 transmite só até 27/12"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "contabeis.com.br",
+      "chamada": "Observatório do STJ debate qual Justiça julgará as ações sobre IBS e CBS"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "contabeis.com.br",
+      "chamada": "Ministério do Trabalho lança portal com regras e dúvidas sobre o fim da escala 6x1"
+    },
+    {
+      "data": "2026-12-17",
       "fonte": "conjur.com.br",
       "chamada": "STJ mantém a contribuição previdenciária sobre horas extras pagas por empresas privadas"
     },
@@ -631,32 +656,7 @@ window.PAINEL = {
     {
       "data": "2026-12-16",
       "fonte": "contabeis.com.br",
-      "chamada": "IBS e CBS: valor corrigido por índice provisório exigirá nota de ajuste em até 30 dias"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "fenacon.org.br",
-      "chamada": "CNI prevê corte de 300 mil vagas do Senai com a retenção maior do Sistema S pela Receita"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "contabeis.com.br",
       "chamada": "Americanas fecha transação de R$ 7,5 bi com a Receita, usando prejuízo fiscal e descontos"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "conjur.com.br",
-      "chamada": "Juíza estende imunidade de ITBI a todo o capital integralizado em imóveis"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "migalhas.com.br",
-      "chamada": "Advogado autônomo em 2027: o que muda com o CNPJ obrigatório e os novos tributos"
-    },
-    {
-      "data": "2026-12-15",
-      "fonte": "reformatributaria.com",
-      "chamada": "Receita abre página sobre o CNPJ técnico e indica quem deve se inscrever em 2027"
     }
   ]
 };
