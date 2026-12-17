@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-17T16:09:00-03:00",
-  "proxima": "2026-12-17T17:40:00-03:00",
+  "atualizado": "2026-12-17T17:44:00-03:00",
+  "proxima": "2026-12-18T08:00:00-03:00",
   "itens": [
     {
       "id": "cgibs-atos-conjuntos-16-17-18-2026",
@@ -630,8 +630,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-17",
-      "fonte": "conjur.com.br",
-      "chamada": "STF já tem cinco votos para manter a CBS em 2027; sessão virtual vai até sexta, ao meio-dia"
+      "fonte": "reformatributaria.com",
+      "chamada": "Ministro da Fazenda: banca que estoura o teto do lucro presumido deve ir para o lucro real"
     },
     {
       "data": "2026-12-17",
@@ -655,13 +655,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-17",
-      "fonte": "contabeis.com.br",
-      "chamada": "Observatório do STJ debate qual Justiça julgará as ações sobre IBS e CBS"
+      "fonte": "reformatributaria.com",
+      "chamada": "Fazenda vê alta de até 0,5 ponto na CBS com benefícios a produtor rural e filantrópicas"
     },
     {
       "data": "2026-12-17",
-      "fonte": "conjur.com.br",
-      "chamada": "STJ mantém a contribuição previdenciária sobre horas extras pagas por empresas privadas"
+      "fonte": "reformatributaria.com",
+      "chamada": "Bilhete de passagem eletrônico terá evento de embarque para fixar IBS e CBS da viagem"
     },
     {
       "data": "2026-12-17",
