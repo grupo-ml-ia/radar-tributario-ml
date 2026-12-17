@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-16T17:43:00-03:00",
-  "proxima": "2026-12-17T08:00:00-03:00",
+  "atualizado": "2026-12-17T08:12:00-03:00",
+  "proxima": "2026-12-17T10:00:00-03:00",
   "itens": [
+    {
+      "id": "plp-342-2026-diferimento-produtor-rural",
+      "data": "2026-12-16",
+      "cat": "Congresso",
+      "orgao": "Senado Federal",
+      "titulo": "PLP 342/2026: Senado aprova diferimento de IBS e CBS na venda de produtos in natura pelo produtor rural",
+      "resumo": "Aprovado em 16/12 por 48 votos a 8, segue para a Câmara. O produtor poderá optar, a cada operação e com registro na nota fiscal, por deixar o IBS e a CBS para a etapa seguinte, a cargo do comprador, sem perder os créditos das suas aquisições. Hoje o diferimento alcança só insumos agropecuários e aquícolas.",
+      "status": "Aprovado no Senado; vai à Câmara",
+      "impacto": "medio",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
+    },
     {
       "id": "stf-adis-8053-8071-adiamento-cbs",
       "data": "2026-12-16",
@@ -47,17 +58,6 @@ window.PAINEL = {
       "link": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/"
     },
     {
-      "id": "dere-fechamento-mensal-ajuste-temporario",
-      "data": "2026-12-16",
-      "cat": "Obrigações",
-      "orgao": "CGIBS + Receita Federal",
-      "titulo": "DeRE: retorno do fechamento mensal sai temporariamente sem totalizadores, sem efeito no prazo",
-      "resumo": "Comunicado conjunto informa que, desde 15/12, o retorno do fechamento mensal da DeRE vem sem os totalizadores por regime e com o total de tributos zerado, acompanhado de aviso que não indica erro. Não há mudança de leiaute nem necessidade de reenvio. A entrega de dezembro vai até 15/1/2027.",
-      "status": "Comunicado",
-      "impacto": "baixo",
-      "link": "https://fenacon.org.br/reforma-tributaria/comite-gestor-e-receita-federal-informam-ajuste-temporario-no-retorno-do-fechamento-mensal-da-dere/"
-    },
-    {
       "id": "rfb-portal-rtc-indisponivel-ate-31-12",
       "data": "2026-12-16",
       "cat": "Obrigações",
@@ -89,6 +89,28 @@ window.PAINEL = {
       "status": "Prazo em aberto",
       "impacto": "medio",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
+    },
+    {
+      "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
+      "data": "2026-12-16",
+      "cat": "Congresso",
+      "orgao": "Senado Federal",
+      "titulo": "PLP 321/2026: Senado aprova crédito presumido maior de IBS/CBS para recicláveis e outros incentivos",
+      "resumo": "Aprovado pelo Senado em 16/12, um dia depois da Câmara, e enviado à sanção. Amplia o crédito presumido de IBS e CBS na compra de resíduos de catadores e cooperativas e adia o recolhimento nessas operações. Também reduz em 40% as alíquotas da aviação regional, inclusive rotas do Nordeste, e preserva incentivos à cultura e ao esporte.",
+      "status": "Aguardando sanção",
+      "impacto": "medio",
+      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-incentivos-para-compra-de-reciclados-de-cooperativas-de-catadores"
+    },
+    {
+      "id": "ce-alece-ipva-apps-itcmd-devedor-contumaz",
+      "data": "2026-12-15",
+      "cat": "SEFAZ",
+      "orgao": "Governo do Ceará · Alece",
+      "titulo": "Ceará: Alece aprova isenção de IPVA para motoristas de aplicativo, nova lei do ITCMD e devedor contumaz",
+      "resumo": "Em 15/12, o plenário aprovou projetos do Executivo: o PL 95/2026 isenta de IPVA os veículos de autônomos que transportam passageiros ou fazem entregas por aplicativo; o PL 118/2026 trata do ITCMD; o PL 120/2026 define o devedor contumaz de tributos estaduais e medidas de cobrança. Falta a sanção.",
+      "status": "Aprovados na Alece",
+      "impacto": "medio",
+      "link": "https://www.al.ce.gov.br/noticias/54681-alece-aprova-isencao-do-ipva-para-veiculos-de-motoristas-de-aplicativos"
     },
     {
       "id": "stj-tema-1412-pis-cofins-bonificacoes",
@@ -133,17 +155,6 @@ window.PAINEL = {
       "status": "Aprovada na Alece",
       "impacto": "medio",
       "link": "https://diariodonordeste.verdesmares.com.br/pontopoder/reforma-tributaria-alece-aprova-pec-do-governo-do-ceara-que-muda-regras-de-distribuicao-de-impostos-1.3812038"
-    },
-    {
-      "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
-      "data": "2026-12-15",
-      "cat": "Congresso",
-      "orgao": "Câmara dos Deputados",
-      "titulo": "PLP 321/2026: Câmara aprova crédito presumido maior de IBS/CBS para recicláveis e outros incentivos",
-      "resumo": "Aprovado em 15/12 na forma de substitutivo, segue ao Senado. Eleva em 30,76% o crédito presumido de CBS e IBS na compra de resíduos de coletores e cooperativas e prevê diferimento nessas operações. Também traz regras de IRPJ e CSLL para cultura e saúde, ajustes para o transporte aéreo e créditos da CBS ligados à Copa Feminina de 2027.",
-      "status": "Aprovado na Câmara",
-      "impacto": "medio",
-      "link": "https://www.camara.leg.br/noticias/1329982-camara-aprova-incentivos-para-compra-de-reciclaveis-e-para-setores-como-cultura-saude-e-transporte-aereo"
     },
     {
       "id": "pl-1361-2025-incentivo-reciclagem",
@@ -210,6 +221,17 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "medio",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
+    },
+    {
+      "id": "stj-pauta-dezembro-horas-extras-bonus",
+      "data": "2026-12-15",
+      "cat": "Judiciário",
+      "orgao": "STJ · 1ª Seção e 2ª Turma",
+      "titulo": "STJ · 2ª Turma: bônus de administradores é dedutível do IRPJ e IRRF incide em remessa a clube estrangeiro",
+      "resumo": "Em 15/12, a 2ª Turma admitiu deduzir do lucro real a remuneração variável de administradores e conselheiros contratados, sem exigir que seja fixa e mensal (REsps 2.288.778 e 2.258.514), e manteve o IRRF sobre remessa ao exterior pela contratação de atleta (AREsp 2.979.334). Na 1ª Seção, o REsp 2.273.095 (horas extras) segue sem resultado divulgado.",
+      "status": "Julgado em parte",
+      "impacto": "alto",
+      "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
     },
     {
       "id": "cgibs-ato-conjunto-12-2026",
@@ -287,28 +309,6 @@ window.PAINEL = {
       "status": "Em vigor",
       "impacto": "alto",
       "link": "https://normas.receita.fazenda.gov.br/pesquisa"
-    },
-    {
-      "id": "stj-pauta-dezembro-horas-extras-bonus",
-      "data": "2026-12-15",
-      "cat": "Judiciário",
-      "orgao": "STJ · 1ª Seção e 2ª Turma",
-      "titulo": "STJ · 2ª Turma: bônus de administradores é dedutível do IRPJ e IRRF incide em remessa a clube estrangeiro",
-      "resumo": "Em 15/12, a 2ª Turma admitiu deduzir do lucro real a remuneração variável de administradores e conselheiros contratados, sem exigir que seja fixa e mensal (REsps 2.288.778 e 2.258.514), e manteve o IRRF sobre remessa ao exterior pela contratação de atleta (AREsp 2.979.334). Na 1ª Seção, o REsp 2.273.095 (horas extras) segue sem resultado divulgado.",
-      "status": "Julgado em parte",
-      "impacto": "alto",
-      "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
-    },
-    {
-      "id": "mte-portaria-2184-2026-compensacao-folgas",
-      "data": "2026-12-11",
-      "cat": "Previdenciário",
-      "orgao": "Ministério do Trabalho e Emprego",
-      "titulo": "Portaria MTE 2.184/2026 estende a outras categorias a compensação de folgas na nova jornada",
-      "resumo": "Altera as Portarias MTE 2.041 e 2.141. Por 180 dias contados da vigência da EC 141, acordo ou convenção coletiva pode adotar o regime especial de compensação de repousos em categorias ainda não abrangidas, quando a atividade inviabilizar duas folgas na mesma semana. Fixa acréscimo de 19,05% no repouso dos avulsos até 15/12/2027 e de 20% depois.",
-      "status": "Publicada",
-      "impacto": "medio",
-      "link": "https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/dezembro/portaria-do-mte-estende-a-mais-categorias-a-compensacao-de-folgas"
     },
     {
       "id": "mps-consulta-publica-ntep-prorrogada",
@@ -500,10 +500,6 @@ window.PAINEL = {
   ],
   "prazos": [
     {
-      "data": "2026-12-16",
-      "txt": "STJ · 1ª Seção encerra sessão virtual do REsp 2.273.095 (contribuição sobre horas extras)"
-    },
-    {
       "data": "2026-12-17",
       "txt": "STF: plenário virtual começa a analisar o referendo da decisão que negou adiar a CBS (ADIs 8.053 e 8.071)"
     },
@@ -602,9 +598,34 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-17",
+      "fonte": "reformatributaria.com",
+      "chamada": "Apuração assistida terá janela mensal, no dia 16, para informar operações não captadas"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "fenacon.org.br",
+      "chamada": "Senado fecha o ano com ajustes na reforma: reciclagem, aviação regional e produtor rural"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "contabeis.com.br",
+      "chamada": "IBS e CBS: valor corrigido por índice provisório exigirá nota de ajuste em até 30 dias"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "contabeis.com.br",
+      "chamada": "Fazenda perde o prazo para divulgar a avaliação do fim da “taxa das blusinhas”"
+    },
+    {
       "data": "2026-12-16",
       "fonte": "fenacon.org.br",
-      "chamada": "MEI: serviços migram para o app da Receita e PGMEI e DASN-SIMEI se unem em fevereiro"
+      "chamada": "CNI prevê corte de 300 mil vagas do Senai com a retenção maior do Sistema S pela Receita"
+    },
+    {
+      "data": "2026-12-16",
+      "fonte": "contabeis.com.br",
+      "chamada": "Empregador doméstico tem até 15/1 para atualizar a jornada no eSocial"
     },
     {
       "data": "2026-12-16",
@@ -614,42 +635,17 @@ window.PAINEL = {
     {
       "data": "2026-12-16",
       "fonte": "conjur.com.br",
-      "chamada": "Receita reconhece crédito presumido de CBS sobre estoques a empresas do Simples"
+      "chamada": "Juíza estende imunidade de ITBI a todo o capital integralizado em imóveis"
     },
     {
       "data": "2026-12-16",
-      "fonte": "reformatributaria.com",
-      "chamada": "Secretário da Receita admite na Câmara que a transição da reforma não será tranquila"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "reformatributaria.com",
-      "chamada": "Pesquisa: só 4% das grandes empresas terminaram de rever contratos para a CBS"
+      "fonte": "fenacon.org.br",
+      "chamada": "MEI: serviços migram para o app da Receita e PGMEI e DASN-SIMEI se unem em fevereiro"
     },
     {
       "data": "2026-12-16",
       "fonte": "migalhas.com.br",
       "chamada": "Advogado autônomo em 2027: o que muda com o CNPJ obrigatório e os novos tributos"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "conjur.com.br",
-      "chamada": "Juíza estende imunidade de ITBI a todo o capital integralizado em imóveis"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "atlaspublico.com.br",
-      "chamada": "Solução de consulta detalha períodos, CNAEs e Cadastur exigidos para o Perse"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "jota.info",
-      "chamada": "STF começa na quinta (17/12) a analisar a decisão que manteve a CBS em janeiro"
-    },
-    {
-      "data": "2026-12-16",
-      "fonte": "contabeis.com.br",
-      "chamada": "Projeto aprovado na Câmara fixa IBS e CBS da passagem aérea na data de emissão do bilhete"
     }
   ]
 };
