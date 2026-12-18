@@ -1,7 +1,29 @@
 window.PAINEL = {
-  "atualizado": "2026-12-18T16:10:00-03:00",
-  "proxima": "2026-12-18T17:40:00-03:00",
+  "atualizado": "2026-12-18T17:46:00-03:00",
+  "proxima": "2026-12-19T08:00:00-03:00",
   "itens": [
+    {
+      "id": "plp-108-2021-teto-simples-votacao-adiada-2027",
+      "data": "2026-12-18",
+      "cat": "Simples e ISS",
+      "orgao": "Câmara dos Deputados",
+      "titulo": "Novo teto do Simples (PLP 108/2021): Câmara deixa a votação para 2027, sem acordo com o governo",
+      "resumo": "O presidente da Câmara adiou para 2027 a votação do projeto que reajusta os limites do Simples Nacional, por falta de acordo com o governo, que estima impacto de R$ 20 bi a R$ 100 bi por ano. O texto em debate elevava o teto de R$ 4,8 milhões para R$ 7 milhões em três anos. Será preciso indicar novo relator. Por ora, valem os limites atuais.",
+      "status": "Votação adiada para 2027",
+      "impacto": "medio",
+      "link": "https://www.jota.info/legislativo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples"
+    },
+    {
+      "id": "portarias-conjuntas-mf-cgibs-16-17-2026-credito-presumido",
+      "data": "2026-12-18",
+      "cat": "CGIBS",
+      "orgao": "Ministério da Fazenda + CGIBS",
+      "titulo": "Portarias MF/CGIBS 16 e 17/2026: crédito presumido de CBS e IBS em 2027 para frete autônomo e produtor rural",
+      "resumo": "Valem para compras de não contribuintes em 2027. Frete de transportador autônomo pessoa física ou MEI: 4,48% de CBS e 0,054% de IBS. Produtor rural: quatro grupos por NCM, de 2,32% a 4,36% de CBS (0,022% a 0,040% de IBS), 3,12% no geral e 1,58% para o integrado. Divulgadas pelo CGIBS em 18/12; confira a NCM no documento fiscal.",
+      "status": "Publicadas; efeitos em 1/1/2027",
+      "impacto": "alto",
+      "link": "https://cgibs.gov.br/portarias-conjuntas"
+    },
     {
       "id": "simples-mei-reenquadramento-excesso-receita-2027",
       "data": "2026-12-18",
@@ -539,6 +561,10 @@ window.PAINEL = {
       "txt": "Novo Regimento Interno da Receita Federal passa a produzir efeitos (Portaria MF 3.709)"
     },
     {
+      "data": "2026-12-30",
+      "txt": "Pagamento do lote residual de restituição do IRPF 2026 (consulta a partir de 22/12)"
+    },
+    {
       "data": "2026-12-31",
       "txt": "Programa Nacional de Conformidade (IBS/CBS): retificar inconsistências"
     },
@@ -631,6 +657,21 @@ window.PAINEL = {
     {
       "data": "2026-12-18",
       "fonte": "migalhas.com.br",
+      "chamada": "STF valida envio de dados fiscais da Receita ao MP Eleitoral sem ordem judicial"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "conjur.com.br",
+      "chamada": "Portaria fixa o crédito presumido de CBS e IBS nas compras de produtor rural em 2027"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "jota.info",
+      "chamada": "Governo barra o reajuste do Simples e a votação do novo teto fica para 2027"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "migalhas.com.br",
       "chamada": "Supremo fecha em 7 a 3 o referendo que mantém CBS e IBS a partir de janeiro"
     },
     {
@@ -655,11 +696,6 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-18",
-      "fonte": "fenacon.org.br",
-      "chamada": "Relator do projeto do Simples mantém proposta de novo teto de R$ 7 milhões"
-    },
-    {
-      "data": "2026-12-18",
       "fonte": "reformatributaria.com",
       "chamada": "Uso de crédito de PIS/Cofins na CBS depende de aval da Receita e pode levar até 5 meses"
     },
@@ -667,16 +703,6 @@ window.PAINEL = {
       "data": "2026-12-18",
       "fonte": "fenacon.org.br",
       "chamada": "Secretário da Receita promete apoio a quem não estiver pronto para a CBS em janeiro"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "migalhas.com.br",
-      "chamada": "Juíza de SP tira IBS e CBS da base do ICMS em liminar; em Goiânia, pedido igual foi negado"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "conjur.com.br",
-      "chamada": "Parecer da Receita barra o uso de crédito judicial de PIS/Cofins para quitar a CBS"
     }
   ]
 };
