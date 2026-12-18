@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-18T13:40:00-03:00",
-  "proxima": "2026-12-18T16:00:00-03:00",
+  "atualizado": "2026-12-18T16:10:00-03:00",
+  "proxima": "2026-12-18T17:40:00-03:00",
   "itens": [
     {
       "id": "simples-mei-reenquadramento-excesso-receita-2027",
@@ -12,6 +12,28 @@ window.PAINEL = {
       "status": "Prazo de 4 a 29/1/2027",
       "impacto": "medio",
       "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7"
+    },
+    {
+      "id": "atc-rfb-cgibs-16-2026-nt-2025-002-v1-61-nfe",
+      "data": "2026-12-18",
+      "cat": "Obrigações",
+      "orgao": "Receita Federal · CGIBS",
+      "titulo": "NF-e e NFC-e: Ato Técnico Conjunto 16/2026 aprova a versão 1.61 da Nota Técnica 2025.002-RTC (IBS e CBS)",
+      "resumo": "O ato, de 15/12 e divulgado pelo Comitê Gestor em 18/12, aprova a versão 1.61 da nota técnica que adapta a NF-e (modelo 55) e a NFC-e (modelo 65) ao IBS e à CBS. A versão ajusta sete regras de validação (N11-10, UB24-10, UB24a-10, UB25-10, UB43-10, UB43a-10 e UB44-10), com aplicação imediata. Vale repassar ao fornecedor do emissor.",
+      "status": "Publicado; ajustes de aplicação imediata",
+      "impacto": "medio",
+      "link": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
+    },
+    {
+      "id": "stf-adis-8053-8071-adiamento-cbs",
+      "data": "2026-12-18",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário (sessão virtual)",
+      "titulo": "STF mantém a CBS e o IBS em 1/1/2027: plenário referenda, por 7 a 3, a negativa das liminares (ADIs 8.053 e 8.071)",
+      "resumo": "O plenário virtual confirmou a decisão de Toffoli que negou as liminares das confederações: a dispensa da noventena para as alíquotas de referência não fere, em análise preliminar, as garantias do contribuinte. Fux, André Mendonça e Nunes Marques votaram por aplicar a noventena só à CBS. O cronograma segue; o mérito ainda será julgado.",
+      "status": "Liminares negadas (7 a 3); mérito pendente",
+      "impacto": "alto",
+      "link": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
     },
     {
       "id": "congresso-veto-primeiro-emprego-pl-5228-2019",
@@ -56,17 +78,6 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "medio",
       "link": "https://cgibs.gov.br/atos-conjuntos"
-    },
-    {
-      "id": "stf-adis-8053-8071-adiamento-cbs",
-      "data": "2026-12-17",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário (sessão virtual)",
-      "titulo": "STF forma maioria para manter a CBS e o IBS em 1/1/2027 (ADIs 8.053 e 8.071)",
-      "resumo": "No referendo da decisão de Toffoli que negou as liminares das confederações, seis ministros já votaram por manter o cronograma da reforma: a falta da noventena não fere o núcleo da garantia, pois a anterioridade anual foi preservada. A sessão virtual extraordinária termina em 18/12 (12h ou 23h59, conforme a fonte).",
-      "status": "Maioria formada (6 a 0); sessão termina em 18/12",
-      "impacto": "alto",
-      "link": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
     },
     {
       "id": "portaria-mf-3709-2026-regimento-rfb",
@@ -504,10 +515,6 @@ window.PAINEL = {
       "txt": "DCTFWeb anual do 13º salário e recolhimento previdenciário do 13º"
     },
     {
-      "data": "2026-12-18",
-      "txt": "STF: termina a sessão virtual do referendo da decisão que negou adiar a CBS (ADIs 8.053 e 8.071)"
-    },
-    {
       "data": "2026-12-20",
       "txt": "Simples Nacional 2027: cancelar pedido de opção e revisar receitas no PGDAS-D"
     },
@@ -624,6 +631,16 @@ window.PAINEL = {
     {
       "data": "2026-12-18",
       "fonte": "migalhas.com.br",
+      "chamada": "Supremo fecha em 7 a 3 o referendo que mantém CBS e IBS a partir de janeiro"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "reformatributaria.com",
+      "chamada": "Vara federal de SP dá 90 dias sem CBS a uma confecção, na contramão do STF"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "migalhas.com.br",
       "chamada": "Recesso forense começa domingo; prazos processuais voltam a correr só depois de 20/1"
     },
     {
@@ -650,16 +667,6 @@ window.PAINEL = {
       "data": "2026-12-18",
       "fonte": "fenacon.org.br",
       "chamada": "Secretário da Receita promete apoio a quem não estiver pronto para a CBS em janeiro"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "reformatributaria.com",
-      "chamada": "Ministro da Fazenda estima custo de R$ 100 bi com novo teto do Simples e se opõe à votação"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "reformatributaria.com",
-      "chamada": "Receita fecha transações de cerca de R$ 30 bi com os grupos Americanas e Raízen"
     },
     {
       "data": "2026-12-17",
