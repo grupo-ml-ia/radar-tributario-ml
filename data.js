@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-18T10:09:00-03:00",
-  "proxima": "2026-12-18T13:30:00-03:00",
+  "atualizado": "2026-12-18T13:40:00-03:00",
+  "proxima": "2026-12-18T16:00:00-03:00",
   "itens": [
     {
       "id": "simples-mei-reenquadramento-excesso-receita-2027",
@@ -67,6 +67,28 @@ window.PAINEL = {
       "status": "Maioria formada (6 a 0); sessão termina em 18/12",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
+    },
+    {
+      "id": "portaria-mf-3709-2026-regimento-rfb",
+      "data": "2026-12-17",
+      "cat": "Receita Federal",
+      "orgao": "Ministério da Fazenda · Receita Federal",
+      "titulo": "Portaria MF 3.709/2026 aprova novo Regimento Interno da Receita Federal, com efeitos em 30/12",
+      "resumo": "Publicada em edição extra do DOU de 17/12. Parte das delegacias passa a ser especializada em fiscalização e em gestão do crédito tributário, e surgem delegacias voltadas ao combate a contrabando e descaminho. Atividades como cadastro e Simples Nacional são nacionalizadas. Pode mudar a unidade que cuida de processos e fiscalizações.",
+      "status": "Publicada; efeitos em 30/12/2026",
+      "impacto": "baixo",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional"
+    },
+    {
+      "id": "rfb-cnpj-produtor-rural-todos-estados",
+      "data": "2026-12-17",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "Inscrição no CNPJ do produtor rural pessoa física é estendida a todos os estados",
+      "resumo": "O serviço, antes restrito a São Paulo e Alagoas, passou a valer no país todo. Quem já tem CNPJ nesses dois estados não precisa alterar o cadastro nem pedir nova inscrição. Produtor com receita anual a partir de R$ 3,6 milhões é contribuinte de IBS e CBS; abaixo disso, pode optar pelo regime regular, com efeito no mês seguinte ao pedido.",
+      "status": "Orientação divulgada",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas"
     },
     {
       "id": "stj-resp-2273095-horas-extras-contribuicao",
@@ -188,6 +210,17 @@ window.PAINEL = {
       "status": "Publicada; em vigor em 1/1/2027",
       "impacto": "alto",
       "link": "https://www.contabeis.com.br/noticias/81924/retencao-na-fonte-mudancas-em-irrf-e-csll-comecam-em-2027/"
+    },
+    {
+      "id": "rfb-decripto-leiaute-2-0",
+      "data": "2026-12-16",
+      "cat": "Obrigações",
+      "orgao": "Receita Federal",
+      "titulo": "DeCripto: leiaute 2.0 e manual atualizado valem a partir da apuração de dezembro de 2026",
+      "resumo": "A Receita publicou em 16/12 a versão 2.0 do leiaute da DeCripto e atualizou o manual. A mudança atinge só prestadores de serviços de criptoativos e detalha os vínculos do prestador com o Brasil e com outros países do padrão internacional de troca de informações. O novo leiaute já vale para a declaração entregue em janeiro de 2027.",
+      "status": "Publicado; uso a partir da apuração de dez/2026",
+      "impacto": "baixo",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto"
     },
     {
       "id": "ce-alece-ipva-apps-itcmd-devedor-contumaz",
@@ -399,28 +432,6 @@ window.PAINEL = {
       "link": "https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-12-10-federal-despacho-confaz-no-59-2026-publicados-ajustes-sinief-com-alteracoes-em-documentos-fiscais-eletronicos-e-na-efd-i"
     },
     {
-      "id": "stj-tema-1362-habilitacao-credito",
-      "data": "2026-12-09",
-      "cat": "Judiciário",
-      "orgao": "STJ · 1ª Seção",
-      "titulo": "STJ (Tema 1.362): IRPJ e CSLL incidem quando a Receita defere a habilitação do crédito judicial",
-      "resumo": "Para créditos ilíquidos reconhecidos em decisão transitada em julgado, a Seção entendeu que a renda se torna tributável no deferimento da habilitação pela Receita Federal, e não no trânsito em julgado nem na homologação da compensação. Glosa posterior não afasta a tributação.",
-      "status": "Julgado",
-      "impacto": "alto",
-      "link": "https://www.migalhas.com.br/quentes/470209/irpj-e-csll-incidem-apos-habilitacao-de-credito-tributario-decide-stj"
-    },
-    {
-      "id": "stj-eresp-2134586-pis-cofins-aliquota-zero",
-      "data": "2026-12-09",
-      "cat": "Judiciário",
-      "orgao": "STJ · 1ª Seção",
-      "titulo": "STJ nega crédito de PIS/Cofins sobre insumos com alíquota zero (EREsp 2.134.586 e outros)",
-      "resumo": "Por maioria, a Seção decidiu que não há crédito na não cumulatividade para insumos adquiridos com alíquota zero, mesmo com saída tributada, por falta de previsão legal. Alíquota zero não se equipara a isenção para esse fim. A divergência entre as Turmas foi resolvida a favor da Fazenda.",
-      "status": "Julgado",
-      "impacto": "alto",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/stj-rejeita-equiparacao-entre-isencao-e-aliquota-zero-para-fins-de-creditamento-de-pis-e-cofins/"
-    },
-    {
       "id": "pl-2331-2022-condecine-streaming",
       "data": "2026-12-09",
       "cat": "Congresso",
@@ -443,17 +454,6 @@ window.PAINEL = {
       "link": "https://mais.opovo.com.br/jornal/dom/2026/12/06/elmano-confirma-nova-edicao-do-decreto-papai-noel-em-breve.html"
     },
     {
-      "id": "portaria-rfb-767-2026-transacao",
-      "data": "2026-12-04",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal",
-      "titulo": "Portaria RFB 767/2026 altera a transação no contencioso administrativo fiscal",
-      "resumo": "Muda a Portaria RFB 555/2025. Admite precatórios e direitos creditórios para amortizar a dívida e define faixas: transação individual a partir de R$ 10 milhões, simplificada entre R$ 1 milhão e R$ 10 milhões e só por edital abaixo disso. A proposta suspende o trâmite dos créditos incluídos.",
-      "status": "Em vigor",
-      "impacto": "alto",
-      "link": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/12/Port.-RFB-no-767-2026.pdf"
-    },
-    {
       "id": "stf-adi-7370-refis-i-parcelas-infimas",
       "data": "2026-12-04",
       "cat": "Judiciário",
@@ -463,17 +463,6 @@ window.PAINEL = {
       "status": "Pedido de vista",
       "impacto": "medio",
       "link": "https://conjur.com.br/2026-dez-04/stf-suspende-novamente-analise-sobre-exclusao-do-refis-em-casos-de-parcelas-infimas/"
-    },
-    {
-      "id": "decreto-13194-2026-regulamento-cbs",
-      "data": "2026-12-02",
-      "cat": "Leis e decretos",
-      "orgao": "Presidência da República",
-      "titulo": "Decreto 13.194/2026 revisa o Regulamento da CBS (Decreto 12.955/2026)",
-      "resumo": "Publicado em edição extra de 2/12. Ajusta regras de brindes e doações, pagamento antecipado, ordem de extinção de débitos, ressarcimento, serviços financeiros e correção de erros com substituição do documento fiscal. A maior parte vale desde a publicação; trechos da Zona Franca, a partir de 1/1/2027.",
-      "status": "Em vigor",
-      "impacto": "alto",
-      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
     },
     {
       "id": "esocial-jornada-6x1-codigos",
@@ -537,6 +526,10 @@ window.PAINEL = {
     {
       "data": "2026-12-30",
       "txt": "Refis 2026 do Ceará: pagamento da 1ª parcela ou cota única"
+    },
+    {
+      "data": "2026-12-30",
+      "txt": "Novo Regimento Interno da Receita Federal passa a produzir efeitos (Portaria MF 3.709)"
     },
     {
       "data": "2026-12-31",
@@ -660,6 +653,16 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-17",
+      "fonte": "reformatributaria.com",
+      "chamada": "Ministro da Fazenda estima custo de R$ 100 bi com novo teto do Simples e se opõe à votação"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "reformatributaria.com",
+      "chamada": "Receita fecha transações de cerca de R$ 30 bi com os grupos Americanas e Raízen"
+    },
+    {
+      "data": "2026-12-17",
       "fonte": "migalhas.com.br",
       "chamada": "Juíza de SP tira IBS e CBS da base do ICMS em liminar; em Goiânia, pedido igual foi negado"
     },
@@ -667,16 +670,6 @@ window.PAINEL = {
       "data": "2026-12-17",
       "fonte": "conjur.com.br",
       "chamada": "Parecer da Receita barra o uso de crédito judicial de PIS/Cofins para quitar a CBS"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "contabeis.com.br",
-      "chamada": "Relatório do PLP do Simples prevê contribuição patronal para quem contratar MEI"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "reformatributaria.com",
-      "chamada": "Fazenda vê alta de até 0,5 ponto na CBS com benefícios a produtor rural e filantrópicas"
     }
   ]
 };
