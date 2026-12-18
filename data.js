@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-18T08:12:00-03:00",
-  "proxima": "2026-12-18T10:00:00-03:00",
+  "atualizado": "2026-12-18T10:09:00-03:00",
+  "proxima": "2026-12-18T13:30:00-03:00",
   "itens": [
     {
       "id": "simples-mei-reenquadramento-excesso-receita-2027",
@@ -63,8 +63,8 @@ window.PAINEL = {
       "cat": "Judiciário",
       "orgao": "STF · Plenário (sessão virtual)",
       "titulo": "STF forma maioria para manter a CBS e o IBS em 1/1/2027 (ADIs 8.053 e 8.071)",
-      "resumo": "No referendo da decisão de Toffoli que negou as liminares das confederações, seis ministros já votaram por manter o cronograma da reforma: a falta da noventena não fere o núcleo da garantia, pois a anterioridade anual foi preservada. A sessão virtual extraordinária termina em 18/12, às 12h.",
-      "status": "Maioria formada (6 a 0); sessão termina em 18/12, às 12h",
+      "resumo": "No referendo da decisão de Toffoli que negou as liminares das confederações, seis ministros já votaram por manter o cronograma da reforma: a falta da noventena não fere o núcleo da garantia, pois a anterioridade anual foi preservada. A sessão virtual extraordinária termina em 18/12 (12h ou 23h59, conforme a fonte).",
+      "status": "Maioria formada (6 a 0); sessão termina em 18/12",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
     },
@@ -179,6 +179,17 @@ window.PAINEL = {
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas"
     },
     {
+      "id": "in-rfb-2356-2026-retencao-irrf-csll",
+      "data": "2026-12-16",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "IN RFB 2.356/2026: retenção na fonte fica só com IRRF e CSLL a partir de 1/1/2027, sem PIS/Cofins",
+      "resumo": "Publicada em edição extra do DOU de 16/12, consolida as regras de retenção e revoga 20 instruções normativas. Entre empresas, a retenção de contribuições cai de 4,65% para 1% (só CSLL). Nos pagamentos de órgãos federais, passa a 2,2% (bens) ou 5,8% (serviços em geral). As informações vão na EFD-Reinf e na DCTFWeb. Exige ajuste de sistemas.",
+      "status": "Publicada; em vigor em 1/1/2027",
+      "impacto": "alto",
+      "link": "https://www.contabeis.com.br/noticias/81924/retencao-na-fonte-mudancas-em-irrf-e-csll-comecam-em-2027/"
+    },
+    {
       "id": "ce-alece-ipva-apps-itcmd-devedor-contumaz",
       "data": "2026-12-15",
       "cat": "SEFAZ",
@@ -278,6 +289,17 @@ window.PAINEL = {
       "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
     },
     {
+      "id": "cgibs-ato-conjunto-13-2026",
+      "data": "2026-12-15",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 13/2026: correção pelo IPCA dos valores dos regulamentos da CBS e do IBS",
+      "resumo": "Assinado em 14/12 e divulgado pelo CGIBS em 15/12. Define como o IPCA atualiza, entre outros, o limite de receita do produtor rural não contribuinte, os redutores de ajuste e social de imóveis, a receita que enquadra pessoas físicas no regime regular e a UPF. Sem índice divulgado a tempo, usa-se a média de 12 meses, com nota de ajuste depois.",
+      "status": "Em vigor",
+      "impacto": "medio",
+      "link": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
+    },
+    {
       "id": "cgibs-ato-conjunto-12-2026",
       "data": "2026-12-14",
       "cat": "CGIBS",
@@ -353,17 +375,6 @@ window.PAINEL = {
       "status": "Consulta aberta",
       "impacto": "medio",
       "link": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep"
-    },
-    {
-      "id": "stj-tema-1427-odonto-hospitalar",
-      "data": "2026-12-10",
-      "cat": "Judiciário",
-      "orgao": "STJ · 1ª Seção",
-      "titulo": "STJ fixa tese: cirurgia odontológica é serviço hospitalar para alíquota reduzida de IRPJ e CSLL (Tema 1.427)",
-      "resumo": "Em repetitivo julgado por unanimidade, a Seção decidiu que serviços odontológicos com procedimento cirúrgico contam como hospitalares, desde que a prestadora seja sociedade empresária e siga as normas da Anvisa. Consultas e tratamentos simples ficam de fora da alíquota reduzida.",
-      "status": "Tese fixada",
-      "impacto": "alto",
-      "link": "https://conjur.com.br/2026-dez-11/cirurgias-odontologicas-sao-hospitalares-para-fins-de-tributacao-diz-stj/"
     },
     {
       "id": "decreto-13200-2026-combustiveis",
@@ -465,17 +476,6 @@ window.PAINEL = {
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"
     },
     {
-      "id": "cgibs-resolucao-23-2026-regulamento-ibs",
-      "data": "2026-12-02",
-      "cat": "CGIBS",
-      "orgao": "CGIBS",
-      "titulo": "Resolução CGIBS nº 23/2026 atualiza o Regulamento do IBS em linha com o decreto da CBS",
-      "resumo": "Altera a Resolução CGIBS 6/2026 e replica, em grande parte, as mudanças do Decreto 13.194. As diferenças estão na Zona Franca de Manaus e nas áreas de livre comércio, na DeRE e nas revogações. Vale desde 2/12, com artigos que só entram em 1/1/2027 e em 1/1/2029.",
-      "status": "Em vigor",
-      "impacto": "alto",
-      "link": "https://cgibs.gov.br/upload/arquivos/202612/02165956-resolucao-cgibs-n-23-2026.pdf"
-    },
-    {
       "id": "esocial-jornada-6x1-codigos",
       "data": "2026-12-01",
       "cat": "Obrigações",
@@ -516,11 +516,15 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-18",
-      "txt": "STF: termina às 12h a sessão virtual do referendo da decisão que negou adiar a CBS (ADIs 8.053 e 8.071)"
+      "txt": "STF: termina a sessão virtual do referendo da decisão que negou adiar a CBS (ADIs 8.053 e 8.071)"
     },
     {
       "data": "2026-12-20",
       "txt": "Simples Nacional 2027: cancelar pedido de opção e revisar receitas no PGDAS-D"
+    },
+    {
+      "data": "2026-12-20",
+      "txt": "Início do recesso forense: prazos processuais suspensos até 20/1/2027 (CPC, art. 220)"
     },
     {
       "data": "2026-12-23",
@@ -561,6 +565,10 @@ window.PAINEL = {
     {
       "data": "2027-01-01",
       "txt": "IRRF de 5% sobre LCI, LCA, CRI, CRA e LIG emitidos a partir desta data (Lei 15.588)"
+    },
+    {
+      "data": "2027-01-01",
+      "txt": "Retenção na fonte: sai PIS/Cofins e fica 1% de CSLL entre empresas (IN RFB 2.356)"
     },
     {
       "data": "2027-01-07",
@@ -622,6 +630,26 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-18",
+      "fonte": "migalhas.com.br",
+      "chamada": "Recesso forense começa domingo; prazos processuais voltam a correr só depois de 20/1"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "reformatributaria.com",
+      "chamada": "Guia mostra quais pessoas físicas precisam do CNPJ técnico para pagar CBS e IBS em 2027"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "contabeis.com.br",
+      "chamada": "Nota técnica da NFS-e corrige o total de ajustes do ISS exibido no DANFSe"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "fenacon.org.br",
+      "chamada": "Relator do projeto do Simples mantém proposta de novo teto de R$ 7 milhões"
+    },
+    {
+      "data": "2026-12-18",
       "fonte": "reformatributaria.com",
       "chamada": "Uso de crédito de PIS/Cofins na CBS depende de aval da Receita e pode levar até 5 meses"
     },
@@ -629,21 +657,6 @@ window.PAINEL = {
       "data": "2026-12-18",
       "fonte": "fenacon.org.br",
       "chamada": "Secretário da Receita promete apoio a quem não estiver pronto para a CBS em janeiro"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "reformatributaria.com",
-      "chamada": "Fazenda quer negociar em 2027 o Imposto Seletivo definitivo, para valer a partir de 2028"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "migalhas.com.br",
-      "chamada": "TJ/RJ mantém honorários contra o Estado por cobrança de ICMS que já estava pago"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "conjur.com.br",
-      "chamada": "Escala 5x2 leva a jornada diária maior no transporte coletivo de Florianópolis"
     },
     {
       "data": "2026-12-17",
@@ -659,11 +672,6 @@ window.PAINEL = {
       "data": "2026-12-17",
       "fonte": "contabeis.com.br",
       "chamada": "Relatório do PLP do Simples prevê contribuição patronal para quem contratar MEI"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "contabeis.com.br",
-      "chamada": "EFD-Contribuições ganha versão 6.2.1 do programa; a 6.2.0 transmite só até 27/12"
     },
     {
       "data": "2026-12-17",
