@@ -1,7 +1,51 @@
 window.PAINEL = {
-  "atualizado": "2026-12-17T17:44:00-03:00",
-  "proxima": "2026-12-18T08:00:00-03:00",
+  "atualizado": "2026-12-18T08:12:00-03:00",
+  "proxima": "2026-12-18T10:00:00-03:00",
   "itens": [
+    {
+      "id": "simples-mei-reenquadramento-excesso-receita-2027",
+      "data": "2026-12-18",
+      "cat": "Simples e ISS",
+      "orgao": "CGSN · Receita Federal",
+      "titulo": "MEI desenquadrado por excesso de receita em 2026 (até R$ 110 mil) poderá voltar ao SIMEI em janeiro",
+      "resumo": "Com base na LC 238/2026 e na Portaria Conjunta RFB/PGFN 740/2026, quem comunicou excesso de receita de até 20% volta automaticamente a ser MEI em 1/1/2027. Quem passou de 20%, dentro do teto de R$ 110 mil, precisa pedir o reenquadramento no Portal do Simples de 4 a 29/1/2027. Desenquadramento de ofício por outro motivo fica de fora.",
+      "status": "Prazo de 4 a 29/1/2027",
+      "impacto": "medio",
+      "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7"
+    },
+    {
+      "id": "congresso-veto-primeiro-emprego-pl-5228-2019",
+      "data": "2026-12-17",
+      "cat": "Previdenciário",
+      "orgao": "Congresso Nacional",
+      "titulo": "Congresso derruba veto e Contrato de Primeiro Emprego vira lei: contribuição patronal de 10% e FGTS menor",
+      "resumo": "Em sessão conjunta de 17/12, foi rejeitado o veto total ao PL 5.228/2019. Na contratação de jovens de 18 a 29 anos em primeiro emprego, a contribuição previdenciária patronal cai de 20% para 10% e o FGTS de 8% para 2% (microempresa), 4% (EPP e entidades sem fins lucrativos) ou 6% (demais). Contrato de 6 a 24 meses.",
+      "status": "Veto derrubado; aguardando promulgação",
+      "impacto": "alto",
+      "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+    },
+    {
+      "id": "congresso-vetos-17-12-esporte-informatica-fust",
+      "data": "2026-12-17",
+      "cat": "Congresso",
+      "orgao": "Congresso Nacional",
+      "titulo": "Vetos derrubados: isenção de II e IPI para material esportivo e incentivos de informática sem prazo de 5 anos",
+      "resumo": "Na mesma sessão, o Congresso restabeleceu a isenção de Imposto de Importação e IPI para equipamentos esportivos sem similar nacional (Lei Geral do Esporte), dispensou o limite de cinco anos para os incentivos da Lei de Informática e do Padis, que vão até 2073, e estendeu até 2031 o desconto de metade da contribuição ao Fust.",
+      "status": "Vetos derrubados; aguardando promulgação",
+      "impacto": "medio",
+      "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+    },
+    {
+      "id": "rfb-dirbi-38-novos-itens-in-2353",
+      "data": "2026-12-17",
+      "cat": "Obrigações",
+      "orgao": "Receita Federal",
+      "titulo": "Dirbi passa de 173 para 211 benefícios e inclui a CBS a partir de janeiro de 2027 (IN RFB 2.353/2026)",
+      "resumo": "A Receita divulgou orientação sobre o novo Anexo Único da Dirbi: 38 itens novos (174 a 211), inclusão da CBS e ajustes nos de PIS/Cofins. Os novos itens são declarados a partir da apuração de janeiro de 2027, com entrega até 20/3/2027. Vale conferir se os benefícios usados pela empresa entraram na lista.",
+      "status": "Em vigor; novos itens a partir de jan/2027",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi"
+    },
     {
       "id": "cgibs-atos-conjuntos-16-17-18-2026",
       "data": "2026-12-17",
@@ -12,6 +56,17 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "medio",
       "link": "https://cgibs.gov.br/atos-conjuntos"
+    },
+    {
+      "id": "stf-adis-8053-8071-adiamento-cbs",
+      "data": "2026-12-17",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário (sessão virtual)",
+      "titulo": "STF forma maioria para manter a CBS e o IBS em 1/1/2027 (ADIs 8.053 e 8.071)",
+      "resumo": "No referendo da decisão de Toffoli que negou as liminares das confederações, seis ministros já votaram por manter o cronograma da reforma: a falta da noventena não fere o núcleo da garantia, pois a anterioridade anual foi preservada. A sessão virtual extraordinária termina em 18/12, às 12h.",
+      "status": "Maioria formada (6 a 0); sessão termina em 18/12, às 12h",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-17/stf-forma-maioria-para-manter-o-cronograma-de-implementacao-da-reforma-tributaria/"
     },
     {
       "id": "stj-resp-2273095-horas-extras-contribuicao",
@@ -34,17 +89,6 @@ window.PAINEL = {
       "status": "Aprovado no Senado; vai à Câmara",
       "impacto": "medio",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
-    },
-    {
-      "id": "stf-adis-8053-8071-adiamento-cbs",
-      "data": "2026-12-16",
-      "cat": "Judiciário",
-      "orgao": "STF · Min. Dias Toffoli",
-      "titulo": "STF: Toffoli nega liminares que pediam o adiamento da CBS (ADIs 8.053 e 8.071)",
-      "resumo": "Em 16/12, o relator negou as cautelares das confederações que invocavam a noventena para adiar a reforma: a anterioridade anual já protegeria o contribuinte. A CBS segue prevista para 1/1/2027. No referendo, em sessão virtual extraordinária até 18/12, às 12h, Dino, Zanin, Cármen Lúcia e Moraes já acompanharam o relator.",
-      "status": "Liminar negada; referendo com 5 votos a favor, até 18/12",
-      "impacto": "alto",
-      "link": "https://conjur.com.br/2026-dez-17/embargado-ate-11h-stf-comeca-a-analisar-decisao-que-negou-adiamento-da-reforma-tributaria/"
     },
     {
       "id": "pl-6155-2026",
@@ -135,17 +179,6 @@ window.PAINEL = {
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas"
     },
     {
-      "id": "rfb-decripto-leiaute-2-0",
-      "data": "2026-12-16",
-      "cat": "Obrigações",
-      "orgao": "Receita Federal",
-      "titulo": "DeCripto: Receita publica a versão 2.0 do leiaute e atualiza o manual da declaração de criptoativos",
-      "resumo": "Publicada em 16/12, a nova versão vale só para prestadoras de serviços de criptoativos e detalha os vínculos da empresa com o Brasil e com outros países que trocam informações pelo padrão internacional Crypto-Asset Reporting Framework. Deve ser usada a partir da apuração de dezembro de 2026, com entrega em janeiro de 2027.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto"
-    },
-    {
       "id": "ce-alece-ipva-apps-itcmd-devedor-contumaz",
       "data": "2026-12-15",
       "cat": "SEFAZ",
@@ -177,17 +210,6 @@ window.PAINEL = {
       "status": "Reclamação procedente",
       "impacto": "alto",
       "link": "https://rotadajurisprudencia.com.br/2026/12/stf-reconhece-adi-ajuizada-por-entidade-de-classe-como-acao-em-curso-para-fins-da-ressalva-a-modulacao-dos-efeitos-do-tema-1-093-sobre-icms-difal/"
-    },
-    {
-      "id": "cgibs-ato-conjunto-13-2026",
-      "data": "2026-12-15",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 13/2026: valores dos regulamentos da CBS e do IBS serão corrigidos pelo IPCA",
-      "resumo": "Assinado em 14/12 e divulgado em 15/12. Manda atualizar pelo IPCA valores em reais dos regulamentos, como limite de receita do produtor rural, redutores de imóveis e redutor social. Para 2027 vale o IPCA acumulado de fevereiro de 2025 a outubro de 2026. Os valores atualizados sairão nos sites do CGIBS e da Receita.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
     },
     {
       "id": "ce-pec-ibs-reparticao-municipios",
@@ -243,17 +265,6 @@ window.PAINEL = {
       "status": "Prazo em aberto",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
-    },
-    {
-      "id": "simples-pgdas-d-2027-api-documentacao",
-      "data": "2026-12-15",
-      "cat": "Simples e ISS",
-      "orgao": "Receita Federal · CGSN",
-      "titulo": "PGDAS-D 2027: Receita divulga a documentação da nova API e material de apoio à nova versão",
-      "resumo": "A documentação técnica está no portal Receita Integra e o material de apoio, no Portal do Simples Nacional. A nova versão muda a classificação de atividades por causa da reforma do consumo. A API passa a funcionar em 1/2/2027, para as declarações da apuração de janeiro de 2027; até lá, escritórios e desenvolvedores devem adaptar os sistemas.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-documentacao-da-nova-api-do-pgdas-d"
     },
     {
       "id": "stj-pauta-dezembro-horas-extras-bonus",
@@ -421,17 +432,6 @@ window.PAINEL = {
       "link": "https://mais.opovo.com.br/jornal/dom/2026/12/06/elmano-confirma-nova-edicao-do-decreto-papai-noel-em-breve.html"
     },
     {
-      "id": "mp-1404-2026-aereas-irrf",
-      "data": "2026-12-04",
-      "cat": "Leis e decretos",
-      "orgao": "Presidência da República",
-      "titulo": "MP 1.404/2026: IRRF de 3% no leasing de aeronaves até 2027 e crédito para as aéreas",
-      "resumo": "Fixa em 3% o IRRF sobre remessas ao exterior por arrendamento de aeronaves e motores por empresas de transporte aéreo regular, para fatos geradores até 31/12/2027, mediante termo de compromisso com a Receita. A parte tributária vale a partir de 1/1/2027. Também autoriza financiamento de capital de giro ao setor.",
-      "status": "Em vigor (MP)",
-      "impacto": "medio",
-      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1404.htm"
-    },
-    {
       "id": "portaria-rfb-767-2026-transacao",
       "data": "2026-12-04",
       "cat": "Receita Federal",
@@ -485,17 +485,6 @@ window.PAINEL = {
       "status": "Prazo em aberto",
       "impacto": "alto",
       "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
-    },
-    {
-      "id": "stf-re-1538549-cofins-importacao-noventena",
-      "data": "2026-12-01",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário",
-      "titulo": "STF reconhece repercussão geral sobre a volta do adicional de 1% da Cofins-Importação (RE 1.538.549)",
-      "resumo": "Por unanimidade, o Plenário vai decidir se a retomada do adicional, após a perda de eficácia das MPs 774 e 794 de 2017, devia respeitar a noventena. O mérito não foi julgado e não há data. O resultado afeta a cobrança do período discutido e pedidos de restituição de importadores.",
-      "status": "Repercussão geral reconhecida",
-      "impacto": "medio",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/stf-reconhece-repercussao-geral-sobre-restabelecimento-da-cobranca-do-adicional-de-1-da-cofins-importacao-e-aplicacao-da-noventena/"
     },
     {
       "id": "pgfn-editais-pgdau-6-10-2026",
@@ -598,6 +587,10 @@ window.PAINEL = {
       "txt": "Adesão aos Editais PGDAU 6 e 10/2026 (transação PGFN) até 19h"
     },
     {
+      "data": "2027-01-29",
+      "txt": "MEI com excesso de receita acima de 20% (até R$ 110 mil): pedir reenquadramento no SIMEI, de 4 a 29/1"
+    },
+    {
       "data": "2027-02-01",
       "txt": "Nova API do PGDAS-D entra em operação (apuração de janeiro de 2027)"
     },
@@ -608,6 +601,10 @@ window.PAINEL = {
     {
       "data": "2027-02-26",
       "txt": "CBS de janeiro: valor estimado até o último dia útil de fevereiro (AC 15/2026)"
+    },
+    {
+      "data": "2027-03-20",
+      "txt": "Dirbi de janeiro de 2027, já com os 38 novos itens e a CBS (IN RFB 2.353)"
     },
     {
       "data": "2027-04-01",
@@ -624,24 +621,39 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-18",
+      "fonte": "reformatributaria.com",
+      "chamada": "Uso de crédito de PIS/Cofins na CBS depende de aval da Receita e pode levar até 5 meses"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "fenacon.org.br",
+      "chamada": "Secretário da Receita promete apoio a quem não estiver pronto para a CBS em janeiro"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "reformatributaria.com",
+      "chamada": "Fazenda quer negociar em 2027 o Imposto Seletivo definitivo, para valer a partir de 2028"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "migalhas.com.br",
+      "chamada": "TJ/RJ mantém honorários contra o Estado por cobrança de ICMS que já estava pago"
+    },
+    {
+      "data": "2026-12-17",
+      "fonte": "conjur.com.br",
+      "chamada": "Escala 5x2 leva a jornada diária maior no transporte coletivo de Florianópolis"
+    },
+    {
       "data": "2026-12-17",
       "fonte": "migalhas.com.br",
       "chamada": "Juíza de SP tira IBS e CBS da base do ICMS em liminar; em Goiânia, pedido igual foi negado"
     },
     {
       "data": "2026-12-17",
-      "fonte": "reformatributaria.com",
-      "chamada": "Ministro da Fazenda: banca que estoura o teto do lucro presumido deve ir para o lucro real"
-    },
-    {
-      "data": "2026-12-17",
       "fonte": "conjur.com.br",
       "chamada": "Parecer da Receita barra o uso de crédito judicial de PIS/Cofins para quitar a CBS"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "reformatributaria.com",
-      "chamada": "Receita fecha transações de cerca de R$ 30 bi com os grupos Americanas e Raízen"
     },
     {
       "data": "2026-12-17",
@@ -657,21 +669,6 @@ window.PAINEL = {
       "data": "2026-12-17",
       "fonte": "reformatributaria.com",
       "chamada": "Fazenda vê alta de até 0,5 ponto na CBS com benefícios a produtor rural e filantrópicas"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "reformatributaria.com",
-      "chamada": "Bilhete de passagem eletrônico terá evento de embarque para fixar IBS e CBS da viagem"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "reformatributaria.com",
-      "chamada": "Apuração assistida terá janela mensal, no dia 16, para informar operações não captadas"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "fenacon.org.br",
-      "chamada": "Senado fecha o ano com ajustes na reforma: reciclagem, aviação regional e produtor rural"
     }
   ]
 };
