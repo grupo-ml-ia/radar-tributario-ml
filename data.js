@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-19T16:20:00-03:00",
-  "proxima": "2026-12-19T17:40:00-03:00",
+  "atualizado": "2026-12-19T17:45:00-03:00",
+  "proxima": "2026-12-20T08:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -78,6 +78,17 @@ window.PAINEL = {
       "status": "Liminares negadas (7 a 3); mérito pendente; acordo de adiamento anunciado em 19/12",
       "impacto": "alto",
       "link": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+    },
+    {
+      "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
+      "data": "2026-12-18",
+      "cat": "Congresso",
+      "orgao": "Presidência da República",
+      "titulo": "PLP 321/2026 é sancionado: crédito presumido maior de IBS/CBS para recicláveis e outros incentivos",
+      "resumo": "Sancionado em 18/12, segundo a Secretaria-Geral da Presidência. Altera a LC 214/2025: amplia o crédito presumido de IBS e CBS na compra de resíduos de catadores e cooperativas e cria diferimento nessas operações. O projeto também tratava da aviação regional, da cultura e do esporte. Falta conferir no DOU o número da lei e eventuais vetos.",
+      "status": "Sancionado; aguarda publicação e número da lei complementar",
+      "impacto": "medio",
+      "link": "https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/lula-e-boulos-anunciam-r-278-8-milhoes-para-fortalecer-o-trabalho-de-catadoras-e-catadores"
     },
     {
       "id": "congresso-veto-primeiro-emprego-pl-5228-2019",
@@ -199,17 +210,6 @@ window.PAINEL = {
       "status": "Prazo em aberto",
       "impacto": "medio",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
-    },
-    {
-      "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
-      "data": "2026-12-16",
-      "cat": "Congresso",
-      "orgao": "Senado Federal",
-      "titulo": "PLP 321/2026: Senado aprova crédito presumido maior de IBS/CBS para recicláveis e outros incentivos",
-      "resumo": "Aprovado pelo Senado em 16/12, um dia depois da Câmara, e enviado à sanção. Amplia o crédito presumido de IBS e CBS na compra de resíduos de catadores e cooperativas e adia o recolhimento nessas operações. Também reduz em 40% as alíquotas da aviação regional, inclusive rotas do Nordeste, e preserva incentivos à cultura e ao esporte.",
-      "status": "Aguardando sanção",
-      "impacto": "medio",
-      "link": "https://www12.senado.leg.br/noticias/audios/2026/12/senado-aprova-incentivos-para-compra-de-reciclados-de-cooperativas-de-catadores"
     },
     {
       "id": "plp-45-2026-filantropicas-creditos-ibs-cbs",
@@ -659,8 +659,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-19",
-      "fonte": "reformatributaria.com",
-      "chamada": "Estudo com 170 empresas: três em cada dez projetos de ERP estouraram o orçamento"
+      "fonte": "fenacon.org.br",
+      "chamada": "Fenacon e CFC apoiam o acordo que leva o início da CBS e do IBS para 1º de março"
     },
     {
       "data": "2026-12-18",
