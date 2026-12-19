@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-18T17:46:00-03:00",
-  "proxima": "2026-12-19T08:00:00-03:00",
+  "atualizado": "2026-12-19T08:11:00-03:00",
+  "proxima": "2026-12-19T10:00:00-03:00",
   "itens": [
+    {
+      "id": "stf-psv-art-113-adct-impacto-fiscal",
+      "data": "2026-12-18",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário (sessão virtual)",
+      "titulo": "STF forma maioria para súmula vinculante que exige estimativa de impacto em leis de benefício fiscal",
+      "resumo": "No plenário virtual, nove ministros votaram pela súmula proposta por Gilmar Mendes: é inconstitucional a lei de qualquer ente que conceda, amplie ou prorrogue benefício fiscal sem estimativa de impacto orçamentário (art. 113 do ADCT). A sessão terminava em 18/12; falta publicar o enunciado. Incentivos estaduais e municipais ficam mais expostos.",
+      "status": "Maioria formada (9 votos); aguarda proclamação",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-18/stf-forma-maioria-para-publicar-norma-contra-pautas-bomba-do-congresso/"
+    },
     {
       "id": "plp-108-2021-teto-simples-votacao-adiada-2027",
       "data": "2026-12-18",
@@ -102,28 +113,6 @@ window.PAINEL = {
       "link": "https://cgibs.gov.br/atos-conjuntos"
     },
     {
-      "id": "portaria-mf-3709-2026-regimento-rfb",
-      "data": "2026-12-17",
-      "cat": "Receita Federal",
-      "orgao": "Ministério da Fazenda · Receita Federal",
-      "titulo": "Portaria MF 3.709/2026 aprova novo Regimento Interno da Receita Federal, com efeitos em 30/12",
-      "resumo": "Publicada em edição extra do DOU de 17/12. Parte das delegacias passa a ser especializada em fiscalização e em gestão do crédito tributário, e surgem delegacias voltadas ao combate a contrabando e descaminho. Atividades como cadastro e Simples Nacional são nacionalizadas. Pode mudar a unidade que cuida de processos e fiscalizações.",
-      "status": "Publicada; efeitos em 30/12/2026",
-      "impacto": "baixo",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-tera-ajuste-em-sua-estrutura-organizacional"
-    },
-    {
-      "id": "rfb-cnpj-produtor-rural-todos-estados",
-      "data": "2026-12-17",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal",
-      "titulo": "Inscrição no CNPJ do produtor rural pessoa física é estendida a todos os estados",
-      "resumo": "O serviço, antes restrito a São Paulo e Alagoas, passou a valer no país todo. Quem já tem CNPJ nesses dois estados não precisa alterar o cadastro nem pedir nova inscrição. Produtor com receita anual a partir de R$ 3,6 milhões é contribuinte de IBS e CBS; abaixo disso, pode optar pelo regime regular, com efeito no mês seguinte ao pedido.",
-      "status": "Orientação divulgada",
-      "impacto": "medio",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-esclarece-regras-cadastrais-para-produtores-rurais-de-sao-paulo-e-alagoas"
-    },
-    {
       "id": "stj-resp-2273095-horas-extras-contribuicao",
       "data": "2026-12-16",
       "cat": "Previdenciário",
@@ -190,17 +179,6 @@ window.PAINEL = {
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel"
     },
     {
-      "id": "cgibs-ato-conjunto-14-2026",
-      "data": "2026-12-16",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 14/2026: margens presumidas na importação de serviços financeiros",
-      "resumo": "Assinado em 14/12 e divulgado no site do CGIBS em 16/12. Fixa a margem presumida sobre a receita do fornecedor no exterior, base da CBS e do IBS: 15% em crédito e títulos, 65% em arrendamento financeiro, 40% em securitização e faturização, 42% em seguros, 21% em previdência privada e 37% em capitalização. Vale desde 1/1/2027.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf"
-    },
-    {
       "id": "simples-2027-receitas-anteriores-opcao",
       "data": "2026-12-16",
       "cat": "Simples e ISS",
@@ -243,17 +221,6 @@ window.PAINEL = {
       "status": "Publicada; em vigor em 1/1/2027",
       "impacto": "alto",
       "link": "https://www.contabeis.com.br/noticias/81924/retencao-na-fonte-mudancas-em-irrf-e-csll-comecam-em-2027/"
-    },
-    {
-      "id": "rfb-decripto-leiaute-2-0",
-      "data": "2026-12-16",
-      "cat": "Obrigações",
-      "orgao": "Receita Federal",
-      "titulo": "DeCripto: leiaute 2.0 e manual atualizado valem a partir da apuração de dezembro de 2026",
-      "resumo": "A Receita publicou em 16/12 a versão 2.0 do leiaute da DeCripto e atualizou o manual. A mudança atinge só prestadores de serviços de criptoativos e detalha os vínculos do prestador com o Brasil e com outros países do padrão internacional de troca de informações. O novo leiaute já vale para a declaração entregue em janeiro de 2027.",
-      "status": "Publicado; uso a partir da apuração de dez/2026",
-      "impacto": "baixo",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-publica-versao-2-0-do-leiaute-e-atualiza-o-manual-da-decripto"
     },
     {
       "id": "ce-alece-ipva-apps-itcmd-devedor-contumaz",
@@ -353,17 +320,6 @@ window.PAINEL = {
       "status": "Julgado",
       "impacto": "alto",
       "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
-    },
-    {
-      "id": "cgibs-ato-conjunto-13-2026",
-      "data": "2026-12-15",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 13/2026: correção pelo IPCA dos valores dos regulamentos da CBS e do IBS",
-      "resumo": "Assinado em 14/12 e divulgado pelo CGIBS em 15/12. Define como o IPCA atualiza, entre outros, o limite de receita do produtor rural não contribuinte, os redutores de ajuste e social de imóveis, a receita que enquadra pessoas físicas no regime regular e a UPF. Sem índice divulgado a tempo, usa-se a média de 12 meses, com nota de ajuste depois.",
-      "status": "Em vigor",
-      "impacto": "medio",
-      "link": "https://cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf"
     },
     {
       "id": "cgibs-ato-conjunto-12-2026",
@@ -533,16 +489,20 @@ window.PAINEL = {
   ],
   "prazos": [
     {
-      "data": "2026-12-18",
-      "txt": "DCTFWeb anual do 13º salário e recolhimento previdenciário do 13º"
-    },
-    {
       "data": "2026-12-20",
       "txt": "Simples Nacional 2027: cancelar pedido de opção e revisar receitas no PGDAS-D"
     },
     {
       "data": "2026-12-20",
       "txt": "Início do recesso forense: prazos processuais suspensos até 20/1/2027 (CPC, art. 220)"
+    },
+    {
+      "data": "2026-12-20",
+      "txt": "STF em regime de plantão até 6/1/2027: só pedidos urgentes"
+    },
+    {
+      "data": "2026-12-20",
+      "txt": "CARF: recesso de julgamentos de 20/12 a 20/1/2027"
     },
     {
       "data": "2026-12-23",
@@ -563,6 +523,10 @@ window.PAINEL = {
     {
       "data": "2026-12-30",
       "txt": "Pagamento do lote residual de restituição do IRPF 2026 (consulta a partir de 22/12)"
+    },
+    {
+      "data": "2026-12-30",
+      "txt": "Lucro Real: destinação de parte do IRPJ a fundos da criança e do idoso até o último expediente bancário de dezembro"
     },
     {
       "data": "2026-12-31",
@@ -655,24 +619,39 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-19",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo questiona se a Cide-Digital da Lei 15.588 cabe na autorização dada pela EC 143"
+    },
+    {
+      "data": "2026-12-19",
+      "fonte": "reformatributaria.com",
+      "chamada": "Estudo com 170 empresas: três em cada dez projetos de ERP estouraram o orçamento"
+    },
+    {
       "data": "2026-12-18",
       "fonte": "migalhas.com.br",
-      "chamada": "STF valida envio de dados fiscais da Receita ao MP Eleitoral sem ordem judicial"
+      "chamada": "Supremo reúne nove votos por súmula vinculante contra renúncia fiscal sem estimativa"
     },
     {
       "data": "2026-12-18",
       "fonte": "conjur.com.br",
-      "chamada": "Portaria fixa o crédito presumido de CBS e IBS nas compras de produtor rural em 2027"
+      "chamada": "STF entra em plantão no domingo e só recebe pedidos urgentes até 6 de janeiro"
     },
     {
       "data": "2026-12-18",
-      "fonte": "jota.info",
-      "chamada": "Governo barra o reajuste do Simples e a votação do novo teto fica para 2027"
+      "fonte": "contabeis.com.br",
+      "chamada": "Drawback: suspensão de IBS e CBS dispensa habilitação extra até junho de 2027"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "fenacon.org.br",
+      "chamada": "Lucro real pode destinar parte do IR a fundos sociais até o último expediente bancário do ano"
     },
     {
       "data": "2026-12-18",
       "fonte": "migalhas.com.br",
-      "chamada": "Supremo fecha em 7 a 3 o referendo que mantém CBS e IBS a partir de janeiro"
+      "chamada": "Artigo critica a escalada de restrições à compensação de créditos tributários federais"
     },
     {
       "data": "2026-12-18",
@@ -681,28 +660,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-18",
+      "fonte": "jota.info",
+      "chamada": "Governo barra o reajuste do Simples e a votação do novo teto fica para 2027"
+    },
+    {
+      "data": "2026-12-17",
       "fonte": "migalhas.com.br",
-      "chamada": "Recesso forense começa domingo; prazos processuais voltam a correr só depois de 20/1"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "reformatributaria.com",
-      "chamada": "Guia mostra quais pessoas físicas precisam do CNPJ técnico para pagar CBS e IBS em 2027"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "contabeis.com.br",
-      "chamada": "Nota técnica da NFS-e corrige o total de ajustes do ISS exibido no DANFSe"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "reformatributaria.com",
-      "chamada": "Uso de crédito de PIS/Cofins na CBS depende de aval da Receita e pode levar até 5 meses"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "fenacon.org.br",
-      "chamada": "Secretário da Receita promete apoio a quem não estiver pronto para a CBS em janeiro"
+      "chamada": "Carf reúne oito súmulas sobre compensação, crédito de IPI, IOF em mútuo e Cide-Remessas"
     }
   ]
 };
