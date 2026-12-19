@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-19T10:08:00-03:00",
-  "proxima": "2026-12-19T13:30:00-03:00",
+  "atualizado": "2026-12-19T13:41:00-03:00",
+  "proxima": "2026-12-19T16:00:00-03:00",
   "itens": [
     {
       "id": "stf-psv-art-113-adct-impacto-fiscal",
@@ -399,17 +399,6 @@ window.PAINEL = {
       "link": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep"
     },
     {
-      "id": "decreto-13200-2026-combustiveis",
-      "data": "2026-12-10",
-      "cat": "Leis e decretos",
-      "orgao": "Presidência da República",
-      "titulo": "Decreto 13.200/2026 prorroga até 31/12 a redução de PIS/Cofins e Cide sobre gasolina e etanol",
-      "resumo": "Estende de 10/10 a 31/12/2026 a redução de PIS/Pasep e Cofins sobre gasolina (exceto de aviação) e etanol hidratado e mantém em zero a Cide sobre a gasolina. Não há previsão para 2027 no texto, de modo que a desoneração termina no fim do ano se não houver novo ato.",
-      "status": "Em vigor",
-      "impacto": "medio",
-      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13200.htm"
-    },
-    {
       "id": "confaz-despacho-59-2026-ajustes-sinief",
       "data": "2026-12-10",
       "cat": "CONFAZ",
@@ -465,6 +454,17 @@ window.PAINEL = {
       "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
     },
     {
+      "id": "rfb-editais-transacao-9-10-2026",
+      "data": "2026-11-03",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "Editais de Transação RFB 9 e 10/2026: adesão para débitos em discussão administrativa termina em 30/12",
+      "resumo": "A Receita prorrogou até 30/12/2026 a adesão aos dois editais de julho. O nº 9 (contencioso de até R$ 50 milhões) dá desconto sobre multas, juros e encargos conforme a capacidade de pagamento. O nº 10 (pequeno valor, até 60 salários mínimos) vale para pessoa física, MEI, ME e EPP. Encerram às 23h59 e às 20h59, respectivamente.",
+      "status": "Adesão aberta até 30/12",
+      "impacto": "alto",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro"
+    },
+    {
       "id": "pgfn-editais-pgdau-6-10-2026",
       "data": "2026-10-01",
       "cat": "PGFN",
@@ -511,6 +511,10 @@ window.PAINEL = {
     {
       "data": "2026-12-29",
       "txt": "Adesão ao Edital Conjunto PGFN/RFB 4/2026 até 19h"
+    },
+    {
+      "data": "2026-12-30",
+      "txt": "Adesão aos Editais de Transação RFB 9 e 10/2026 (contencioso administrativo): até 23h59 e 20h59"
     },
     {
       "data": "2026-12-30",
@@ -620,6 +624,16 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-19",
+      "fonte": "jota.info",
+      "chamada": "Sete unidades da Federação querem IBS e CBS dentro da base do ICMS já em 2027"
+    },
+    {
+      "data": "2026-12-19",
+      "fonte": "jota.info",
+      "chamada": "Carf mantém contribuição previdenciária sobre médicos que atuavam em hospital via SCP"
+    },
+    {
+      "data": "2026-12-19",
       "fonte": "conjur.com.br",
       "chamada": "Artigo questiona se a Cide-Digital da Lei 15.588 cabe na autorização dada pela EC 143"
     },
@@ -630,28 +644,23 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-18",
-      "fonte": "migalhas.com.br",
-      "chamada": "Supremo reúne nove votos por súmula vinculante contra renúncia fiscal sem estimativa"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "conjur.com.br",
-      "chamada": "STF entra em plantão no domingo e só recebe pedidos urgentes até 6 de janeiro"
-    },
-    {
-      "data": "2026-12-18",
       "fonte": "contabeis.com.br",
-      "chamada": "Drawback: suspensão de IBS e CBS dispensa habilitação extra até junho de 2027"
+      "chamada": "Transação na Receita: como comparar os Editais 9 e 10 antes do prazo de 30 de dezembro"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "migalhas.com.br",
+      "chamada": "STF valida envio de dados fiscais da Receita ao MP Eleitoral sem ordem judicial prévia"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "jota.info",
+      "chamada": "Carf mantém cobrança de IRPJ e CSLL em caso de transferência de ágio"
     },
     {
       "data": "2026-12-18",
       "fonte": "fenacon.org.br",
       "chamada": "Lucro real pode destinar parte do IR a fundos sociais até o último expediente bancário do ano"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "migalhas.com.br",
-      "chamada": "Artigo critica a escalada de restrições à compensação de créditos tributários federais"
     },
     {
       "data": "2026-12-18",
@@ -662,11 +671,6 @@ window.PAINEL = {
       "data": "2026-12-18",
       "fonte": "jota.info",
       "chamada": "Governo barra o reajuste do Simples e a votação do novo teto fica para 2027"
-    },
-    {
-      "data": "2026-12-17",
-      "fonte": "migalhas.com.br",
-      "chamada": "Carf reúne oito súmulas sobre compensação, crédito de IPI, IOF em mútuo e Cide-Remessas"
     }
   ]
 };
