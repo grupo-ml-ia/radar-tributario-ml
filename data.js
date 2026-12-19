@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-19T13:41:00-03:00",
-  "proxima": "2026-12-19T16:00:00-03:00",
+  "atualizado": "2026-12-19T16:20:00-03:00",
+  "proxima": "2026-12-19T17:40:00-03:00",
   "itens": [
+    {
+      "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
+      "data": "2026-12-19",
+      "cat": "Judiciário",
+      "orgao": "Ministério da Fazenda, AGU e CGIBS · STF (ADIs 8.053 e 8.071)",
+      "titulo": "Governo e Comitê Gestor vão propor ao STF acordo para começar CBS, IBS e Imposto Seletivo em 1/3/2027",
+      "resumo": "Em nota conjunta de 19/12, Fazenda, AGU e Comitê Gestor do IBS acolheram pedido das confederações e vão levar ao STF um acordo que prorroga o período de testes até 28/2/2027, mantendo PIS, Cofins, IPI e IOF-Seguros nesses dois meses. Falta a assinatura da União e a homologação; até lá, continua valendo 1/1/2027.",
+      "status": "Anunciado; depende de assinatura e de homologação pelo STF",
+      "impacto": "alto",
+      "link": "https://www.reformatributaria.com/governo/adiamento-cbs-ibs-imposto-seletivo-marco-2027-acordo-stf/"
+    },
     {
       "id": "stf-psv-art-113-adct-impacto-fiscal",
       "data": "2026-12-18",
@@ -64,7 +75,7 @@ window.PAINEL = {
       "orgao": "STF · Plenário (sessão virtual)",
       "titulo": "STF mantém a CBS e o IBS em 1/1/2027: plenário referenda, por 7 a 3, a negativa das liminares (ADIs 8.053 e 8.071)",
       "resumo": "O plenário virtual confirmou a decisão de Toffoli que negou as liminares das confederações: a dispensa da noventena para as alíquotas de referência não fere, em análise preliminar, as garantias do contribuinte. Fux, André Mendonça e Nunes Marques votaram por aplicar a noventena só à CBS. O cronograma segue; o mérito ainda será julgado.",
-      "status": "Liminares negadas (7 a 3); mérito pendente",
+      "status": "Liminares negadas (7 a 3); mérito pendente; acordo de adiamento anunciado em 19/12",
       "impacto": "alto",
       "link": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
     },
@@ -605,6 +616,10 @@ window.PAINEL = {
       "txt": "CBS de janeiro: valor estimado até o último dia útil de fevereiro (AC 15/2026)"
     },
     {
+      "data": "2027-03-01",
+      "txt": "Início da CBS, do IBS e do Imposto Seletivo SE o STF homologar o acordo anunciado em 19/12 (sem homologação, vale 1/1/2027)"
+    },
+    {
       "data": "2027-03-20",
       "txt": "Dirbi de janeiro de 2027, já com os 38 novos itens e a CBS (IN RFB 2.353)"
     },
@@ -622,6 +637,11 @@ window.PAINEL = {
     }
   ],
   "portais": [
+    {
+      "data": "2026-12-19",
+      "fonte": "reformatributaria.com",
+      "chamada": "Fazenda, AGU e Comitê Gestor propõem ao STF iniciar CBS, IBS e Seletivo só em 1º de março"
+    },
     {
       "data": "2026-12-19",
       "fonte": "jota.info",
@@ -666,11 +686,6 @@ window.PAINEL = {
       "data": "2026-12-18",
       "fonte": "reformatributaria.com",
       "chamada": "Vara federal de SP dá 90 dias sem CBS a uma confecção, na contramão do STF"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "jota.info",
-      "chamada": "Governo barra o reajuste do Simples e a votação do novo teto fica para 2027"
     }
   ]
 };
