@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-19T08:11:00-03:00",
-  "proxima": "2026-12-19T10:00:00-03:00",
+  "atualizado": "2026-12-19T10:08:00-03:00",
+  "proxima": "2026-12-19T13:30:00-03:00",
   "itens": [
     {
       "id": "stf-psv-art-113-adct-impacto-fiscal",
