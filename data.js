@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-20T16:15:00-03:00",
-  "proxima": "2026-12-20T17:40:00-03:00",
+  "atualizado": "2026-12-20T17:43:00-03:00",
+  "proxima": "2026-12-21T08:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -100,6 +100,17 @@ window.PAINEL = {
       "status": "Aguardando sanção (prazo até 11/1/2027)",
       "impacto": "medio",
       "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516"
+    },
+    {
+      "id": "nfe-it-2026-004-tabelas-imposto-seletivo",
+      "data": "2026-12-18",
+      "cat": "Obrigações",
+      "orgao": "Portal Nacional da NF-e",
+      "titulo": "NF-e: Informe Técnico 2026.004 traz as tabelas do Imposto Seletivo (NCM e classificação tributária)",
+      "resumo": "Publicado em 18/12 no Portal Nacional da NF-e, traz duas planilhas para destacar o Imposto Seletivo na nota: a de NCM (149 linhas, com alíquota, fator de importação e regra de base) e a cClassTribIS (39 códigos em 5 CSTs). Valem a partir de 2/2/2027, ou de 1/3 se o STF homologar o acordo de adiamento.",
+      "status": "Publicado; tabelas valem a partir de 2/2/2027",
+      "impacto": "medio",
+      "link": "https://www.reformatributaria.com/documentos-fiscais/tabela-ncm-imposto-seletivo-nota-fiscal/"
     },
     {
       "id": "congresso-veto-primeiro-emprego-pl-5228-2019",
@@ -666,6 +677,11 @@ window.PAINEL = {
     {
       "data": "2026-12-20",
       "fonte": "conjur.com.br",
+      "chamada": "Artigo: stock options, contribuição previdenciária e os limites do Tema 1.379 do STJ"
+    },
+    {
+      "data": "2026-12-20",
+      "fonte": "conjur.com.br",
       "chamada": "Artigo: bloqueio na execução fiscal e a proteção da reserva de até 40 salários mínimos"
     },
     {
@@ -707,11 +723,6 @@ window.PAINEL = {
       "data": "2026-12-19",
       "fonte": "jota.info",
       "chamada": "Carf mantém contribuição previdenciária sobre médicos que atuavam em hospital via SCP"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "migalhas.com.br",
-      "chamada": "STF valida envio de dados fiscais da Receita ao MP Eleitoral sem ordem judicial"
     }
   ]
 };
