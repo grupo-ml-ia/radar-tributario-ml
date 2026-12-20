@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-20T08:10:00-03:00",
-  "proxima": "2026-12-20T10:00:00-03:00",
+  "atualizado": "2026-12-20T10:12:00-03:00",
+  "proxima": "2026-12-20T13:30:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -673,9 +673,9 @@ window.PAINEL = {
       "chamada": "Artigo questiona se a Cide-Digital da Lei 15.588 cabe na autorização dada pela EC 143"
     },
     {
-      "data": "2026-12-19",
-      "fonte": "fenacon.org.br",
-      "chamada": "Fenacon e CFC apoiam o acordo que leva o início da CBS e do IBS para 1º de março"
+      "data": "2026-12-18",
+      "fonte": "migalhas.com.br",
+      "chamada": "STF valida envio de dados fiscais da Receita ao MP Eleitoral sem ordem judicial prévia"
     },
     {
       "data": "2026-12-18",
