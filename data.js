@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-19T17:45:00-03:00",
-  "proxima": "2026-12-20T08:00:00-03:00",
+  "atualizado": "2026-12-20T08:10:00-03:00",
+  "proxima": "2026-12-20T10:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -317,7 +317,7 @@ window.PAINEL = {
       "orgao": "Receita Federal · CGSN",
       "titulo": "Simples Nacional 2027: prazo para cancelar a opção pelo regime e pelo IBS/CBS regular acaba em 20/12",
       "resumo": "A Receita lembra que domingo, 20/12, é o último dia para cancelar o pedido de opção pelo Simples de 2027 e a opção por recolher IBS e CBS fora do DAS no 1º semestre de 2027 (Simples híbrido). As escolhas são independentes e o cancelamento é irretratável. Quem cancela só o regime regular continua no Simples e paga tudo no DAS.",
-      "status": "Prazo em aberto",
+      "status": "Último dia em 20/12",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
     },
@@ -638,6 +638,21 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-20",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo discute em que foro, e em quantas ações, o contribuinte vai questionar IBS e CBS"
+    },
+    {
+      "data": "2026-12-19",
+      "fonte": "contabeis.com.br",
+      "chamada": "EFD-Reinf: serviço de PJ de dezembro pago em janeiro pode pedir dois lançamentos"
+    },
+    {
+      "data": "2026-12-19",
+      "fonte": "contabeis.com.br",
+      "chamada": "Com a CBS de 10,5%, empresas do mesmo setor podem ter cargas diferentes em 2027"
+    },
+    {
       "data": "2026-12-19",
       "fonte": "reformatributaria.com",
       "chamada": "Fazenda, AGU e Comitê Gestor propõem ao STF iniciar CBS, IBS e Seletivo só em 1º de março"
@@ -666,21 +681,6 @@ window.PAINEL = {
       "data": "2026-12-18",
       "fonte": "contabeis.com.br",
       "chamada": "Transação na Receita: como comparar os Editais 9 e 10 antes do prazo de 30 de dezembro"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "migalhas.com.br",
-      "chamada": "STF valida envio de dados fiscais da Receita ao MP Eleitoral sem ordem judicial prévia"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "jota.info",
-      "chamada": "Carf mantém cobrança de IRPJ e CSLL em caso de transferência de ágio"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "fenacon.org.br",
-      "chamada": "Lucro real pode destinar parte do IR a fundos sociais até o último expediente bancário do ano"
     },
     {
       "data": "2026-12-18",
