@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-20T13:40:00-03:00",
-  "proxima": "2026-12-20T16:00:00-03:00",
+  "atualizado": "2026-12-20T16:15:00-03:00",
+  "proxima": "2026-12-20T17:40:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -665,6 +665,11 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-20",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo: bloqueio na execução fiscal e a proteção da reserva de até 40 salários mínimos"
+    },
+    {
+      "data": "2026-12-20",
       "fonte": "migalhas.com.br",
       "chamada": "STF aprova por unanimidade a súmula vinculante que barra benefício fiscal sem impacto estimado"
     },
@@ -685,18 +690,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-19",
+      "fonte": "migalhas.com.br",
+      "chamada": "Juíza federal de SP dá liminar e aplica a noventena à CBS para uma empresa, por 90 dias"
+    },
+    {
+      "data": "2026-12-19",
       "fonte": "reformatributaria.com",
       "chamada": "CFC e Fenacon apoiam o acordo que leva o início de CBS, IBS e Seletivo para 1º de março"
-    },
-    {
-      "data": "2026-12-19",
-      "fonte": "contabeis.com.br",
-      "chamada": "EFD-Reinf: serviço de PJ de dezembro pago em janeiro pode pedir dois lançamentos"
-    },
-    {
-      "data": "2026-12-19",
-      "fonte": "contabeis.com.br",
-      "chamada": "Com a CBS de 10,5%, empresas do mesmo setor podem ter cargas diferentes em 2027"
     },
     {
       "data": "2026-12-19",
@@ -709,9 +709,9 @@ window.PAINEL = {
       "chamada": "Carf mantém contribuição previdenciária sobre médicos que atuavam em hospital via SCP"
     },
     {
-      "data": "2026-12-19",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo questiona se a Cide-Digital da Lei 15.588 cabe na autorização dada pela EC 143"
+      "data": "2026-12-18",
+      "fonte": "migalhas.com.br",
+      "chamada": "STF valida envio de dados fiscais da Receita ao MP Eleitoral sem ordem judicial"
     }
   ]
 };
