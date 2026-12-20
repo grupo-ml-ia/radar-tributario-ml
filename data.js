@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-20T10:12:00-03:00",
-  "proxima": "2026-12-20T13:30:00-03:00",
+  "atualizado": "2026-12-20T13:40:00-03:00",
+  "proxima": "2026-12-20T16:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -18,11 +18,11 @@ window.PAINEL = {
       "data": "2026-12-18",
       "cat": "Judiciário",
       "orgao": "STF · Plenário (sessão virtual)",
-      "titulo": "STF forma maioria para súmula vinculante que exige estimativa de impacto em leis de benefício fiscal",
-      "resumo": "No plenário virtual, nove ministros votaram pela súmula proposta por Gilmar Mendes: é inconstitucional a lei de qualquer ente que conceda, amplie ou prorrogue benefício fiscal sem estimativa de impacto orçamentário (art. 113 do ADCT). A sessão terminava em 18/12; falta publicar o enunciado. Incentivos estaduais e municipais ficam mais expostos.",
-      "status": "Maioria formada (9 votos); aguarda proclamação",
+      "titulo": "STF aprova, por unanimidade, súmula vinculante que exige estimativa de impacto em leis de benefício fiscal",
+      "resumo": "Julgamento concluído no plenário virtual em 18/12. O art. 113 do ADCT vale para União, estados, DF e municípios: é inconstitucional a norma que crie despesa obrigatória ou renúncia de receita, inclusive benefício fiscal, sem estimativa de impacto no processo legislativo, observada a LRF. Falta publicar o verbete e seu número.",
+      "status": "Aprovada por unanimidade; aguarda publicação do enunciado",
       "impacto": "alto",
-      "link": "https://conjur.com.br/2026-dez-18/stf-forma-maioria-para-publicar-norma-contra-pautas-bomba-do-congresso/"
+      "link": "https://www.migalhas.com.br/quentes/470956/stf-aprova-sumula-vinculante-para-barrar-pautas-bomba-no-congresso"
     },
     {
       "id": "plp-108-2021-teto-simples-votacao-adiada-2027",
@@ -89,6 +89,17 @@ window.PAINEL = {
       "status": "Sancionado; aguarda publicação e número da lei complementar",
       "impacto": "medio",
       "link": "https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/lula-e-boulos-anunciam-r-278-8-milhoes-para-fortalecer-o-trabalho-de-catadoras-e-catadores"
+    },
+    {
+      "id": "plp-80-2026-afrmm-norte-nordeste",
+      "data": "2026-12-18",
+      "cat": "Congresso",
+      "orgao": "Senado Federal",
+      "titulo": "PLP 80/2026 vai à sanção: frete por cabotagem com origem ou destino no Norte e Nordeste segue sem AFRMM até 2032",
+      "resumo": "Aprovado pelo Senado em 9/12 e enviado à sanção em 18/12. Prorroga até janeiro de 2032 a não incidência do AFRMM na cabotagem e na navegação fluvial e lacustre com origem ou destino em porto do Norte ou do Nordeste, o que alcança os portos do Ceará. O prazo de sanção vai até 11/1/2027.",
+      "status": "Aguardando sanção (prazo até 11/1/2027)",
+      "impacto": "medio",
+      "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516"
     },
     {
       "id": "congresso-veto-primeiro-emprego-pl-5228-2019",
@@ -344,6 +355,17 @@ window.PAINEL = {
       "link": "https://www.cgibs.gov.br/atos-conjuntos"
     },
     {
+      "id": "sc-cosit-231-2026-simples-recursos-culturais",
+      "data": "2026-12-14",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal · Cosit",
+      "titulo": "Solução de Consulta Cosit 231/2026: recurso de fomento cultural não entra na receita bruta do Simples",
+      "resumo": "Valores recebidos pela Lei Rouanet ou por Termo de Execução Cultural não compõem a receita bruta do Simples enquanto vinculados à execução do projeto e sem caráter de pagamento por venda ou serviço. Vendas, serviços e exploração comercial seguem tributados. Reforma em parte a SC Cosit 83/2025 e vale também para o MEI.",
+      "status": "Publicada",
+      "impacto": "medio",
+      "link": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/"
+    },
+    {
       "id": "ec-143-2026",
       "data": "2026-12-13",
       "cat": "Leis e decretos",
@@ -584,6 +606,10 @@ window.PAINEL = {
       "txt": "Fim da consulta pública do MPS sobre a nova metodologia do NTEP"
     },
     {
+      "data": "2027-01-11",
+      "txt": "Prazo de sanção do PLP 80/2026 (AFRMM no Norte e Nordeste) e do PL 1.361/2025 (incentivo à reciclagem)"
+    },
+    {
       "data": "2027-01-15",
       "txt": "eSocial: informar as novas jornadas (fim da escala 6x1)"
     },
@@ -639,8 +665,28 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-20",
+      "fonte": "migalhas.com.br",
+      "chamada": "STF aprova por unanimidade a súmula vinculante que barra benefício fiscal sem impacto estimado"
+    },
+    {
+      "data": "2026-12-20",
+      "fonte": "contabeis.com.br",
+      "chamada": "Receita tira verba de fomento cultural da receita bruta de empresas do Simples e do MEI"
+    },
+    {
+      "data": "2026-12-20",
+      "fonte": "conjur.com.br",
+      "chamada": "TRF-1 livra do perdimento quem comprou no país bem importado com fraude, sem prova de vínculo"
+    },
+    {
+      "data": "2026-12-20",
       "fonte": "conjur.com.br",
       "chamada": "Artigo discute em que foro, e em quantas ações, o contribuinte vai questionar IBS e CBS"
+    },
+    {
+      "data": "2026-12-19",
+      "fonte": "reformatributaria.com",
+      "chamada": "CFC e Fenacon apoiam o acordo que leva o início de CBS, IBS e Seletivo para 1º de março"
     },
     {
       "data": "2026-12-19",
@@ -651,11 +697,6 @@ window.PAINEL = {
       "data": "2026-12-19",
       "fonte": "contabeis.com.br",
       "chamada": "Com a CBS de 10,5%, empresas do mesmo setor podem ter cargas diferentes em 2027"
-    },
-    {
-      "data": "2026-12-19",
-      "fonte": "reformatributaria.com",
-      "chamada": "Fazenda, AGU e Comitê Gestor propõem ao STF iniciar CBS, IBS e Seletivo só em 1º de março"
     },
     {
       "data": "2026-12-19",
@@ -671,21 +712,6 @@ window.PAINEL = {
       "data": "2026-12-19",
       "fonte": "conjur.com.br",
       "chamada": "Artigo questiona se a Cide-Digital da Lei 15.588 cabe na autorização dada pela EC 143"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "migalhas.com.br",
-      "chamada": "STF valida envio de dados fiscais da Receita ao MP Eleitoral sem ordem judicial prévia"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "contabeis.com.br",
-      "chamada": "Transação na Receita: como comparar os Editais 9 e 10 antes do prazo de 30 de dezembro"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "reformatributaria.com",
-      "chamada": "Vara federal de SP dá 90 dias sem CBS a uma confecção, na contramão do STF"
     }
   ]
 };
