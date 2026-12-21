@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-21T16:22:00-03:00",
-  "proxima": "2026-12-21T17:40:00-03:00",
+  "atualizado": "2026-12-21T17:42:00-03:00",
+  "proxima": "2026-12-22T08:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -697,8 +697,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-21",
-      "fonte": "fenacon.org.br",
-      "chamada": "Fenacon e CFC pedem para atuar como amici curiae nas ações da reforma no STF"
+      "fonte": "reformatributaria.com",
+      "chamada": "Adiamento pode custar até R$ 11,3 bilhões à União em 2027, segundo contas do acordo"
     },
     {
       "data": "2026-12-21",
@@ -731,9 +731,9 @@ window.PAINEL = {
       "chamada": "Liminar do TJ-SP tira IBS e CBS da base do ISS de uma consultoria a partir de janeiro"
     },
     {
-      "data": "2026-12-20",
-      "fonte": "migalhas.com.br",
-      "chamada": "STF aprova por unanimidade a súmula vinculante que barra benefício fiscal sem impacto estimado"
+      "data": "2026-12-21",
+      "fonte": "reformatributaria.com",
+      "chamada": "Especialistas: adiamento alcança o recolhimento e revisão de contratos fica para março"
     }
   ]
 };
