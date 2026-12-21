@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-21T10:09:00-03:00",
-  "proxima": "2026-12-21T13:30:00-03:00",
+  "atualizado": "2026-12-21T13:40:00-03:00",
+  "proxima": "2026-12-21T16:00:00-03:00",
   "itens": [
     {
       "id": "atc-rfb-cgibs-17-2026-split-payment-documentacao",
@@ -19,8 +19,8 @@ window.PAINEL = {
       "cat": "Judiciário",
       "orgao": "Ministério da Fazenda, AGU e CGIBS · STF (ADIs 8.053 e 8.071)",
       "titulo": "Governo e Comitê Gestor vão propor ao STF acordo para começar CBS, IBS e Imposto Seletivo em 1/3/2027",
-      "resumo": "Em nota conjunta de 19/12, Fazenda, AGU e Comitê Gestor do IBS acolheram pedido das confederações e vão levar ao STF um acordo que prorroga o período de testes até 28/2/2027, mantendo PIS, Cofins, IPI e IOF-Seguros nesses dois meses. Falta a assinatura da União e a homologação; até lá, continua valendo 1/1/2027.",
-      "status": "Anunciado; depende de assinatura e de homologação pelo STF",
+      "resumo": "Nota conjunta de 19/12: Fazenda, AGU e Comitê Gestor levarão ao STF acordo que estende os testes até 28/2/2027, mantendo PIS, Cofins, IPI e IOF-Seguros. Segundo o Portal da Reforma Tributária, o IPI seguiria para todos os produtos nesses dois meses e a homologação é esperada antes do Natal. Até lá, vale 1/1/2027.",
+      "status": "Anunciado; até 21/12 sem notícia de homologação pelo STF",
       "impacto": "alto",
       "link": "https://www.reformatributaria.com/governo/adiamento-cbs-ibs-imposto-seletivo-marco-2027-acordo-stf/"
     },
@@ -95,11 +95,11 @@ window.PAINEL = {
       "data": "2026-12-18",
       "cat": "Leis e decretos",
       "orgao": "Presidência da República",
-      "titulo": "LC 242/2026 (PLP 321): crédito presumido maior de IBS e CBS na compra de recicláveis de catadores",
-      "resumo": "Sancionada em 18/12 e publicada em edição extra do DOU no mesmo dia. Altera a LC 214/2025: eleva o crédito presumido de IBS e CBS na compra de resíduos sólidos de catadores e cooperativas e cria diferimento nessas operações. O projeto também tratava de aviação regional, cultura e esporte. Eventuais vetos devem ser conferidos no texto publicado.",
-      "status": "Sancionada (LC 242/2026); DOU extra de 18/12",
+      "titulo": "LC 242/2026: fomento cultural sem IRPJ/CSLL e fora do Simples; passagens aéreas e recicláveis no IBS/CBS",
+      "resumo": "Publicada no DOU extra de 18/12. A partir de 1/1/2027, recursos de fomento a projetos culturais ficam livres de IRPJ e CSLL e fora da receita bruta do Simples. Passagem aérea paga IBS e CBS pela alíquota da data da emissão. Amplia o crédito presumido e cria diferimento para recicláveis. Cultura e esporte saem do corte de incentivos da LC 224.",
+      "status": "Em vigor (DOU extra de 18/12); regras de fomento cultural a partir de 1/1/2027",
       "impacto": "medio",
-      "link": "https://www.congressonacional.leg.br/pt_BR/materias/materias-bicamerais/-/ver/plp-321-2026"
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais"
     },
     {
       "id": "plp-80-2026-afrmm-norte-nordeste",
@@ -133,6 +133,17 @@ window.PAINEL = {
       "status": "Publicada; leiaute preliminar, regras de adesão pendentes",
       "impacto": "medio",
       "link": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais"
+    },
+    {
+      "id": "ce-ipva-2027-reducao-media",
+      "data": "2026-12-18",
+      "cat": "SEFAZ",
+      "orgao": "SEFAZ-CE",
+      "titulo": "Ceará: IPVA 2027 tem redução média de 4,4% e descontos de até 10%",
+      "resumo": "Segundo a imprensa local e especializada, em notícias a partir de 18/12, o IPVA de 2027 no Ceará cai em média 4,4%, com descontos que podem chegar a 10%, e a arrecadação prevista é de cerca de R$ 2,67 bilhões. As datas do calendário e as regras de desconto devem ser conferidas na SEFAZ-CE.",
+      "status": "Noticiado; calendário a conferir na SEFAZ-CE",
+      "impacto": "medio",
+      "link": "https://www.opovo.com.br/noticias/economia/2026/12/18/ipva-2027-no-ceara-tem-reducao-media-de-44-e-previsao-de-arrecadar-rs-267-bi.html"
     },
     {
       "id": "congresso-veto-primeiro-emprego-pl-5228-2019",
@@ -377,17 +388,6 @@ window.PAINEL = {
       "link": "https://www.cgibs.gov.br/atos-conjuntos"
     },
     {
-      "id": "sc-cosit-231-2026-simples-recursos-culturais",
-      "data": "2026-12-14",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal · Cosit",
-      "titulo": "Solução de Consulta Cosit 231/2026: recurso de fomento cultural não entra na receita bruta do Simples",
-      "resumo": "Valores recebidos pela Lei Rouanet ou por Termo de Execução Cultural não compõem a receita bruta do Simples enquanto vinculados à execução do projeto e sem caráter de pagamento por venda ou serviço. Vendas, serviços e exploração comercial seguem tributados. Reforma em parte a SC Cosit 83/2025 e vale também para o MEI.",
-      "status": "Publicada",
-      "impacto": "medio",
-      "link": "https://www.contabeis.com.br/noticias/81870/simples-nacional-recursos-culturais-ficam-fora-do-faturamento/"
-    },
-    {
       "id": "ec-143-2026",
       "data": "2026-12-13",
       "cat": "Leis e decretos",
@@ -608,6 +608,10 @@ window.PAINEL = {
       "txt": "Retenção na fonte: sai PIS/Cofins e fica 1% de CSLL entre empresas (IN RFB 2.356)"
     },
     {
+      "data": "2027-01-01",
+      "txt": "Fomento cultural: recursos ficam sem IRPJ/CSLL e fora da receita bruta do Simples (LC 242)"
+    },
+    {
       "data": "2027-01-06",
       "txt": "STF: último dia do regime de plantão (só pedidos urgentes)"
     },
@@ -711,9 +715,14 @@ window.PAINEL = {
       "chamada": "Abono do Fundeb pago no ano seguinte tem IR pelo regime de caixa, e não como RRA, diz Receita"
     },
     {
-      "data": "2026-12-20",
+      "data": "2026-12-21",
+      "fonte": "migalhas.com.br",
+      "chamada": "Liminar do TJ-SP tira IBS e CBS da base do ISS de uma consultoria a partir de janeiro"
+    },
+    {
+      "data": "2026-12-21",
       "fonte": "reformatributaria.com",
-      "chamada": "Piauí cria fundo para o FNDR e limita a subvenção a 65% do IBS estadual pago pela empresa"
+      "chamada": "Com o acordo no STF, IPI seguiria para todos os produtos em janeiro e fevereiro de 2027"
     },
     {
       "data": "2026-12-20",
@@ -721,19 +730,14 @@ window.PAINEL = {
       "chamada": "STF aprova por unanimidade a súmula vinculante que barra benefício fiscal sem impacto estimado"
     },
     {
-      "data": "2026-12-20",
-      "fonte": "contabeis.com.br",
-      "chamada": "Receita tira verba de fomento cultural da receita bruta de empresas do Simples e do MEI"
-    },
-    {
-      "data": "2026-12-20",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo discute stock options, contribuição previdenciária e os limites do Tema 1.379 do STJ"
-    },
-    {
       "data": "2026-12-19",
       "fonte": "migalhas.com.br",
       "chamada": "Juíza federal de SP dá liminar e aplica a noventena à CBS para uma empresa, por 90 dias"
+    },
+    {
+      "data": "2026-12-18",
+      "fonte": "contabeis.com.br",
+      "chamada": "Receita abre guia para a pessoa física saber se precisará do CNPJ técnico em 2027"
     }
   ]
 };
