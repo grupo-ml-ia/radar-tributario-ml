@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-21T08:12:00-03:00",
-  "proxima": "2026-12-21T10:00:00-03:00",
+  "atualizado": "2026-12-21T10:09:00-03:00",
+  "proxima": "2026-12-21T13:30:00-03:00",
   "itens": [
+    {
+      "id": "atc-rfb-cgibs-17-2026-split-payment-documentacao",
+      "data": "2026-12-21",
+      "cat": "CGIBS",
+      "orgao": "Receita Federal · CGIBS",
+      "titulo": "Split payment: Ato Técnico Conjunto 17/2026 aprova a documentação técnica da plataforma pública",
+      "resumo": "Assinado em 17/12 e divulgado pelo Comitê Gestor em 21/12, aprova os documentos da Plataforma Pública do Split Payment: guia introdutório, manual de integração, OpenAPI e manuais de operações, segurança e tempos. Novas versões só podem corrigir erros, sem criar exigências. Interessa a bancos, credenciadoras e fornecedores de sistemas.",
+      "status": "Publicado",
+      "impacto": "medio",
+      "link": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
+    },
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
       "data": "2026-12-19",
@@ -690,6 +701,16 @@ window.PAINEL = {
       "chamada": "Receita fecha transações de cerca de R$ 30 bilhões com dois grandes grupos empresariais"
     },
     {
+      "data": "2026-12-21",
+      "fonte": "reformatributaria.com",
+      "chamada": "Receita e Comitê Gestor oficializam novo pacote de manuais técnicos do split payment"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "fenacon.org.br",
+      "chamada": "Abono do Fundeb pago no ano seguinte tem IR pelo regime de caixa, e não como RRA, diz Receita"
+    },
+    {
       "data": "2026-12-20",
       "fonte": "reformatributaria.com",
       "chamada": "Piauí cria fundo para o FNDR e limita a subvenção a 65% do IBS estadual pago pela empresa"
@@ -705,24 +726,14 @@ window.PAINEL = {
       "chamada": "Receita tira verba de fomento cultural da receita bruta de empresas do Simples e do MEI"
     },
     {
-      "data": "2026-12-19",
-      "fonte": "reformatributaria.com",
-      "chamada": "CNI, CNC, CNA e CNT apoiam adiar CBS e IBS por 60 dias, embora pedissem seis meses"
-    },
-    {
-      "data": "2026-12-19",
-      "fonte": "jota.info",
-      "chamada": "Análise: acordo do governo muda o cenário no STF e aumenta a chance de adiamento da reforma"
+      "data": "2026-12-20",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo discute stock options, contribuição previdenciária e os limites do Tema 1.379 do STJ"
     },
     {
       "data": "2026-12-19",
       "fonte": "migalhas.com.br",
       "chamada": "Juíza federal de SP dá liminar e aplica a noventena à CBS para uma empresa, por 90 dias"
-    },
-    {
-      "data": "2026-12-19",
-      "fonte": "reformatributaria.com",
-      "chamada": "CFC e Fenacon apoiam o acordo que leva o início de CBS, IBS e Seletivo para 1º de março"
     }
   ]
 };
