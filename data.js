@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-21T13:40:00-03:00",
-  "proxima": "2026-12-21T16:00:00-03:00",
+  "atualizado": "2026-12-21T16:22:00-03:00",
+  "proxima": "2026-12-21T17:40:00-03:00",
   "itens": [
+    {
+      "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
+      "data": "2026-12-21",
+      "cat": "Judiciário",
+      "orgao": "STF · Min. Dias Toffoli (ADIs 8.053 e 8.071)",
+      "titulo": "STF: Toffoli homologa o acordo e CBS, novas alíquotas do IBS e Imposto Seletivo começam em 1/3/2027",
+      "resumo": "Decisão de 21/12, com eficácia imediata e alcance geral: em janeiro e fevereiro de 2027 seguem PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS pelas regras de 31/12/2026. O adiamento é único e improrrogável e não reabre prazos de anterioridade. O Plenário analisa o referendo em sessão virtual das 18h de 21/12 às 18h de 22/12.",
+      "status": "Homologado em 21/12; referendo do Plenário até 18h de 22/12",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/"
+    },
     {
       "id": "atc-rfb-cgibs-17-2026-split-payment-documentacao",
       "data": "2026-12-21",
@@ -12,17 +23,6 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "medio",
       "link": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
-    },
-    {
-      "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
-      "data": "2026-12-19",
-      "cat": "Judiciário",
-      "orgao": "Ministério da Fazenda, AGU e CGIBS · STF (ADIs 8.053 e 8.071)",
-      "titulo": "Governo e Comitê Gestor vão propor ao STF acordo para começar CBS, IBS e Imposto Seletivo em 1/3/2027",
-      "resumo": "Nota conjunta de 19/12: Fazenda, AGU e Comitê Gestor levarão ao STF acordo que estende os testes até 28/2/2027, mantendo PIS, Cofins, IPI e IOF-Seguros. Segundo o Portal da Reforma Tributária, o IPI seguiria para todos os produtos nesses dois meses e a homologação é esperada antes do Natal. Até lá, vale 1/1/2027.",
-      "status": "Anunciado; até 21/12 sem notícia de homologação pelo STF",
-      "impacto": "alto",
-      "link": "https://www.reformatributaria.com/governo/adiamento-cbs-ibs-imposto-seletivo-marco-2027-acordo-stf/"
     },
     {
       "id": "stf-psv-art-113-adct-impacto-fiscal",
@@ -84,9 +84,9 @@ window.PAINEL = {
       "data": "2026-12-18",
       "cat": "Judiciário",
       "orgao": "STF · Plenário (sessão virtual)",
-      "titulo": "STF mantém a CBS e o IBS em 1/1/2027: plenário referenda, por 7 a 3, a negativa das liminares (ADIs 8.053 e 8.071)",
-      "resumo": "O plenário virtual confirmou a decisão de Toffoli que negou as liminares das confederações: a dispensa da noventena para as alíquotas de referência não fere, em análise preliminar, as garantias do contribuinte. Fux, André Mendonça e Nunes Marques votaram por aplicar a noventena só à CBS. O cronograma segue; o mérito ainda será julgado.",
-      "status": "Liminares negadas (7 a 3); mérito pendente; acordo de adiamento anunciado em 19/12",
+      "titulo": "STF negou, por 7 a 3, as liminares contra a CBS e o IBS em janeiro (ADIs 8.053 e 8.071); acordo posterior adiou o início",
+      "resumo": "Em 18/12 o plenário virtual confirmou a decisão de Toffoli que negou as liminares das confederações: a dispensa da noventena não fere, em análise preliminar, as garantias do contribuinte (vencidos Fux, André Mendonça e Nunes Marques). Em 21/12, porém, o relator homologou acordo que leva o início para 1/3/2027. O mérito segue pendente.",
+      "status": "Liminares negadas (7 a 3); mérito pendente; acordo de adiamento homologado em 21/12",
       "impacto": "alto",
       "link": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
     },
@@ -229,7 +229,7 @@ window.PAINEL = {
       "orgao": "Presidência da República",
       "titulo": "Lei 15.588/2026 fixa as alíquotas do Imposto Seletivo para 2027, com início em 2/2/2027",
       "resumo": "O capítulo do Imposto Seletivo adota implementação gradual, com alíquotas em anexos para bebidas, fumígenos, veículos, aeronaves e embarcações. Caminhões ficam fora e bens minerais têm alíquota zero até 31/12/2027. O governo deve enviar até 31/5/2027 projeto com as alíquotas de 2028.",
-      "status": "Sancionada",
+      "status": "Sancionada; início passa de 2/2 para 1/3/2027 pelo acordo homologado no STF em 21/12 (referendo pendente)",
       "impacto": "alto",
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
     },
@@ -548,6 +548,10 @@ window.PAINEL = {
       "txt": "Receita abre a consulta ao lote residual de restituição do IRPF 2026"
     },
     {
+      "data": "2026-12-22",
+      "txt": "STF: termina às 18h a sessão virtual extraordinária do referendo do adiamento da CBS, do IBS e do Imposto Seletivo"
+    },
+    {
       "data": "2026-12-23",
       "txt": "Adesão ao parcelamento de MT (Conv. ICMS 146)"
     },
@@ -593,11 +597,7 @@ window.PAINEL = {
     },
     {
       "data": "2027-01-01",
-      "txt": "CBS de referência 10,5% passa a valer"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Cashback da CBS: desconto nas faturas de energia, água, gás e telecom"
+      "txt": "Cashback da CBS: desconto nas faturas de energia, água, gás e telecom (data a confirmar após o adiamento para 1/3/2027 homologado no STF)"
     },
     {
       "data": "2027-01-01",
@@ -605,7 +605,7 @@ window.PAINEL = {
     },
     {
       "data": "2027-01-01",
-      "txt": "Retenção na fonte: sai PIS/Cofins e fica 1% de CSLL entre empresas (IN RFB 2.356)"
+      "txt": "Retenção na fonte: sai PIS/Cofins e fica 1% de CSLL entre empresas (IN RFB 2.356) (data a confirmar após o adiamento para 1/3/2027 homologado no STF)"
     },
     {
       "data": "2027-01-01",
@@ -660,16 +660,12 @@ window.PAINEL = {
       "txt": "Nova API do PGDAS-D entra em operação (apuração de janeiro de 2027)"
     },
     {
-      "data": "2027-02-02",
-      "txt": "Imposto Seletivo passa a valer (Lei 15.588)"
-    },
-    {
       "data": "2027-02-26",
-      "txt": "CBS de janeiro: valor estimado até o último dia útil de fevereiro (AC 15/2026)"
+      "txt": "CBS de janeiro: valor estimado até o último dia útil de fevereiro (AC 15/2026) (data a confirmar após o adiamento para 1/3/2027 homologado no STF)"
     },
     {
       "data": "2027-03-01",
-      "txt": "Início da CBS, do IBS e do Imposto Seletivo SE o STF homologar o acordo anunciado em 19/12 (sem homologação, vale 1/1/2027)"
+      "txt": "Início da CBS (referência de 10,5%), das novas alíquotas do IBS e do Imposto Seletivo, pelo acordo homologado no STF em 21/12 (referendo do Plenário até 22/12)"
     },
     {
       "data": "2027-03-20",
@@ -689,6 +685,21 @@ window.PAINEL = {
     }
   ],
   "portais": [
+    {
+      "data": "2026-12-21",
+      "fonte": "conjur.com.br",
+      "chamada": "Toffoli homologa acordo e reforma tributária do consumo só começa a ser cobrada em março"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "reformatributaria.com",
+      "chamada": "Com o adiamento, CNPJ técnico da pessoa física passa a ser exigido só em 1/3/2027"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "fenacon.org.br",
+      "chamada": "Fenacon e CFC pedem para atuar como amici curiae nas ações da reforma no STF"
+    },
     {
       "data": "2026-12-21",
       "fonte": "conjur.com.br",
@@ -720,24 +731,9 @@ window.PAINEL = {
       "chamada": "Liminar do TJ-SP tira IBS e CBS da base do ISS de uma consultoria a partir de janeiro"
     },
     {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "Com o acordo no STF, IPI seguiria para todos os produtos em janeiro e fevereiro de 2027"
-    },
-    {
       "data": "2026-12-20",
       "fonte": "migalhas.com.br",
       "chamada": "STF aprova por unanimidade a súmula vinculante que barra benefício fiscal sem impacto estimado"
-    },
-    {
-      "data": "2026-12-19",
-      "fonte": "migalhas.com.br",
-      "chamada": "Juíza federal de SP dá liminar e aplica a noventena à CBS para uma empresa, por 90 dias"
-    },
-    {
-      "data": "2026-12-18",
-      "fonte": "contabeis.com.br",
-      "chamada": "Receita abre guia para a pessoa física saber se precisará do CNPJ técnico em 2027"
     }
   ]
 };
