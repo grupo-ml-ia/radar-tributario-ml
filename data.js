@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-20T17:43:00-03:00",
-  "proxima": "2026-12-21T08:00:00-03:00",
+  "atualizado": "2026-12-21T08:12:00-03:00",
+  "proxima": "2026-12-21T10:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -82,13 +82,13 @@ window.PAINEL = {
     {
       "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
       "data": "2026-12-18",
-      "cat": "Congresso",
+      "cat": "Leis e decretos",
       "orgao": "Presidência da República",
-      "titulo": "PLP 321/2026 é sancionado: crédito presumido maior de IBS/CBS para recicláveis e outros incentivos",
-      "resumo": "Sancionado em 18/12, segundo a Secretaria-Geral da Presidência. Altera a LC 214/2025: amplia o crédito presumido de IBS e CBS na compra de resíduos de catadores e cooperativas e cria diferimento nessas operações. O projeto também tratava da aviação regional, da cultura e do esporte. Falta conferir no DOU o número da lei e eventuais vetos.",
-      "status": "Sancionado; aguarda publicação e número da lei complementar",
+      "titulo": "LC 242/2026 (PLP 321): crédito presumido maior de IBS e CBS na compra de recicláveis de catadores",
+      "resumo": "Sancionada em 18/12 e publicada em edição extra do DOU no mesmo dia. Altera a LC 214/2025: eleva o crédito presumido de IBS e CBS na compra de resíduos sólidos de catadores e cooperativas e cria diferimento nessas operações. O projeto também tratava de aviação regional, cultura e esporte. Eventuais vetos devem ser conferidos no texto publicado.",
+      "status": "Sancionada (LC 242/2026); DOU extra de 18/12",
       "impacto": "medio",
-      "link": "https://www.gov.br/secretariageral/pt-br/noticias/2026/dezembro/lula-e-boulos-anunciam-r-278-8-milhoes-para-fortalecer-o-trabalho-de-catadoras-e-catadores"
+      "link": "https://www.congressonacional.leg.br/pt_BR/materias/materias-bicamerais/-/ver/plp-321-2026"
     },
     {
       "id": "plp-80-2026-afrmm-norte-nordeste",
@@ -111,6 +111,17 @@ window.PAINEL = {
       "status": "Publicado; tabelas valem a partir de 2/2/2027",
       "impacto": "medio",
       "link": "https://www.reformatributaria.com/documentos-fiscais/tabela-ncm-imposto-seletivo-nota-fiscal/"
+    },
+    {
+      "id": "nfse-nt-011-2026-nfse-digi-plataformas",
+      "data": "2026-12-18",
+      "cat": "Obrigações",
+      "orgao": "Comitê Gestor da NFS-e (SE/CGNFS-e)",
+      "titulo": "NFS-e nacional: Nota Técnica 011/2026 cria a NFS-e Digi para plataformas e serviços digitais",
+      "resumo": "A versão 1.00, divulgada em 18/12, traz o primeiro leiaute de um modelo que envia muitas operações num só documento, validadas uma a uma, para alimentar IBS, CBS e ISS. É preliminar e prioriza o streaming (subitens 1.03, 1.05 e 1.09 da LC 116). Não substitui a NFS-e comum; adesão e credenciamento ainda serão definidos.",
+      "status": "Publicada; leiaute preliminar, regras de adesão pendentes",
+      "impacto": "medio",
+      "link": "https://www.gov.br/nfse/pt-br/noticias/nfs-e-nacional-publica-nota-tecnica-no-011-2026-com-o-novo-modelo-para-plataformas-e-servicos-digitais"
     },
     {
       "id": "congresso-veto-primeiro-emprego-pl-5228-2019",
@@ -227,9 +238,9 @@ window.PAINEL = {
       "data": "2026-12-16",
       "cat": "Simples e ISS",
       "orgao": "Receita Federal",
-      "titulo": "Simples Nacional 2027: quem entra no regime em janeiro deve conferir receitas anteriores até 20/12",
+      "titulo": "Simples Nacional 2027: quem entra no regime em janeiro informa a receita de dezembro até 20/1",
       "resumo": "Alerta da Receita de 16/12: empresas que ingressam no Simples em 1/1/2027 e ficaram fora do regime, ou só parte de 2026 nele, ou saíram do Simei, devem conferir receita bruta e folha de dezembro de 2025 a novembro de 2026 no PGDAS-D até 20/12; dezembro, até 20/1/2027. Sem ajuste, vale o dado pré-preenchido no cálculo da alíquota efetiva.",
-      "status": "Prazo em aberto",
+      "status": "Etapa de 20/12 encerrada; dados de dezembro até 20/1/2027",
       "impacto": "medio",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
     },
@@ -331,17 +342,6 @@ window.PAINEL = {
       "status": "Em vigor",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
-    },
-    {
-      "id": "simples-2027-cancelamento-opcoes-20-12",
-      "data": "2026-12-15",
-      "cat": "Simples e ISS",
-      "orgao": "Receita Federal · CGSN",
-      "titulo": "Simples Nacional 2027: prazo para cancelar a opção pelo regime e pelo IBS/CBS regular acaba em 20/12",
-      "resumo": "A Receita lembra que domingo, 20/12, é o último dia para cancelar o pedido de opção pelo Simples de 2027 e a opção por recolher IBS e CBS fora do DAS no 1º semestre de 2027 (Simples híbrido). As escolhas são independentes e o cancelamento é irretratável. Quem cancela só o regime regular continua no Simples e paga tudo no DAS.",
-      "status": "Último dia em 20/12",
-      "impacto": "alto",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/prazo-para-cancelamento-das-opcoes-pelo-simples-nacional-e-pelo-regime-regular-do-ibs-e-da-cbs-termina-em-20-de-dezembro"
     },
     {
       "id": "stj-pauta-dezembro-horas-extras-bonus",
@@ -533,20 +533,8 @@ window.PAINEL = {
   ],
   "prazos": [
     {
-      "data": "2026-12-20",
-      "txt": "Simples Nacional 2027: cancelar pedido de opção e revisar receitas no PGDAS-D"
-    },
-    {
-      "data": "2026-12-20",
-      "txt": "Início do recesso forense: prazos processuais suspensos até 20/1/2027 (CPC, art. 220)"
-    },
-    {
-      "data": "2026-12-20",
-      "txt": "STF em regime de plantão até 6/1/2027: só pedidos urgentes"
-    },
-    {
-      "data": "2026-12-20",
-      "txt": "CARF: recesso de julgamentos de 20/12 a 20/1/2027"
+      "data": "2026-12-22",
+      "txt": "Receita abre a consulta ao lote residual de restituição do IRPF 2026"
     },
     {
       "data": "2026-12-23",
@@ -609,6 +597,10 @@ window.PAINEL = {
       "txt": "Retenção na fonte: sai PIS/Cofins e fica 1% de CSLL entre empresas (IN RFB 2.356)"
     },
     {
+      "data": "2027-01-06",
+      "txt": "STF: último dia do regime de plantão (só pedidos urgentes)"
+    },
+    {
       "data": "2027-01-07",
       "txt": "Portaria PGFN 3.603 entra em vigor (aprox.)"
     },
@@ -627,6 +619,14 @@ window.PAINEL = {
     {
       "data": "2027-01-15",
       "txt": "DeRE: entrega dos eventos de dezembro de 2026"
+    },
+    {
+      "data": "2027-01-20",
+      "txt": "Último dia do recesso forense: prazos processuais suspensos desde 20/12 (CPC, art. 220)"
+    },
+    {
+      "data": "2027-01-20",
+      "txt": "CARF: último dia do recesso de julgamentos, iniciado em 20/12"
     },
     {
       "data": "2027-01-20",
@@ -675,14 +675,24 @@ window.PAINEL = {
   ],
   "portais": [
     {
-      "data": "2026-12-20",
+      "data": "2026-12-21",
       "fonte": "conjur.com.br",
-      "chamada": "Artigo: stock options, contribuição previdenciária e os limites do Tema 1.379 do STJ"
+      "chamada": "STJ: bônus e outras parcelas variáveis de administradores podem ser deduzidos do lucro real"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "fenacon.org.br",
+      "chamada": "Dividendos na limitada: o que rever em acordo de sócios, pró-labore e atas antes de 2027"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "fenacon.org.br",
+      "chamada": "Receita fecha transações de cerca de R$ 30 bilhões com dois grandes grupos empresariais"
     },
     {
       "data": "2026-12-20",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo: bloqueio na execução fiscal e a proteção da reserva de até 40 salários mínimos"
+      "fonte": "reformatributaria.com",
+      "chamada": "Piauí cria fundo para o FNDR e limita a subvenção a 65% do IBS estadual pago pela empresa"
     },
     {
       "data": "2026-12-20",
@@ -695,14 +705,14 @@ window.PAINEL = {
       "chamada": "Receita tira verba de fomento cultural da receita bruta de empresas do Simples e do MEI"
     },
     {
-      "data": "2026-12-20",
-      "fonte": "conjur.com.br",
-      "chamada": "TRF-1 livra do perdimento quem comprou no país bem importado com fraude, sem prova de vínculo"
+      "data": "2026-12-19",
+      "fonte": "reformatributaria.com",
+      "chamada": "CNI, CNC, CNA e CNT apoiam adiar CBS e IBS por 60 dias, embora pedissem seis meses"
     },
     {
-      "data": "2026-12-20",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo discute em que foro, e em quantas ações, o contribuinte vai questionar IBS e CBS"
+      "data": "2026-12-19",
+      "fonte": "jota.info",
+      "chamada": "Análise: acordo do governo muda o cenário no STF e aumenta a chance de adiamento da reforma"
     },
     {
       "data": "2026-12-19",
@@ -713,16 +723,6 @@ window.PAINEL = {
       "data": "2026-12-19",
       "fonte": "reformatributaria.com",
       "chamada": "CFC e Fenacon apoiam o acordo que leva o início de CBS, IBS e Seletivo para 1º de março"
-    },
-    {
-      "data": "2026-12-19",
-      "fonte": "jota.info",
-      "chamada": "Sete unidades da Federação querem IBS e CBS dentro da base do ICMS já em 2027"
-    },
-    {
-      "data": "2026-12-19",
-      "fonte": "jota.info",
-      "chamada": "Carf mantém contribuição previdenciária sobre médicos que atuavam em hospital via SCP"
     }
   ]
 };
