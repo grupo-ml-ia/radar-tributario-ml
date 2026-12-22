@@ -1,17 +1,39 @@
 window.PAINEL = {
-  "atualizado": "2026-12-21T17:42:00-03:00",
-  "proxima": "2026-12-22T08:00:00-03:00",
+  "atualizado": "2026-12-22T08:12:00-03:00",
+  "proxima": "2026-12-22T10:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
       "data": "2026-12-21",
       "cat": "Judiciário",
       "orgao": "STF · Min. Dias Toffoli (ADIs 8.053 e 8.071)",
-      "titulo": "STF: Toffoli homologa o acordo e CBS, novas alíquotas do IBS e Imposto Seletivo começam em 1/3/2027",
-      "resumo": "Decisão de 21/12, com eficácia imediata e alcance geral: em janeiro e fevereiro de 2027 seguem PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS pelas regras de 31/12/2026. O adiamento é único e improrrogável e não reabre prazos de anterioridade. O Plenário analisa o referendo em sessão virtual das 18h de 21/12 às 18h de 22/12.",
-      "status": "Homologado em 21/12; referendo do Plenário até 18h de 22/12",
+      "titulo": "STF: adiamento da CBS, do IBS e do Imposto Seletivo para 1/3/2027 segue valendo; referendo vai ao plenário físico",
+      "resumo": "Toffoli homologou o acordo em 21/12, com eficácia imediata e alcance geral: em janeiro e fevereiro seguem PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS pelas regras de 31/12/2026. No referendo virtual, com 3 votos pela confirmação, Flávio Dino pediu destaque: o julgamento recomeça no plenário físico, sem data, e a decisão continua válida.",
+      "status": "Homologado em 21/12; referendo suspenso por destaque (plenário físico, sem data); mérito das ADIs pendente",
       "impacto": "alto",
-      "link": "https://conjur.com.br/2026-dez-21/toffoli-homologa-acordo-que-adia-implementacao-da-reforma-tributaria-para-marco/"
+      "link": "https://www.reformatributaria.com/dino-destaque-adiamento-reforma-tributaria-stf/"
+    },
+    {
+      "id": "cgibs-atos-conjuntos-20-21-2026-imoveis",
+      "data": "2026-12-22",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Atos Conjuntos RFB/CGIBS nº 20 e 21/2026: créditos por obra e recálculo de CBS e IBS na incorporação imobiliária",
+      "resumo": "Assinados em 18/12 e divulgados pelo Comitê Gestor em 22/12. O nº 20 manda incorporadoras e loteadoras alocar créditos por empreendimento (CIB-Obra; CNO até lá) e veda crédito sobre contrapartidas do redutor de ajuste. O nº 21 regula o recálculo quando o redutor usou valor estimado: na conclusão da obra e, depois, a cada ano.",
+      "status": "Publicados",
+      "impacto": "alto",
+      "link": "https://cgibs.gov.br/atos-conjuntos"
+    },
+    {
+      "id": "cgibs-atos-conjuntos-19-22-23-2026",
+      "data": "2026-12-22",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Atos Conjuntos RFB/CGIBS nº 19, 22 e 23/2026: importação, automóveis para pessoas com deficiência e seguros",
+      "resumo": "Divulgados em 22/12. O nº 19 inclui taxas do Inmetro, do Exército, da Suframa e de fiscalização agropecuária na base de CBS e IBS da importação. O nº 22 define o laudo e o pedido eletrônico da alíquota zero na compra de automóvel por pessoa com deficiência ou autismo. O nº 23 fixa critérios da base de cálculo em seguros.",
+      "status": "Publicados",
+      "impacto": "medio",
+      "link": "https://cgibs.gov.br/atos-conjuntos"
     },
     {
       "id": "atc-rfb-cgibs-17-2026-split-payment-documentacao",
@@ -23,6 +45,17 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "medio",
       "link": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
+    },
+    {
+      "id": "pgfn-portaria-3759-2026-suspensao-prazos",
+      "data": "2026-12-18",
+      "cat": "PGFN",
+      "orgao": "PGFN",
+      "titulo": "Portaria PGFN/MF 3.759/2026 suspende prazos de manifestação administrativa de 20/12 a 20/1/2027",
+      "resumo": "Saiu em edição extra do DOU de 18/12. Param de correr os prazos do contribuinte na dívida ativa da União e do FGTS: pedido de revisão de dívida inscrita, oferta antecipada de garantia, impugnações e recursos (inclusive PARR e devedor contumaz) e exigências no Regularize. Parcelas e prazos de adesão a editais de transação não mudam.",
+      "status": "Em vigor; prazos voltam a correr após 20/1/2027",
+      "impacto": "medio",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts"
     },
     {
       "id": "stf-psv-art-113-adct-impacto-fiscal",
@@ -78,17 +111,6 @@ window.PAINEL = {
       "status": "Publicado; ajustes de aplicação imediata",
       "impacto": "medio",
       "link": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
-    },
-    {
-      "id": "stf-adis-8053-8071-adiamento-cbs",
-      "data": "2026-12-18",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário (sessão virtual)",
-      "titulo": "STF negou, por 7 a 3, as liminares contra a CBS e o IBS em janeiro (ADIs 8.053 e 8.071); acordo posterior adiou o início",
-      "resumo": "Em 18/12 o plenário virtual confirmou a decisão de Toffoli que negou as liminares das confederações: a dispensa da noventena não fere, em análise preliminar, as garantias do contribuinte (vencidos Fux, André Mendonça e Nunes Marques). Em 21/12, porém, o relator homologou acordo que leva o início para 1/3/2027. O mérito segue pendente.",
-      "status": "Liminares negadas (7 a 3); mérito pendente; acordo de adiamento homologado em 21/12",
-      "impacto": "alto",
-      "link": "https://www.migalhas.com.br/quentes/470927/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
     },
     {
       "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
@@ -229,7 +251,7 @@ window.PAINEL = {
       "orgao": "Presidência da República",
       "titulo": "Lei 15.588/2026 fixa as alíquotas do Imposto Seletivo para 2027, com início em 2/2/2027",
       "resumo": "O capítulo do Imposto Seletivo adota implementação gradual, com alíquotas em anexos para bebidas, fumígenos, veículos, aeronaves e embarcações. Caminhões ficam fora e bens minerais têm alíquota zero até 31/12/2027. O governo deve enviar até 31/5/2027 projeto com as alíquotas de 2028.",
-      "status": "Sancionada; início passa de 2/2 para 1/3/2027 pelo acordo homologado no STF em 21/12 (referendo pendente)",
+      "status": "Sancionada; início passa de 2/2 para 1/3/2027 pelo acordo homologado no STF em 21/12 (referendo no plenário físico, sem data)",
       "impacto": "alto",
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
     },
@@ -399,17 +421,6 @@ window.PAINEL = {
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"
     },
     {
-      "id": "ce-decreto-isencao-icms-leite-2026",
-      "data": "2026-12-12",
-      "cat": "SEFAZ",
-      "orgao": "Governo do Ceará",
-      "titulo": "Ceará renova a isenção de ICMS para derivados de leite fabricados no estado",
-      "resumo": "O governador assinou em 12/12 decreto que renova a isenção para leite em pó, bebidas lácteas, leite condensado, compostos lácteos e outros derivados produzidos no Ceará, voltada a laticínios que compram o leite de produtores cearenses. As notícias não trazem o número do decreto nem o prazo; conferir no DOE.",
-      "status": "Assinado",
-      "impacto": "medio",
-      "link": "https://diariodonordeste.verdesmares.com.br/negocios/agro/governo-do-estado-prorroga-isencao-do-icms-de-derivados-de-leite-produzidos-no-ceara-1.3811622"
-    },
-    {
       "id": "res-sf-61-2026",
       "data": "2026-12-11",
       "cat": "Congresso",
@@ -452,17 +463,6 @@ window.PAINEL = {
       "status": "Consulta aberta",
       "impacto": "medio",
       "link": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep"
-    },
-    {
-      "id": "confaz-despacho-59-2026-ajustes-sinief",
-      "data": "2026-12-10",
-      "cat": "CONFAZ",
-      "orgao": "CONFAZ",
-      "titulo": "Despacho 59/2026 publica os Ajustes SINIEF 41 a 46 (NF-e, NFC-e, NFCom e EFD)",
-      "resumo": "Cria regras para o DANFE simplificado e para corrigir erros apontados na entrega da NF-e. Na NFC-e, o EPEC deixa de valer como contingência em 5/4/2027. Os estados podem dispensar a escrituração da NFCom em casos específicos e prorrogar a EFD de novembro e dezembro para empresas de Tupanciretã (RS).",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-12-10-federal-despacho-confaz-no-59-2026-publicados-ajustes-sinief-com-alteracoes-em-documentos-fiscais-eletronicos-e-na-efd-i"
     },
     {
       "id": "pl-2331-2022-condecine-streaming",
@@ -546,10 +546,6 @@ window.PAINEL = {
     {
       "data": "2026-12-22",
       "txt": "Receita abre a consulta ao lote residual de restituição do IRPF 2026"
-    },
-    {
-      "data": "2026-12-22",
-      "txt": "STF: termina às 18h a sessão virtual extraordinária do referendo do adiamento da CBS, do IBS e do Imposto Seletivo"
     },
     {
       "data": "2026-12-23",
@@ -648,6 +644,10 @@ window.PAINEL = {
       "txt": "Simples Nacional: informar no PGDAS-D a receita e a folha de dezembro de 2026 (Receitas Anteriores à Opção)"
     },
     {
+      "data": "2027-01-20",
+      "txt": "PGFN: último dia da suspensão dos prazos de manifestação administrativa (Portaria PGFN/MF 3.759)"
+    },
+    {
       "data": "2027-01-29",
       "txt": "Adesão aos Editais PGDAU 6 e 10/2026 (transação PGFN) até 19h"
     },
@@ -665,7 +665,7 @@ window.PAINEL = {
     },
     {
       "data": "2027-03-01",
-      "txt": "Início da CBS (referência de 10,5%), das novas alíquotas do IBS e do Imposto Seletivo, pelo acordo homologado no STF em 21/12 (referendo do Plenário até 22/12)"
+      "txt": "Início da CBS (referência de 10,5%), das novas alíquotas do IBS e do Imposto Seletivo, pelo acordo homologado no STF em 21/12 (referendo no plenário físico, sem data)"
     },
     {
       "data": "2027-03-20",
@@ -685,6 +685,31 @@ window.PAINEL = {
     }
   ],
   "portais": [
+    {
+      "data": "2026-12-22",
+      "fonte": "fenacon.org.br",
+      "chamada": "Adiamento não deve interromper a preparação das empresas para a reforma, diz a Fenacon"
+    },
+    {
+      "data": "2026-12-22",
+      "fonte": "fenacon.org.br",
+      "chamada": "Receita: adicional de 10% do IRPJ fica fora do cálculo do reinvestimento na área da Sudene"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "migalhas.com.br",
+      "chamada": "Dino pede destaque e referendo do adiamento da reforma vai ao plenário físico do STF"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "reformatributaria.com",
+      "chamada": "IPI segue cobrado de todos os produtos em janeiro e fevereiro com o adiamento da reforma"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "conjur.com.br",
+      "chamada": "Tributar crédito judicial antes da compensação pode gerar novo indébito de IRPJ e CSLL"
+    },
     {
       "data": "2026-12-21",
       "fonte": "conjur.com.br",
@@ -707,33 +732,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-21",
-      "fonte": "fenacon.org.br",
-      "chamada": "Dividendos na limitada: o que rever em acordo de sócios, pró-labore e atas antes de 2027"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "fenacon.org.br",
-      "chamada": "Receita fecha transações de cerca de R$ 30 bilhões com dois grandes grupos empresariais"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "Receita e Comitê Gestor oficializam novo pacote de manuais técnicos do split payment"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "fenacon.org.br",
-      "chamada": "Abono do Fundeb pago no ano seguinte tem IR pelo regime de caixa, e não como RRA, diz Receita"
-    },
-    {
-      "data": "2026-12-21",
       "fonte": "migalhas.com.br",
       "chamada": "Liminar do TJ-SP tira IBS e CBS da base do ISS de uma consultoria a partir de janeiro"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "Especialistas: adiamento alcança o recolhimento e revisão de contratos fica para março"
     }
   ]
 };
