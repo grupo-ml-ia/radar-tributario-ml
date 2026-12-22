@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-22T08:12:00-03:00",
-  "proxima": "2026-12-22T10:00:00-03:00",
+  "atualizado": "2026-12-22T10:09:00-03:00",
+  "proxima": "2026-12-22T13:30:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -254,6 +254,17 @@ window.PAINEL = {
       "status": "Sancionada; início passa de 2/2 para 1/3/2027 pelo acordo homologado no STF em 21/12 (referendo no plenário físico, sem data)",
       "impacto": "alto",
       "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+    },
+    {
+      "id": "rfb-parecer-cosit-23-2026-compensacao-cbs",
+      "data": "2026-12-16",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal · Cosit",
+      "titulo": "Parecer Cosit 23/2026: CBS não pode ser compensada por Dcomp com créditos de outros tributos federais",
+      "resumo": "A Receita entende que a LC 214 criou regime próprio e afasta os arts. 73 e 74 da Lei 9.430 para a CBS: indébitos de IRPJ, CSLL, IPI ou PIS/Cofins, inclusive judiciais, não quitam a CBS, e a Dcomp nesse formato é tida como não declarada. Créditos escriturais de PIS/Cofins seguem aproveitáveis por pedido específico.",
+      "status": "Publicado",
+      "impacto": "alto",
+      "link": "https://www.reformatributaria.com/iva/receita-restringe-compensacao-cruzada-da-cbs-mas-mantem-uso-de-creditos-de-pis-e-cofins/"
     },
     {
       "id": "adi-rfb-10-2026-simples-credito-presumido-cbs",
@@ -592,6 +603,10 @@ window.PAINEL = {
       "txt": "Bancos: opção pelo crédito de perdas com inadimplência (Lei 15.588)"
     },
     {
+      "data": "2026-12-31",
+      "txt": "e-BEF: confirmação anual dos beneficiários finais por quem já estava obrigado em 2026 (IN RFB 2.290/2025)"
+    },
+    {
       "data": "2027-01-01",
       "txt": "Cashback da CBS: desconto nas faturas de energia, água, gás e telecom (data a confirmar após o adiamento para 1/3/2027 homologado no STF)"
     },
@@ -687,6 +702,26 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-22",
+      "fonte": "conjur.com.br",
+      "chamada": "Juíza federal de SP aplica a noventena à CBS em liminar anterior ao acordo no STF"
+    },
+    {
+      "data": "2026-12-22",
+      "fonte": "reformatributaria.com",
+      "chamada": "Receita veda Dcomp para quitar a CBS com indébitos de outros tributos federais"
+    },
+    {
+      "data": "2026-12-22",
+      "fonte": "fenacon.org.br",
+      "chamada": "Confirmação anual do e-BEF, o formulário de beneficiários finais, vai até 31/12"
+    },
+    {
+      "data": "2026-12-22",
+      "fonte": "reformatributaria.com",
+      "chamada": "Especialistas orientam compras a negociar pelo preço líquido de tributos a partir de 2027"
+    },
+    {
+      "data": "2026-12-22",
       "fonte": "fenacon.org.br",
       "chamada": "Adiamento não deve interromper a preparação das empresas para a reforma, diz a Fenacon"
     },
@@ -709,26 +744,6 @@ window.PAINEL = {
       "data": "2026-12-21",
       "fonte": "conjur.com.br",
       "chamada": "Tributar crédito judicial antes da compensação pode gerar novo indébito de IRPJ e CSLL"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "conjur.com.br",
-      "chamada": "Toffoli homologa acordo e reforma tributária do consumo só começa a ser cobrada em março"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "Com o adiamento, CNPJ técnico da pessoa física passa a ser exigido só em 1/3/2027"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "Adiamento pode custar até R$ 11,3 bilhões à União em 2027, segundo contas do acordo"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "conjur.com.br",
-      "chamada": "STJ: bônus e outras parcelas variáveis de administradores podem ser deduzidos do lucro real"
     },
     {
       "data": "2026-12-21",
