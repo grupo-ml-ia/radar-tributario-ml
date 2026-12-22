@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-22T10:09:00-03:00",
-  "proxima": "2026-12-22T13:30:00-03:00",
+  "atualizado": "2026-12-22T13:38:00-03:00",
+  "proxima": "2026-12-22T16:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -34,6 +34,17 @@ window.PAINEL = {
       "status": "Publicados",
       "impacto": "medio",
       "link": "https://cgibs.gov.br/atos-conjuntos"
+    },
+    {
+      "id": "pgfn-remissao-mei-lc-238-2026-automatica",
+      "data": "2026-12-22",
+      "cat": "PGFN",
+      "orgao": "PGFN + RFB",
+      "titulo": "PGFN: perdão das dívidas previdenciárias do MEI (LC 238/2026) será automático a partir de 1/1/2027",
+      "resumo": "A remissão alcança contribuições previdenciárias do MEI vencidas até 13/10/2026, inscritas ou não em dívida ativa (código de receita 1573), sem pedido nem taxa; a baixa deve aparecer no Regularize até 10/1. Quem discute o débito em juízo precisa desistir da ação, e o MEI ativo deve pagar em dia o DAS de janeiro a junho de 2027, sob pena de perder o perdão.",
+      "status": "Anunciado; baixa automática a partir de 1/1/2027",
+      "impacto": "medio",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico"
     },
     {
       "id": "atc-rfb-cgibs-17-2026-split-payment-documentacao",
@@ -466,14 +477,14 @@ window.PAINEL = {
     },
     {
       "id": "mps-consulta-publica-ntep-prorrogada",
-      "data": "2026-12-11",
+      "data": "2026-12-22",
       "cat": "Previdenciário",
       "orgao": "Ministério da Previdência Social",
-      "titulo": "Previdência prorroga até 11/1/2027 a consulta pública sobre a nova metodologia do NTEP",
+      "titulo": "Previdência prorroga de novo, agora até 11/2/2027, a consulta pública sobre a nova metodologia do NTEP",
       "resumo": "O nexo técnico epidemiológico cruza dados de afastamentos para presumir a relação entre doença e atividade econômica do empregador. A revisão busca atualizar a Lista C do Anexo II do Decreto 3.048/1999, com reflexo em benefícios acidentários e nos encargos ligados à acidentalidade. Contribuições pela plataforma Brasil Participativo.",
-      "status": "Consulta aberta",
+      "status": "Consulta aberta até 11/2/2027",
       "impacto": "medio",
-      "link": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep"
+      "link": "https://www.gov.br/previdencia/pt-br/noticias/2026/dezembro/mps-prorroga-consulta-publica-sobre-nova-metodologia-do-ntep-ate-fevereiro"
     },
     {
       "id": "pl-2331-2022-condecine-streaming",
@@ -623,6 +634,10 @@ window.PAINEL = {
       "txt": "Fomento cultural: recursos ficam sem IRPJ/CSLL e fora da receita bruta do Simples (LC 242)"
     },
     {
+      "data": "2027-01-01",
+      "txt": "MEI: PGFN e Receita começam a baixar automaticamente as dívidas previdenciárias vencidas até 13/10/2026 (LC 238)"
+    },
+    {
       "data": "2027-01-06",
       "txt": "STF: último dia do regime de plantão (só pedidos urgentes)"
     },
@@ -631,8 +646,8 @@ window.PAINEL = {
       "txt": "Portaria PGFN 3.603 entra em vigor (aprox.)"
     },
     {
-      "data": "2027-01-11",
-      "txt": "Fim da consulta pública do MPS sobre a nova metodologia do NTEP"
+      "data": "2027-01-10",
+      "txt": "MEI: a partir desta data, conferir no Regularize a baixa das dívidas perdoadas (LC 238)"
     },
     {
       "data": "2027-01-11",
@@ -675,6 +690,10 @@ window.PAINEL = {
       "txt": "Nova API do PGDAS-D entra em operação (apuração de janeiro de 2027)"
     },
     {
+      "data": "2027-02-11",
+      "txt": "Fim da consulta pública do MPS sobre a nova metodologia do NTEP"
+    },
+    {
       "data": "2027-02-26",
       "txt": "CBS de janeiro: valor estimado até o último dia útil de fevereiro (AC 15/2026) (data a confirmar após o adiamento para 1/3/2027 homologado no STF)"
     },
@@ -697,6 +716,10 @@ window.PAINEL = {
     {
       "data": "2027-06-30",
       "txt": "Drawback suspensão: fim da dispensa de habilitação para CBS e IBS (AC 17/2026)"
+    },
+    {
+      "data": "2027-07-20",
+      "txt": "MEI: último vencimento do DAS de janeiro a junho de 2027, que deve ficar em dia para manter o perdão (LC 238)"
     }
   ],
   "portais": [
@@ -731,14 +754,9 @@ window.PAINEL = {
       "chamada": "Receita: adicional de 10% do IRPJ fica fora do cálculo do reinvestimento na área da Sudene"
     },
     {
-      "data": "2026-12-21",
-      "fonte": "migalhas.com.br",
-      "chamada": "Dino pede destaque e referendo do adiamento da reforma vai ao plenário físico do STF"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "IPI segue cobrado de todos os produtos em janeiro e fevereiro com o adiamento da reforma"
+      "data": "2026-12-22",
+      "fonte": "conjur.com.br",
+      "chamada": "Locações: 1ª nota fiscal de contrato antigo pode fixar opção tributária irretratável"
     },
     {
       "data": "2026-12-21",
@@ -749,6 +767,11 @@ window.PAINEL = {
       "data": "2026-12-21",
       "fonte": "migalhas.com.br",
       "chamada": "Liminar do TJ-SP tira IBS e CBS da base do ISS de uma consultoria a partir de janeiro"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "reformatributaria.com",
+      "chamada": "CNPJ técnico de profissionais liberais só será exigido a partir de 1º de março"
     }
   ]
 };
