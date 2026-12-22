@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-22T16:08:00-03:00",
-  "proxima": "2026-12-22T17:40:00-03:00",
+  "atualizado": "2026-12-22T17:44:00-03:00",
+  "proxima": "2026-12-23T08:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -565,10 +565,6 @@ window.PAINEL = {
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-22",
-      "txt": "Receita abre a consulta ao lote residual de restituição do IRPF 2026"
-    },
     {
       "data": "2026-12-23",
       "txt": "Adesão ao parcelamento de MT (Conv. ICMS 146)"
