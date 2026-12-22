@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-22T13:38:00-03:00",
-  "proxima": "2026-12-22T16:00:00-03:00",
+  "atualizado": "2026-12-22T16:08:00-03:00",
+  "proxima": "2026-12-22T17:40:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -730,8 +730,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-22",
-      "fonte": "reformatributaria.com",
-      "chamada": "Receita veda Dcomp para quitar a CBS com indébitos de outros tributos federais"
+      "fonte": "jota.info",
+      "chamada": "Fazenda avalia que liminar da noventena na CBS contraria o STF e deve recorrer"
     },
     {
       "data": "2026-12-22",
@@ -740,13 +740,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-22",
-      "fonte": "reformatributaria.com",
-      "chamada": "Especialistas orientam compras a negociar pelo preço líquido de tributos a partir de 2027"
+      "fonte": "fenacon.org.br",
+      "chamada": "Toffoli admite Fenacon e CFC como amici curiae na ADI 8.053, sobre a reforma do consumo"
     },
     {
-      "data": "2026-12-22",
-      "fonte": "fenacon.org.br",
-      "chamada": "Adiamento não deve interromper a preparação das empresas para a reforma, diz a Fenacon"
+      "data": "2026-12-21",
+      "fonte": "jota.info",
+      "chamada": "STF limita no tempo os efeitos da tese sobre ICMS em subsídio na conta de luz"
     },
     {
       "data": "2026-12-22",
@@ -754,9 +754,9 @@ window.PAINEL = {
       "chamada": "Receita: adicional de 10% do IRPJ fica fora do cálculo do reinvestimento na área da Sudene"
     },
     {
-      "data": "2026-12-22",
-      "fonte": "conjur.com.br",
-      "chamada": "Locações: 1ª nota fiscal de contrato antigo pode fixar opção tributária irretratável"
+      "data": "2026-12-21",
+      "fonte": "reformatributaria.com",
+      "chamada": "Governo entende que o IPI segue sobre todos os produtos em janeiro e fevereiro de 2027"
     },
     {
       "data": "2026-12-21",
