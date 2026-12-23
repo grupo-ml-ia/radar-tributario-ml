@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-23T13:42:00-03:00",
-  "proxima": "2026-12-23T16:00:00-03:00",
+  "atualizado": "2026-12-23T16:09:00-03:00",
+  "proxima": "2026-12-23T17:40:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -184,8 +184,8 @@ window.PAINEL = {
       "cat": "Obrigações",
       "orgao": "Portal Nacional da NF-e",
       "titulo": "NF-e: Informe Técnico 2026.004 traz as tabelas do Imposto Seletivo (NCM e classificação tributária)",
-      "resumo": "Publicado em 18/12 no Portal Nacional da NF-e, traz duas planilhas para destacar o Imposto Seletivo na nota: a de NCM (149 linhas, com alíquota, fator de importação e regra de base) e a cClassTribIS (39 códigos em 5 CSTs). Valem a partir de 2/2/2027, ou de 1/3 se o STF homologar o acordo de adiamento.",
-      "status": "Publicado; tabelas valem a partir de 2/2/2027",
+      "resumo": "Publicado em 18/12 no Portal Nacional da NF-e, traz duas planilhas para destacar o Imposto Seletivo na nota: a de NCM (149 linhas, com alíquota, fator de importação e regra de base) e a cClassTribIS (39 códigos em 5 CSTs). Foram previstas para 2/2/2027; com o adiamento homologado no STF em 21/12, o Imposto Seletivo começa em 1/3/2027.",
+      "status": "Publicado; uso com o início do Imposto Seletivo, adiado para 1/3/2027",
       "impacto": "medio",
       "link": "https://www.reformatributaria.com/documentos-fiscais/tabela-ncm-imposto-seletivo-nota-fiscal/"
     },
@@ -684,9 +684,9 @@ window.PAINEL = {
       "chamada": "Arrecadação federal de novembro chega a R$ 253,9 bilhões, segundo a Receita"
     },
     {
-      "data": "2026-12-23",
+      "data": "2026-12-22",
       "fonte": "conjur.com.br",
-      "chamada": "Artigo questiona quem arca com as mudanças de rota na implantação da reforma do consumo"
+      "chamada": "Artigo explica parâmetros do TCU para repactuar contratos públicos com a troca de PIS/Cofins pela CBS"
     },
     {
       "data": "2026-12-23",
@@ -714,9 +714,9 @@ window.PAINEL = {
       "chamada": "Licença-paternidade sobe para 10 dias em janeiro, com salário-paternidade pago pelo INSS"
     },
     {
-      "data": "2026-12-23",
-      "fonte": "migalhas.com.br",
-      "chamada": "Balanço lista o que o STF deixou para 2027, com temas previdenciários na fila"
+      "data": "2026-12-21",
+      "fonte": "reformatributaria.com",
+      "chamada": "Com o adiamento, IPI segue cobrado de todos os produtos em janeiro e fevereiro de 2027"
     },
     {
       "data": "2026-12-23",
