@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-23T10:10:00-03:00",
-  "proxima": "2026-12-23T13:30:00-03:00",
+  "atualizado": "2026-12-23T13:42:00-03:00",
+  "proxima": "2026-12-23T16:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -12,6 +12,39 @@ window.PAINEL = {
       "status": "Homologado em 21/12; referendo suspenso por destaque (plenário físico, sem data); mérito das ADIs pendente",
       "impacto": "alto",
       "link": "https://www.reformatributaria.com/dino-destaque-adiamento-reforma-tributaria-stf/"
+    },
+    {
+      "id": "cgsn-resolucao-199-2026-simples-ibs-cbs",
+      "data": "2026-12-22",
+      "cat": "Simples e ISS",
+      "orgao": "CGSN",
+      "titulo": "Resolução CGSN 199/2026 ajusta o Simples para 2027: dedução de IBS e CBS já recolhidos e novo Anexo V",
+      "resumo": "Altera as Resoluções 140 e 196. Os recolhimentos de IBS e CBS do art. 45-B devem ser informados no PGDAS-D do período da operação, para dedução. Quem sai do Simei ou tem a opção efetivada com atraso em 2027 usa a 1ª faixa até informar receita e folha. Há novo Anexo V para 2027 e 2028, e o acesso via gov.br só será exigido em 5/4/2027.",
+      "status": "Publicada (DOU de 22/12); efeitos em 1/1/2027",
+      "impacto": "alto",
+      "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155314"
+    },
+    {
+      "id": "rfb-portaria-772-2026-contencioso-retirada-pauta",
+      "data": "2026-12-21",
+      "cat": "Receita Federal",
+      "orgao": "RFB",
+      "titulo": "Portaria RFB 772/2026: contribuinte pode pedir retirada de pauta de julgamentos entre 20/12 e 20/1",
+      "resumo": "Muda a Portaria RFB 309/2023, do contencioso na Receita. O pedido vale só para processos pautados de 20 de dezembro a 20 de janeiro e deve ser juntado em até 5 dias corridos da publicação da pauta. Sustentação oral e memoriais passam a ser anexados até 2 dias úteis antes do início da reunião de julgamento.",
+      "status": "Em vigor (DOU extra de 21/12)",
+      "impacto": "medio",
+      "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155275"
+    },
+    {
+      "id": "rfb-portaria-773-2026-maiores-contribuintes",
+      "data": "2026-12-21",
+      "cat": "Receita Federal",
+      "orgao": "RFB",
+      "titulo": "Portaria RFB 773/2026 atualiza os critérios de maiores contribuintes para 2027",
+      "resumo": "Substitui os anexos da Portaria RFB 505/2024 e revoga a Portaria 628/2025. A empresa é diferenciada com receita bruta anual a partir de R$ 410 milhões ou débitos declarados a partir de R$ 100 milhões, e especial a partir de R$ 2,4 bilhões ou R$ 600 milhões. Na pessoa física, o corte é de R$ 20 milhões em rendimentos.",
+      "status": "Publicada (DOU extra de 21/12); em vigor em 1/1/2027",
+      "impacto": "medio",
+      "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155273"
     },
     {
       "id": "cgibs-atos-conjuntos-20-21-2026-imoveis",
@@ -366,28 +399,6 @@ window.PAINEL = {
       "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
     },
     {
-      "id": "res-sf-61-2026",
-      "data": "2026-12-11",
-      "cat": "Congresso",
-      "orgao": "Senado Federal",
-      "titulo": "Resolução SF nº 61/2026 fixa a CBS de referência em 10,5% para 2027",
-      "resumo": "Publicada no DOU de 11/12 e em vigor. Também fixa redutor de 39,7% sobre a CBS nas compras da administração pública direta, autarquias e fundações (inclusive importações). Em 2027-2028 a CBS-padrão cai 0,1 p.p. para compensar o IBS-teste de 0,1%, ficando em 10,4%.",
-      "status": "Em vigor",
-      "impacto": "alto",
-      "link": "https://legis.senado.leg.br"
-    },
-    {
-      "id": "cgibs-ato-conjunto-11-2026",
-      "data": "2026-12-11",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 11/2026: valor de mercado de imóveis para o redutor de ajuste",
-      "resumo": "Define como estimar e comprovar o valor de mercado de imóvel sem valor de referência no Cadastro Imobiliário Brasileiro em 31/12/2026, para fixar o redutor de ajuste do IBS/CBS. Vale para contribuintes do regime regular; avaliação com data-base até 31/12/2026, preferencialmente pelo método comparativo, com laudo de profissional habilitado.",
-      "status": "Em vigor",
-      "impacto": "alto",
-      "link": "https://www.cgibs.gov.br/atos-conjuntos"
-    },
-    {
       "id": "in-rfb-2355-2026",
       "data": "2026-12-11",
       "cat": "Receita Federal",
@@ -565,6 +576,10 @@ window.PAINEL = {
       "txt": "STJ: custas do recurso especial passam a 2% do valor da causa, de R$ 1.325,45 a R$ 107.332,80 (Resolução STJ/GP 52/2026)"
     },
     {
+      "data": "2027-01-01",
+      "txt": "Receita: novos limites para classificar maiores contribuintes (Portaria RFB 773)"
+    },
+    {
       "data": "2027-01-06",
       "txt": "STF: último dia do regime de plantão (só pedidos urgentes)"
     },
@@ -641,6 +656,10 @@ window.PAINEL = {
       "txt": "Cide-Digital e CSLL de 25% para bancos passam a valer (Lei 15.588)"
     },
     {
+      "data": "2027-04-05",
+      "txt": "Simples Nacional: acesso pela conta gov.br passa a ser exigido (Resolução CGSN 199)"
+    },
+    {
       "data": "2027-06-30",
       "txt": "Crédito presumido de CBS sobre estoques: apurar e apropriar até esta data (LC 214)"
     },
@@ -654,6 +673,21 @@ window.PAINEL = {
     }
   ],
   "portais": [
+    {
+      "data": "2026-12-23",
+      "fonte": "migalhas.com.br",
+      "chamada": "Tributarista avalia que manter PIS e Cofins em 2027 dependeria de nova emenda constitucional"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "fenacon.org.br",
+      "chamada": "Arrecadação federal de novembro chega a R$ 253,9 bilhões, segundo a Receita"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo questiona quem arca com as mudanças de rota na implantação da reforma do consumo"
+    },
     {
       "data": "2026-12-23",
       "fonte": "fenacon.org.br",
@@ -688,21 +722,6 @@ window.PAINEL = {
       "data": "2026-12-23",
       "fonte": "conjur.com.br",
       "chamada": "Coluna discute se distribuir lucro de ajuste a valor justo realiza a renda tributável"
-    },
-    {
-      "data": "2026-12-22",
-      "fonte": "conjur.com.br",
-      "chamada": "Juíza federal de SP aplica a noventena à CBS em liminar anterior ao acordo no STF"
-    },
-    {
-      "data": "2026-12-22",
-      "fonte": "jota.info",
-      "chamada": "Fazenda avalia que liminar da noventena na CBS contraria o STF e deve recorrer"
-    },
-    {
-      "data": "2026-12-22",
-      "fonte": "fenacon.org.br",
-      "chamada": "Presidente da Câmara deixa para 2027 a discussão das mudanças no Simples Nacional"
     }
   ]
 };
