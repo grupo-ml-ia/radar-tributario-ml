@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-22T17:44:00-03:00",
-  "proxima": "2026-12-23T08:00:00-03:00",
+  "atualizado": "2026-12-23T08:10:00-03:00",
+  "proxima": "2026-12-23T10:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -78,17 +78,6 @@ window.PAINEL = {
       "status": "Aprovada por unanimidade; aguarda publicação do enunciado",
       "impacto": "alto",
       "link": "https://www.migalhas.com.br/quentes/470956/stf-aprova-sumula-vinculante-para-barrar-pautas-bomba-no-congresso"
-    },
-    {
-      "id": "plp-108-2021-teto-simples-votacao-adiada-2027",
-      "data": "2026-12-18",
-      "cat": "Simples e ISS",
-      "orgao": "Câmara dos Deputados",
-      "titulo": "Novo teto do Simples (PLP 108/2021): Câmara deixa a votação para 2027, sem acordo com o governo",
-      "resumo": "O presidente da Câmara adiou para 2027 a votação do projeto que reajusta os limites do Simples Nacional, por falta de acordo com o governo, que estima impacto de R$ 20 bi a R$ 100 bi por ano. O texto em debate elevava o teto de R$ 4,8 milhões para R$ 7 milhões em três anos. Será preciso indicar novo relator. Por ora, valem os limites atuais.",
-      "status": "Votação adiada para 2027",
-      "impacto": "medio",
-      "link": "https://www.jota.info/legislativo/governo-alega-bomba-fiscal-e-consegue-barrar-reajuste-do-simples"
     },
     {
       "id": "portarias-conjuntas-mf-cgibs-16-17-2026-credito-presumido",
@@ -201,28 +190,6 @@ window.PAINEL = {
       "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
     },
     {
-      "id": "rfb-dirbi-38-novos-itens-in-2353",
-      "data": "2026-12-17",
-      "cat": "Obrigações",
-      "orgao": "Receita Federal",
-      "titulo": "Dirbi passa de 173 para 211 benefícios e inclui a CBS a partir de janeiro de 2027 (IN RFB 2.353/2026)",
-      "resumo": "A Receita divulgou orientação sobre o novo Anexo Único da Dirbi: 38 itens novos (174 a 211), inclusão da CBS e ajustes nos de PIS/Cofins. Os novos itens são declarados a partir da apuração de janeiro de 2027, com entrega até 20/3/2027. Vale conferir se os benefícios usados pela empresa entraram na lista.",
-      "status": "Em vigor; novos itens a partir de jan/2027",
-      "impacto": "medio",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-amplia-lista-de-beneficios-tributarios-da-dirbi"
-    },
-    {
-      "id": "cgibs-atos-conjuntos-16-17-18-2026",
-      "data": "2026-12-17",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Atos Conjuntos RFB/CGIBS nº 16, 17 e 18/2026: retorno de bens exportados, drawback e Reporto",
-      "resumo": "Assinados em 15/12 e divulgados pelo CGIBS em 17/12. O nº 16 dá 360 dias para a volta, sem CBS e IBS, de bens exportados em consignação e não vendidos (720 para joias e pedras). O nº 17 dispensa até 30/6/2027 a habilitação no drawback suspensão: basta o ato concessório. O nº 18 regula a venda de bens do Reporto antes de 5 anos.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://cgibs.gov.br/atos-conjuntos"
-    },
-    {
       "id": "stj-resp-2273095-horas-extras-contribuicao",
       "data": "2026-12-16",
       "cat": "Previdenciário",
@@ -232,17 +199,6 @@ window.PAINEL = {
       "status": "Tese fixada",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-17/contribuicao-previdenciaria-ainda-incide-sobre-horas-extras-para-empresas-privadas/"
-    },
-    {
-      "id": "plp-342-2026-diferimento-produtor-rural",
-      "data": "2026-12-16",
-      "cat": "Congresso",
-      "orgao": "Senado Federal",
-      "titulo": "PLP 342/2026: Senado aprova diferimento de IBS e CBS na venda de produtos in natura pelo produtor rural",
-      "resumo": "Aprovado em 16/12 por 48 votos a 8, segue para a Câmara. O produtor poderá optar, a cada operação e com registro na nota fiscal, por deixar o IBS e a CBS para a etapa seguinte, a cargo do comprador, sem perder os créditos das suas aquisições. Hoje o diferimento alcança só insumos agropecuários e aquícolas.",
-      "status": "Aprovado no Senado; vai à Câmara",
-      "impacto": "medio",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/projeto-permite-que-produtor-rural-adie-ibs-e-cbs-na-venda-de-produtos-in-natura"
     },
     {
       "id": "pl-6155-2026",
@@ -311,17 +267,6 @@ window.PAINEL = {
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
     },
     {
-      "id": "plp-45-2026-filantropicas-creditos-ibs-cbs",
-      "data": "2026-12-16",
-      "cat": "Congresso",
-      "orgao": "Senado Federal",
-      "titulo": "PLP 45/2026: Senado aprova crédito de IBS e CBS para entidades filantrópicas e texto vai à Câmara",
-      "resumo": "Aprovado em 16/12, o projeto altera a LC 214/2025 para que filantrópicas de saúde, educação e assistência social, inclusive as mantidas por entidades religiosas, deixem de anular os créditos de IBS e CBS das suas compras. O objetivo é evitar aumento de carga na transição da reforma. Falta a votação na Câmara.",
-      "status": "Aprovado no Senado; vai à Câmara",
-      "impacto": "medio",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas"
-    },
-    {
       "id": "in-rfb-2356-2026-retencao-irrf-csll",
       "data": "2026-12-16",
       "cat": "Receita Federal",
@@ -366,17 +311,6 @@ window.PAINEL = {
       "link": "https://rotadajurisprudencia.com.br/2026/12/stf-reconhece-adi-ajuizada-por-entidade-de-classe-como-acao-em-curso-para-fins-da-ressalva-a-modulacao-dos-efeitos-do-tema-1-093-sobre-icms-difal/"
     },
     {
-      "id": "ce-pec-ibs-reparticao-municipios",
-      "data": "2026-12-15",
-      "cat": "SEFAZ",
-      "orgao": "Governo do Ceará · Alece",
-      "titulo": "Ceará: Alece aprova em dois turnos a PEC que adapta a Constituição estadual ao IBS",
-      "resumo": "Aprovada por aclamação em 15/12. Cria capítulo sobre o IBS, prevê que o Estado fixe suas alíquotas e ajusta a repartição com os municípios (25% do IBS estadual, 50% do IPVA). Promulgação ainda não noticiada. O projeto dos critérios de repasse da cota municipal, aprovado em 8/12 e com efeitos a partir de 2029, aguardava sanção.",
-      "status": "Aprovada na Alece",
-      "impacto": "medio",
-      "link": "https://diariodonordeste.verdesmares.com.br/pontopoder/reforma-tributaria-alece-aprova-pec-do-governo-do-ceara-que-muda-regras-de-distribuicao-de-impostos-1.3812038"
-    },
-    {
       "id": "pl-1361-2025-incentivo-reciclagem",
       "data": "2026-12-15",
       "cat": "Congresso",
@@ -419,28 +353,6 @@ window.PAINEL = {
       "status": "Julgado",
       "impacto": "alto",
       "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
-    },
-    {
-      "id": "cgibs-ato-conjunto-12-2026",
-      "data": "2026-12-14",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Ato Conjunto RFB/CGIBS nº 12/2026 consolida regras de 18 documentos fiscais eletrônicos",
-      "resumo": "Reúne num só normativo as regras de emissão, emitentes, procedimentos e eventos (cancelamento, confirmação, ajustes) de 18 DF-e do IBS/CBS, com NF-e, NFC-e, NFS-e e CT-e. Não muda incidência, base ou alíquotas. Uniformiza prazos de cancelamento, que para nove documentos só valem a partir de 1/1/2028.",
-      "status": "Publicado",
-      "impacto": "alto",
-      "link": "https://www.cgibs.gov.br/atos-conjuntos"
-    },
-    {
-      "id": "ec-143-2026",
-      "data": "2026-12-13",
-      "cat": "Leis e decretos",
-      "orgao": "Congresso Nacional",
-      "titulo": "Emenda Constitucional 143/2026 (ajuste fiscal) é promulgada e já vigora",
-      "resumo": "Publicada no DOU extra de 13/12. Cria gatilhos quando a dívida sobe em relação ao PIB, entre eles teto agregado de 80% para os gastos tributários federais (redução de 20%, sem corte linear por benefício). Dá base constitucional à Cide sobre serviços digitais, mantém o IPI até o Imposto Seletivo, restringe compensar contribuições previdenciárias.",
-      "status": "Em vigor",
-      "impacto": "alto",
-      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/resenha/12-dezembro-2026.htm"
     },
     {
       "id": "res-sf-61-2026",
@@ -493,7 +405,7 @@ window.PAINEL = {
       "orgao": "Senado Federal",
       "titulo": "PL 2.331/2022 (Condecine sobre serviços de streaming) é aprovado e segue para sanção",
       "resumo": "O Senado aprovou o projeto em 9/12 e o enviou à sanção presidencial. O texto trata da cobrança da Condecine sobre plataformas de vídeo sob demanda. Alíquotas e início da cobrança devem ser conferidos no texto sancionado.",
-      "status": "Aguardando sanção",
+      "status": "Aguardando sanção (prazo até 6/1/2027)",
       "impacto": "medio",
       "link": "https://www.showmetech.com.br/o-que-e-cide-digital-big-techs/"
     },
@@ -634,8 +546,16 @@ window.PAINEL = {
       "txt": "MEI: PGFN e Receita começam a baixar automaticamente as dívidas previdenciárias vencidas até 13/10/2026 (LC 238)"
     },
     {
+      "data": "2027-01-01",
+      "txt": "Licença-paternidade passa de 5 para 10 dias, com salário-paternidade reembolsado pela Previdência (Lei 15.371/2026)"
+    },
+    {
       "data": "2027-01-06",
       "txt": "STF: último dia do regime de plantão (só pedidos urgentes)"
+    },
+    {
+      "data": "2027-01-06",
+      "txt": "Prazo de sanção do PL 2.331/2022 (Condecine sobre streaming)"
     },
     {
       "data": "2027-01-07",
@@ -720,6 +640,31 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-23",
+      "fonte": "fenacon.org.br",
+      "chamada": "Licença-paternidade sobe para 10 dias em janeiro, com salário-paternidade pago pelo INSS"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "fenacon.org.br",
+      "chamada": "Arrecadação federal de novembro chega a R$ 253,9 bilhões, segundo a Receita"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "migalhas.com.br",
+      "chamada": "Balanço lista o que o STF deixou para 2027, com temas previdenciários na fila"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "conjur.com.br",
+      "chamada": "Coluna discute se distribuir lucro de ajuste a valor justo realiza a renda tributável"
+    },
+    {
+      "data": "2026-12-22",
+      "fonte": "reformatributaria.com",
+      "chamada": "Comitê Gestor do IBS nomeia a Comissão de Ética e convoca a reunião de instalação"
+    },
+    {
       "data": "2026-12-22",
       "fonte": "conjur.com.br",
       "chamada": "Juíza federal de SP aplica a noventena à CBS em liminar anterior ao acordo no STF"
@@ -737,37 +682,12 @@ window.PAINEL = {
     {
       "data": "2026-12-22",
       "fonte": "fenacon.org.br",
-      "chamada": "Toffoli admite Fenacon e CFC como amici curiae na ADI 8.053, sobre a reforma do consumo"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "jota.info",
-      "chamada": "STF limita no tempo os efeitos da tese sobre ICMS em subsídio na conta de luz"
-    },
-    {
-      "data": "2026-12-22",
-      "fonte": "fenacon.org.br",
       "chamada": "Receita: adicional de 10% do IRPJ fica fora do cálculo do reinvestimento na área da Sudene"
     },
     {
       "data": "2026-12-21",
       "fonte": "reformatributaria.com",
       "chamada": "Governo entende que o IPI segue sobre todos os produtos em janeiro e fevereiro de 2027"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "conjur.com.br",
-      "chamada": "Tributar crédito judicial antes da compensação pode gerar novo indébito de IRPJ e CSLL"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "migalhas.com.br",
-      "chamada": "Liminar do TJ-SP tira IBS e CBS da base do ISS de uma consultoria a partir de janeiro"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "CNPJ técnico de profissionais liberais só será exigido a partir de 1º de março"
     }
   ]
 };
