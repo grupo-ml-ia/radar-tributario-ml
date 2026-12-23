@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-23T08:10:00-03:00",
-  "proxima": "2026-12-23T10:00:00-03:00",
+  "atualizado": "2026-12-23T10:10:00-03:00",
+  "proxima": "2026-12-23T13:30:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -67,6 +67,17 @@ window.PAINEL = {
       "status": "Em vigor; prazos voltam a correr após 20/1/2027",
       "impacto": "medio",
       "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts"
+    },
+    {
+      "id": "stj-res-gp-52-2026-custas-2027",
+      "data": "2026-09-29",
+      "cat": "Judiciário",
+      "orgao": "STJ · Presidência (Corte Especial)",
+      "titulo": "STJ: custas do recurso especial passam a 2% do valor da causa em 1/1/2027, com teto de R$ 107,3 mil",
+      "resumo": "A Resolução STJ/GP 52/2026 troca o valor fixo de R$ 270,12 por 2% do valor atualizado da causa, com mínimo de R$ 1.325,45 e máximo de R$ 107.332,80, também no recurso em mandado de segurança. Gratuidade e isenções legais ficam mantidas. Efeito: custo bem maior nos recursos protocolados a partir de 2027.",
+      "status": "Publicada (DJe de 29/9); em vigor em 1/1/2027",
+      "impacto": "alto",
+      "link": "https://www.migalhas.com.br/quentes/471042/recurso-especial-no-stj-tera-custas-de-ate-r-107-mil-em-2027"
     },
     {
       "id": "stf-psv-art-113-adct-impacto-fiscal",
@@ -550,6 +561,10 @@ window.PAINEL = {
       "txt": "Licença-paternidade passa de 5 para 10 dias, com salário-paternidade reembolsado pela Previdência (Lei 15.371/2026)"
     },
     {
+      "data": "2027-01-01",
+      "txt": "STJ: custas do recurso especial passam a 2% do valor da causa, de R$ 1.325,45 a R$ 107.332,80 (Resolução STJ/GP 52/2026)"
+    },
+    {
       "data": "2027-01-06",
       "txt": "STF: último dia do regime de plantão (só pedidos urgentes)"
     },
@@ -642,12 +657,27 @@ window.PAINEL = {
     {
       "data": "2026-12-23",
       "fonte": "fenacon.org.br",
-      "chamada": "Licença-paternidade sobe para 10 dias em janeiro, com salário-paternidade pago pelo INSS"
+      "chamada": "Toffoli admite Fenacon e CFC como amigos da corte na ADI 8.053, sobre a reforma do consumo"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "reformatributaria.com",
+      "chamada": "Especialistas: adiamento para março não é pausa na preparação das empresas para CBS e IBS"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "migalhas.com.br",
+      "chamada": "STF vai decidir se uma só contribuição ao INSS garante o salário-maternidade (Tema 1.502)"
     },
     {
       "data": "2026-12-23",
       "fonte": "fenacon.org.br",
-      "chamada": "Arrecadação federal de novembro chega a R$ 253,9 bilhões, segundo a Receita"
+      "chamada": "Teto do MEI vai a R$ 110 mil em 2027, mas não anistia quem estourou o limite em 2026"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "fenacon.org.br",
+      "chamada": "Licença-paternidade sobe para 10 dias em janeiro, com salário-paternidade pago pelo INSS"
     },
     {
       "data": "2026-12-23",
@@ -658,11 +688,6 @@ window.PAINEL = {
       "data": "2026-12-23",
       "fonte": "conjur.com.br",
       "chamada": "Coluna discute se distribuir lucro de ajuste a valor justo realiza a renda tributável"
-    },
-    {
-      "data": "2026-12-22",
-      "fonte": "reformatributaria.com",
-      "chamada": "Comitê Gestor do IBS nomeia a Comissão de Ética e convoca a reunião de instalação"
     },
     {
       "data": "2026-12-22",
@@ -677,17 +702,7 @@ window.PAINEL = {
     {
       "data": "2026-12-22",
       "fonte": "fenacon.org.br",
-      "chamada": "Confirmação anual do e-BEF, o formulário de beneficiários finais, vai até 31/12"
-    },
-    {
-      "data": "2026-12-22",
-      "fonte": "fenacon.org.br",
-      "chamada": "Receita: adicional de 10% do IRPJ fica fora do cálculo do reinvestimento na área da Sudene"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "Governo entende que o IPI segue sobre todos os produtos em janeiro e fevereiro de 2027"
+      "chamada": "Presidente da Câmara deixa para 2027 a discussão das mudanças no Simples Nacional"
     }
   ]
 };
