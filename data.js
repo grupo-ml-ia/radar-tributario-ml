@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-23T16:09:00-03:00",
-  "proxima": "2026-12-23T17:40:00-03:00",
+  "atualizado": "2026-12-23T17:43:00-03:00",
+  "proxima": "2026-12-24T08:00:00-03:00",
   "itens": [
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -12,6 +12,17 @@ window.PAINEL = {
       "status": "Homologado em 21/12; referendo suspenso por destaque (plenário físico, sem data); mérito das ADIs pendente",
       "impacto": "alto",
       "link": "https://www.reformatributaria.com/dino-destaque-adiamento-reforma-tributaria-stf/"
+    },
+    {
+      "id": "plp-108-2021-simples-adiado-2027",
+      "data": "2026-12-21",
+      "cat": "Congresso",
+      "orgao": "Câmara dos Deputados · Presidência",
+      "titulo": "Atualização dos limites do Simples Nacional (PLP 108/2021) fica para 2027, diz o presidente da Câmara",
+      "resumo": "Hugo Motta informou em 21/12 que o projeto que atualiza o Simples não será votado neste ano. O trabalho da comissão especial servirá de base para a discussão na próxima legislatura, com a condição de não gerar impacto fiscal.",
+      "status": "Votação adiada para 2027; Câmara em recesso",
+      "impacto": "medio",
+      "link": "https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta"
     },
     {
       "id": "cgsn-resolucao-199-2026-simples-ibs-cbs",
@@ -716,7 +727,7 @@ window.PAINEL = {
     {
       "data": "2026-12-21",
       "fonte": "reformatributaria.com",
-      "chamada": "Com o adiamento, IPI segue cobrado de todos os produtos em janeiro e fevereiro de 2027"
+      "chamada": "Com o adiamento, CNPJ técnico de profissionais liberais só será exigido em março, apura portal"
     },
     {
       "data": "2026-12-23",
