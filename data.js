@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-24T13:40:00-03:00",
-  "proxima": "2026-12-24T16:00:00-03:00",
+  "atualizado": "2026-12-24T16:09:00-03:00",
+  "proxima": "2026-12-24T17:40:00-03:00",
   "itens": [
     {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
@@ -731,11 +731,6 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-23",
-      "fonte": "fenacon.org.br",
-      "chamada": "Toffoli admite Fenacon e CFC como amigos da corte na ADI 8.053, sobre a reforma do consumo"
-    },
-    {
-      "data": "2026-12-23",
       "fonte": "migalhas.com.br",
       "chamada": "STF vai decidir se uma só contribuição ao INSS garante o salário-maternidade (Tema 1.502)"
     },
@@ -750,9 +745,14 @@ window.PAINEL = {
       "chamada": "Juíza admite deduzir do IR a pensão paga a filho com deficiência maior de 21 anos que trabalha"
     },
     {
-      "data": "2026-12-23",
-      "fonte": "migalhas.com.br",
-      "chamada": "TJ-SP mantém exigência de selo fiscal para água mineral vinda de outros estados"
+      "data": "2026-12-22",
+      "fonte": "reformatributaria.com",
+      "chamada": "Liminar do TJ-SP tira IBS e CBS da base do ISS de consultoria na capital paulista"
+    },
+    {
+      "data": "2026-12-21",
+      "fonte": "reformatributaria.com",
+      "chamada": "Com o adiamento, IPI segue cobrado de todos os produtos em janeiro e fevereiro, diz portal"
     }
   ]
 };
