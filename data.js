@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-24T16:09:00-03:00",
-  "proxima": "2026-12-24T17:40:00-03:00",
+  "atualizado": "2026-12-24T17:46:00-03:00",
+  "proxima": "2026-12-25T08:00:00-03:00",
   "itens": [
     {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
@@ -45,6 +45,17 @@ window.PAINEL = {
       "status": "Publicados no site do CGIBS em 23/12",
       "impacto": "medio",
       "link": "https://cgibs.gov.br/atos-conjuntos"
+    },
+    {
+      "id": "nfe-nt-2026-012-preco-final-it-2026-002-005",
+      "data": "2026-12-24",
+      "cat": "Obrigações",
+      "orgao": "Portal Nacional da NF-e · ENCAT",
+      "titulo": "NF-e: NT 2026.012 cria campos de preço final com IBS e CBS; informes trazem CBS de 10,4% e redutor de 39,7%",
+      "resumo": "A NT 2026.012 inclui na NF-e e na NFC-e o valor final do item (preço de etiqueta, com IBS, CBS e Imposto Seletivo): testes em 25/1, produção em 15/3 e exigência em 5/4/2027. O IT 2026.002 v2.00 fixa a CBS de 10,4% nos documentos, e o IT 2026.005 traz o redutor de 39,7% nas vendas ao governo (CBS de 6,27%).",
+      "status": "Publicados em 24/12; tabelas valem desde 1/1/2027",
+      "impacto": "medio",
+      "link": "https://www.reformatributaria.com/documentos-fiscais/nfe-nfce-preco-de-gondola-ibs-cbs/"
     },
     {
       "id": "nfe-it-2025-002-v1-80-nt-2025-002-v1-62",
@@ -404,7 +415,7 @@ window.PAINEL = {
       "cat": "Judiciário",
       "orgao": "STJ · 2ª Turma",
       "titulo": "STJ · 2ª Turma: bônus de administradores é dedutível do IRPJ e IRRF incide em remessa a clube estrangeiro",
-      "resumo": "Em 15/12, a 2ª Turma admitiu deduzir do lucro real a remuneração variável de administradores e conselheiros contratados, sem exigir que seja fixa e mensal (REsps 2.288.778 e 2.258.514), e manteve o IRRF sobre remessa ao exterior pela contratação de atleta (AREsp 2.979.334).",
+      "resumo": "Em 15/12, a 2ª Turma admitiu deduzir do IRPJ a remuneração variável de administradores e conselheiros contratados, mesmo sem ser fixa e mensal (REsps 2.288.778 e 2.258.514). No AREsp 2.979.334, reconheceu por maioria que a fonte pagadora pode contestar o IRRF sobre remessa ao exterior, mas manteve o imposto na compra de direitos de atleta.",
       "status": "Julgado",
       "impacto": "alto",
       "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
@@ -444,14 +455,14 @@ window.PAINEL = {
     },
     {
       "id": "ce-decreto-papai-noel-2026",
-      "data": "2026-12-05",
+      "data": "2026-12-24",
       "cat": "SEFAZ",
       "orgao": "Governo do Ceará",
-      "titulo": "Ceará: governador confirma nova edição do Decreto “Papai Noel” para o ICMS do varejo",
-      "resumo": "Em 5/12 o governador disse que editará em breve o decreto que permite ao varejo parcelar o ICMS das vendas de dezembro, tradicionalmente em três parcelas de janeiro a março. Ainda sem número nem data de publicação; em 2025 o decreto saiu em 24/12.",
-      "status": "Anunciado",
+      "titulo": "Ceará: governador assina o Decreto “Papai Noel”, que parcela em três vezes o ICMS das vendas de dezembro",
+      "resumo": "Segundo a imprensa local, o governador assinou em 24/12 o decreto que permite aos comerciantes do Ceará pagar em três parcelas o ICMS das vendas de dezembro. O número do decreto, as datas das parcelas e as condições de adesão ainda precisam ser conferidos no Diário Oficial do Estado e na SEFAZ-CE.",
+      "status": "Decreto assinado em 24/12 (imprensa); número e publicação no DOE a conferir",
       "impacto": "medio",
-      "link": "https://mais.opovo.com.br/jornal/dom/2026/12/06/elmano-confirma-nova-edicao-do-decreto-papai-noel-em-breve.html"
+      "link": "https://diariodonordeste.verdesmares.com.br/pontopoder/elmano-assina-decreto-que-permite-parcelar-icms-das-vendas-de-dezembro-em-tres-vezes-no-ceara-1.3814066"
     },
     {
       "id": "stf-adi-7370-refis-i-parcelas-infimas",
@@ -623,6 +634,10 @@ window.PAINEL = {
       "txt": "DeRE: entrega dos eventos de dezembro de 2026"
     },
     {
+      "data": "2027-01-18",
+      "txt": "NF-e sem inscrição estadual: regras da NT 2026.007 v1.12 (ICMS na importação) entram em produção"
+    },
+    {
       "data": "2027-01-20",
       "txt": "Último dia do recesso forense: prazos processuais suspensos desde 20/12 (CPC, art. 220)"
     },
@@ -637,6 +652,10 @@ window.PAINEL = {
     {
       "data": "2027-01-20",
       "txt": "PGFN: último dia da suspensão dos prazos de manifestação administrativa (Portaria PGFN/MF 3.759)"
+    },
+    {
+      "data": "2027-01-25",
+      "txt": "NF-e e NFC-e: campos de preço final com IBS e CBS entram em teste (NT 2026.012)"
     },
     {
       "data": "2027-01-29",
@@ -687,6 +706,10 @@ window.PAINEL = {
       "txt": "Simples Nacional: acesso pela conta gov.br passa a ser exigido (Resolução CGSN 199)"
     },
     {
+      "data": "2027-04-05",
+      "txt": "NF-e e NFC-e: valor final com IBS e CBS passa a ser obrigatório (NT 2026.012; produção em 15/3)"
+    },
+    {
       "data": "2027-04-16",
       "txt": "Apuração assistida: módulo definitivo de ajuste simplificado fica disponível (competência março/2027)"
     },
@@ -704,6 +727,21 @@ window.PAINEL = {
     }
   ],
   "portais": [
+    {
+      "data": "2026-12-24",
+      "fonte": "conjur.com.br",
+      "chamada": "STJ: quem paga remessa ao exterior pode contestar o IRRF, mas imposto foi mantido no caso"
+    },
+    {
+      "data": "2026-12-24",
+      "fonte": "contabeis.com.br",
+      "chamada": "Salário mínimo de 2027 é fixado em R$ 1.743; valor da hora muda em 16 de dezembro"
+    },
+    {
+      "data": "2026-12-24",
+      "fonte": "reformatributaria.com",
+      "chamada": "Rio de Janeiro inclui IBS e CBS destacados na nota na base de cálculo do ISS"
+    },
     {
       "data": "2026-12-24",
       "fonte": "conjur.com.br",
@@ -738,21 +776,6 @@ window.PAINEL = {
       "data": "2026-12-23",
       "fonte": "fenacon.org.br",
       "chamada": "Teto do MEI vai a R$ 110 mil em 2027, mas não anistia quem estourou o limite em 2026"
-    },
-    {
-      "data": "2026-12-23",
-      "fonte": "conjur.com.br",
-      "chamada": "Juíza admite deduzir do IR a pensão paga a filho com deficiência maior de 21 anos que trabalha"
-    },
-    {
-      "data": "2026-12-22",
-      "fonte": "reformatributaria.com",
-      "chamada": "Liminar do TJ-SP tira IBS e CBS da base do ISS de consultoria na capital paulista"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "Com o adiamento, IPI segue cobrado de todos os produtos em janeiro e fevereiro, diz portal"
     }
   ]
 };
