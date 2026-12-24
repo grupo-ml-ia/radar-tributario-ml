@@ -1,7 +1,51 @@
 window.PAINEL = {
-  "atualizado": "2026-12-23T17:43:00-03:00",
-  "proxima": "2026-12-24T08:00:00-03:00",
+  "atualizado": "2026-12-24T08:12:00-03:00",
+  "proxima": "2026-12-24T10:00:00-03:00",
   "itens": [
+    {
+      "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
+      "data": "2026-12-23",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal · CGIBS",
+      "titulo": "Comunicado RFB/CGIBS: notas seguem com destaque de CBS e IBS em janeiro e fevereiro, como teste e sem cobrança",
+      "resumo": "Receita e Comitê Gestor orientam manter o cronograma de documentos fiscais e destacar, desde 1/1/2027, CBS de 10,4% e IBS de 0,1%, sem recolhimento até 28/2. O Programa de Conformidade de 2026 será prorrogado até essa data, e créditos de PIS/Cofins de janeiro e fevereiro poderão abater a CBS a partir de março.",
+      "status": "Divulgado em 23/12; ajustes nos atos normativos prometidos para os próximos dias",
+      "impacto": "alto",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+    },
+    {
+      "id": "cgibs-ato-conjunto-27-2026-documentos-fiscais-marco",
+      "data": "2026-12-23",
+      "cat": "CGIBS",
+      "orgao": "Receita Federal · CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 27/2026 leva a 1/3/2027 a NFS-e de locações, condomínios e bens imateriais e o Simples",
+      "resumo": "O ato de 22/12 altera o cronograma do Ato Conjunto 4/2026: passam a 1º de março de 2027 a emissão de documento fiscal em locações de móveis e imóveis, cobranças de condomínio e bens imateriais fora da lista do ISS. Para optantes do Simples que não escolheram o regime regular, a obrigatoriedade também começa nessa data.",
+      "status": "Publicado no site do CGIBS em 23/12; em vigor",
+      "impacto": "alto",
+      "link": "https://cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf"
+    },
+    {
+      "id": "cgibs-atos-conjuntos-24-25-26-2026",
+      "data": "2026-12-23",
+      "cat": "CGIBS",
+      "orgao": "Receita Federal · CGIBS",
+      "titulo": "Atos Conjuntos RFB/CGIBS nº 24, 25 e 26/2026: comerciais exportadoras, valor de mercado de imóveis e nafta",
+      "resumo": "O nº 24 define a habilitação para suspender CBS e IBS em vendas a comercial exportadora e à indústria exportadora de produtos agropecuários. O nº 25 fixa percentuais mensais sobre o valor de referência do imóvel (0,35% a 0,80% residencial; 0,45% a 1% não residencial) em locações abaixo do mercado. O nº 26 trata da nafta petroquímica.",
+      "status": "Publicados no site do CGIBS em 23/12",
+      "impacto": "medio",
+      "link": "https://cgibs.gov.br/atos-conjuntos"
+    },
+    {
+      "id": "nfe-it-2025-002-v1-80-nt-2025-002-v1-62",
+      "data": "2026-12-23",
+      "cat": "Obrigações",
+      "orgao": "Portal Nacional da NF-e · ENCAT",
+      "titulo": "NF-e: tabela cClassTrib ganha 9 códigos (IT 2025.002 v1.80) e a NT 2025.002 v1.62 aceita duas alíquotas até 28/2",
+      "resumo": "A versão 1.80 do informe técnico amplia a tabela de classificação tributária do IBS e da CBS, com implantação até 4/1/2027. A versão 1.62 da nota técnica da NF-e ajusta validações ao adiamento: até 28/2/2027 a produção aceita as alíquotas de 2026 e as de 2027, só para teste. Vale repassar ao fornecedor do emissor.",
+      "status": "Publicados em 23/12; cClassTrib v1.80 até 4/1/2027",
+      "impacto": "medio",
+      "link": "https://www.reformatributaria.com/documentos-fiscais/tabela-cclasstrib-ibs-cbs-9-codigos/"
+    },
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
       "data": "2026-12-21",
@@ -45,17 +89,6 @@ window.PAINEL = {
       "status": "Em vigor (DOU extra de 21/12)",
       "impacto": "medio",
       "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155275"
-    },
-    {
-      "id": "rfb-portaria-773-2026-maiores-contribuintes",
-      "data": "2026-12-21",
-      "cat": "Receita Federal",
-      "orgao": "RFB",
-      "titulo": "Portaria RFB 773/2026 atualiza os critérios de maiores contribuintes para 2027",
-      "resumo": "Substitui os anexos da Portaria RFB 505/2024 e revoga a Portaria 628/2025. A empresa é diferenciada com receita bruta anual a partir de R$ 410 milhões ou débitos declarados a partir de R$ 100 milhões, e especial a partir de R$ 2,4 bilhões ou R$ 600 milhões. Na pessoa física, o corte é de R$ 20 milhões em rendimentos.",
-      "status": "Publicada (DOU extra de 21/12); em vigor em 1/1/2027",
-      "impacto": "medio",
-      "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155273"
     },
     {
       "id": "cgibs-atos-conjuntos-20-21-2026-imoveis",
@@ -113,17 +146,6 @@ window.PAINEL = {
       "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts"
     },
     {
-      "id": "stj-res-gp-52-2026-custas-2027",
-      "data": "2026-09-29",
-      "cat": "Judiciário",
-      "orgao": "STJ · Presidência (Corte Especial)",
-      "titulo": "STJ: custas do recurso especial passam a 2% do valor da causa em 1/1/2027, com teto de R$ 107,3 mil",
-      "resumo": "A Resolução STJ/GP 52/2026 troca o valor fixo de R$ 270,12 por 2% do valor atualizado da causa, com mínimo de R$ 1.325,45 e máximo de R$ 107.332,80, também no recurso em mandado de segurança. Gratuidade e isenções legais ficam mantidas. Efeito: custo bem maior nos recursos protocolados a partir de 2027.",
-      "status": "Publicada (DJe de 29/9); em vigor em 1/1/2027",
-      "impacto": "alto",
-      "link": "https://www.migalhas.com.br/quentes/471042/recurso-especial-no-stj-tera-custas-de-ate-r-107-mil-em-2027"
-    },
-    {
       "id": "stf-psv-art-113-adct-impacto-fiscal",
       "data": "2026-12-18",
       "cat": "Judiciário",
@@ -155,17 +177,6 @@ window.PAINEL = {
       "status": "Prazo de 4 a 29/1/2027",
       "impacto": "medio",
       "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7"
-    },
-    {
-      "id": "atc-rfb-cgibs-16-2026-nt-2025-002-v1-61-nfe",
-      "data": "2026-12-18",
-      "cat": "Obrigações",
-      "orgao": "Receita Federal · CGIBS",
-      "titulo": "NF-e e NFC-e: Ato Técnico Conjunto 16/2026 aprova a versão 1.61 da Nota Técnica 2025.002-RTC (IBS e CBS)",
-      "resumo": "O ato, de 15/12 e divulgado pelo Comitê Gestor em 18/12, aprova a versão 1.61 da nota técnica que adapta a NF-e (modelo 55) e a NFC-e (modelo 65) ao IBS e à CBS. A versão ajusta sete regras de validação (N11-10, UB24-10, UB24a-10, UB25-10, UB43-10, UB43a-10 e UB44-10), com aplicação imediata. Vale repassar ao fornecedor do emissor.",
-      "status": "Publicado; ajustes de aplicação imediata",
-      "impacto": "medio",
-      "link": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
     },
     {
       "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
@@ -298,28 +309,6 @@ window.PAINEL = {
       "status": "Publicado",
       "impacto": "alto",
       "link": "https://conjur.com.br/2026-dez-16/empresas-do-simples-tem-direito-a-credito-presumido-de-cbs-diz-receita/"
-    },
-    {
-      "id": "rfb-portal-rtc-indisponivel-ate-31-12",
-      "data": "2026-12-16",
-      "cat": "Obrigações",
-      "orgao": "Receita Federal",
-      "titulo": "Portal Tributação sobre o Consumo fica indisponível até 31/12; opção pelo regime regular segue acessível",
-      "resumo": "A Receita avisou que o Portal RTC fica fora do ar até 31/12/2026 para preparar os sistemas da reforma. A opção pelo regime regular do IBS e da CBS, o cancelamento de opções e o histórico de pedidos continuam disponíveis pelo Portal do Simples Nacional e pelo Portal de Serviços da Receita. O prazo de cancelamento até 20/12 não muda.",
-      "status": "Comunicado",
-      "impacto": "medio",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/portal-tributacao-sobre-o-consumo-fica-temporariamente-indisponivel-mas-acesso-ao-sistema-de-opcao-pelo-regime-regular-permanece-disponivel"
-    },
-    {
-      "id": "simples-2027-receitas-anteriores-opcao",
-      "data": "2026-12-16",
-      "cat": "Simples e ISS",
-      "orgao": "Receita Federal",
-      "titulo": "Simples Nacional 2027: quem entra no regime em janeiro informa a receita de dezembro até 20/1",
-      "resumo": "Alerta da Receita de 16/12: empresas que ingressam no Simples em 1/1/2027 e ficaram fora do regime, ou só parte de 2026 nele, ou saíram do Simei, devem conferir receita bruta e folha de dezembro de 2025 a novembro de 2026 no PGDAS-D até 20/12; dezembro, até 20/1/2027. Sem ajuste, vale o dado pré-preenchido no cálculo da alíquota efetiva.",
-      "status": "Etapa de 20/12 encerrada; dados de dezembro até 20/1/2027",
-      "impacto": "medio",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/simples-nacional-2027-prazo-para-conferir-e-informar-receitas-anteriores-termina-em-20-de-dezembro"
     },
     {
       "id": "in-rfb-2356-2026-retencao-irrf-csll",
@@ -511,10 +500,6 @@ window.PAINEL = {
   ],
   "prazos": [
     {
-      "data": "2026-12-23",
-      "txt": "Adesão ao parcelamento de MT (Conv. ICMS 146)"
-    },
-    {
       "data": "2026-12-29",
       "txt": "Adesão ao Edital Conjunto PGFN/RFB 4/2026 até 19h"
     },
@@ -540,7 +525,7 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-31",
-      "txt": "Programa Nacional de Conformidade (IBS/CBS): retificar inconsistências"
+      "txt": "Programa Nacional de Conformidade (IBS/CBS): retificar inconsistências (RFB e CGIBS anunciaram prorrogação até 28/2/2027; ato a publicar)"
     },
     {
       "data": "2026-12-31",
@@ -557,10 +542,6 @@ window.PAINEL = {
     {
       "data": "2026-12-31",
       "txt": "e-BEF: confirmação anual dos beneficiários finais por quem já estava obrigado em 2026 (IN RFB 2.290/2025)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Cashback da CBS: desconto nas faturas de energia, água, gás e telecom (data a confirmar após o adiamento para 1/3/2027 homologado no STF)"
     },
     {
       "data": "2027-01-01",
@@ -589,6 +570,18 @@ window.PAINEL = {
     {
       "data": "2027-01-01",
       "txt": "Receita: novos limites para classificar maiores contribuintes (Portaria RFB 773)"
+    },
+    {
+      "data": "2027-01-01",
+      "txt": "Notas fiscais: destaque de teste com CBS de 10,4% e IBS de 0,1%, sem recolhimento até 28/2 (comunicado RFB/CGIBS)"
+    },
+    {
+      "data": "2027-01-04",
+      "txt": "NF-e e NFC-e: implantação da tabela cClassTrib v1.80 (Informe Técnico 2025.002)"
+    },
+    {
+      "data": "2027-01-04",
+      "txt": "Receita reabre o ambiente BETA da reforma do consumo para consulta e testes"
     },
     {
       "data": "2027-01-06",
@@ -655,8 +648,20 @@ window.PAINEL = {
       "txt": "CBS de janeiro: valor estimado até o último dia útil de fevereiro (AC 15/2026) (data a confirmar após o adiamento para 1/3/2027 homologado no STF)"
     },
     {
+      "data": "2027-02-28",
+      "txt": "Comerciais exportadoras: habilitação para a suspensão de CBS/IBS; CNPJ técnico: regularizar o cadastro (comunicado RFB/CGIBS)"
+    },
+    {
+      "data": "2027-03-01",
+      "txt": "Cashback da CBS: devolução vale para compras e serviços a partir de março (comunicado RFB/CGIBS de 23/12)"
+    },
+    {
       "data": "2027-03-01",
       "txt": "Início da CBS (referência de 10,5%), das novas alíquotas do IBS e do Imposto Seletivo, pelo acordo homologado no STF em 21/12 (referendo no plenário físico, sem data)"
+    },
+    {
+      "data": "2027-03-01",
+      "txt": "NFS-e de locações, condomínios e bens imateriais e documentos do Simples fora do regime regular passam a ser obrigatórios (AC 27/2026)"
     },
     {
       "data": "2027-03-20",
@@ -669,6 +674,10 @@ window.PAINEL = {
     {
       "data": "2027-04-05",
       "txt": "Simples Nacional: acesso pela conta gov.br passa a ser exigido (Resolução CGSN 199)"
+    },
+    {
+      "data": "2027-04-16",
+      "txt": "Apuração assistida: módulo definitivo de ajuste simplificado fica disponível (competência março/2027)"
     },
     {
       "data": "2027-06-30",
@@ -685,19 +694,24 @@ window.PAINEL = {
   ],
   "portais": [
     {
-      "data": "2026-12-23",
-      "fonte": "migalhas.com.br",
-      "chamada": "Tributarista avalia que manter PIS e Cofins em 2027 dependeria de nova emenda constitucional"
+      "data": "2026-12-24",
+      "fonte": "reformatributaria.com",
+      "chamada": "CT-e terá campos para mostrar o frete com IBS e CBS; produção prevista para 1º de março"
     },
     {
-      "data": "2026-12-23",
-      "fonte": "fenacon.org.br",
-      "chamada": "Arrecadação federal de novembro chega a R$ 253,9 bilhões, segundo a Receita"
+      "data": "2026-12-24",
+      "fonte": "migalhas.com.br",
+      "chamada": "Toffoli adota rito abreviado em ADI que pede alíquota reduzida de IBS e CBS para estética"
     },
     {
       "data": "2026-12-22",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo explica parâmetros do TCU para repactuar contratos públicos com a troca de PIS/Cofins pela CBS"
+      "fonte": "reformatributaria.com",
+      "chamada": "Ex-ministro sustenta que adiar a reforma no STF, sem o Congresso, é inconstitucional"
+    },
+    {
+      "data": "2026-12-23",
+      "fonte": "migalhas.com.br",
+      "chamada": "Tributarista avalia que manter PIS e Cofins em 2027 dependeria de nova emenda constitucional"
     },
     {
       "data": "2026-12-23",
@@ -723,11 +737,6 @@ window.PAINEL = {
       "data": "2026-12-23",
       "fonte": "fenacon.org.br",
       "chamada": "Licença-paternidade sobe para 10 dias em janeiro, com salário-paternidade pago pelo INSS"
-    },
-    {
-      "data": "2026-12-21",
-      "fonte": "reformatributaria.com",
-      "chamada": "Com o adiamento, CNPJ técnico de profissionais liberais só será exigido em março, apura portal"
     },
     {
       "data": "2026-12-23",
