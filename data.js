@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-24T08:12:00-03:00",
-  "proxima": "2026-12-24T10:00:00-03:00",
+  "atualizado": "2026-12-24T10:09:00-03:00",
+  "proxima": "2026-12-24T13:30:00-03:00",
   "itens": [
     {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
@@ -695,6 +695,16 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-24",
+      "fonte": "conjur.com.br",
+      "chamada": "Liminar em SP suspende IRPJ e CSLL maiores do lucro presumido criados pelas LCs 224 e 239"
+    },
+    {
+      "data": "2026-12-24",
+      "fonte": "reformatributaria.com",
+      "chamada": "Passagens e contas de luz mostrarão o preço final com IBS e CBS a partir de março"
+    },
+    {
+      "data": "2026-12-24",
       "fonte": "reformatributaria.com",
       "chamada": "CT-e terá campos para mostrar o frete com IBS e CBS; produção prevista para 1º de março"
     },
@@ -702,11 +712,6 @@ window.PAINEL = {
       "data": "2026-12-24",
       "fonte": "migalhas.com.br",
       "chamada": "Toffoli adota rito abreviado em ADI que pede alíquota reduzida de IBS e CBS para estética"
-    },
-    {
-      "data": "2026-12-22",
-      "fonte": "reformatributaria.com",
-      "chamada": "Ex-ministro sustenta que adiar a reforma no STF, sem o Congresso, é inconstitucional"
     },
     {
       "data": "2026-12-23",
@@ -717,11 +722,6 @@ window.PAINEL = {
       "data": "2026-12-23",
       "fonte": "fenacon.org.br",
       "chamada": "Toffoli admite Fenacon e CFC como amigos da corte na ADI 8.053, sobre a reforma do consumo"
-    },
-    {
-      "data": "2026-12-23",
-      "fonte": "reformatributaria.com",
-      "chamada": "Especialistas: adiamento para março não é pausa na preparação das empresas para CBS e IBS"
     },
     {
       "data": "2026-12-23",
@@ -740,8 +740,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-23",
-      "fonte": "conjur.com.br",
-      "chamada": "Coluna discute se distribuir lucro de ajuste a valor justo realiza a renda tributável"
+      "fonte": "migalhas.com.br",
+      "chamada": "TJ-SP mantém exigência de selo fiscal para água mineral vinda de outros estados"
     }
   ]
 };
