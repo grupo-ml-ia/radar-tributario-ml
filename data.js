@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-24T10:09:00-03:00",
-  "proxima": "2026-12-24T13:30:00-03:00",
+  "atualizado": "2026-12-24T13:40:00-03:00",
+  "proxima": "2026-12-24T16:00:00-03:00",
   "itens": [
     {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
@@ -8,10 +8,21 @@ window.PAINEL = {
       "cat": "Receita Federal",
       "orgao": "Receita Federal · CGIBS",
       "titulo": "Comunicado RFB/CGIBS: notas seguem com destaque de CBS e IBS em janeiro e fevereiro, como teste e sem cobrança",
-      "resumo": "Receita e Comitê Gestor orientam manter o cronograma de documentos fiscais e destacar, desde 1/1/2027, CBS de 10,4% e IBS de 0,1%, sem recolhimento até 28/2. O Programa de Conformidade de 2026 será prorrogado até essa data, e créditos de PIS/Cofins de janeiro e fevereiro poderão abater a CBS a partir de março.",
+      "resumo": "Mantido o cronograma de documentos fiscais: desde 1/1/2027, destaque de CBS de 10,4% e IBS de 0,1%, sem recolhimento até 28/2; o Simples fora do regime regular não precisa destacar. O Programa de Conformidade de 2026 será prorrogado até essa data, e créditos de PIS/Cofins de janeiro e fevereiro poderão abater a CBS desde março.",
       "status": "Divulgado em 23/12; ajustes nos atos normativos prometidos para os próximos dias",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
+    },
+    {
+      "id": "rfb-pnct-2027-manifestacoes-tecnicas-formulario",
+      "data": "2026-12-24",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "PNCT 2027: Receita abre formulário para manifestações técnicas de conformidade sobre a CBS",
+      "resumo": "Entidades de categorias econômicas que indicam representantes dos contribuintes nos órgãos de julgamento do IBS e da CBS e o Conselho Federal de Contabilidade podem enviar à Receita ou ao CGIBS, por processo digital, dúvidas relevantes de interpretação da legislação. O material pode embasar normas e orientações.",
+      "status": "Formulário disponível desde 24/12",
+      "impacto": "baixo",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027"
     },
     {
       "id": "cgibs-ato-conjunto-27-2026-documentos-fiscais-marco",
@@ -710,13 +721,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-24",
-      "fonte": "migalhas.com.br",
-      "chamada": "Toffoli adota rito abreviado em ADI que pede alíquota reduzida de IBS e CBS para estética"
+      "fonte": "reformatributaria.com",
+      "chamada": "NF-e e NFC-e serão aceitas com alíquotas de IBS e CBS de 2026 ou de 2027 até o fim de fevereiro"
     },
     {
-      "data": "2026-12-23",
+      "data": "2026-12-24",
       "fonte": "migalhas.com.br",
-      "chamada": "Tributarista avalia que manter PIS e Cofins em 2027 dependeria de nova emenda constitucional"
+      "chamada": "Toffoli adota rito abreviado em ADI que pede alíquota reduzida de IBS e CBS para estética"
     },
     {
       "data": "2026-12-23",
@@ -735,8 +746,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-23",
-      "fonte": "fenacon.org.br",
-      "chamada": "Licença-paternidade sobe para 10 dias em janeiro, com salário-paternidade pago pelo INSS"
+      "fonte": "conjur.com.br",
+      "chamada": "Juíza admite deduzir do IR a pensão paga a filho com deficiência maior de 21 anos que trabalha"
     },
     {
       "data": "2026-12-23",
