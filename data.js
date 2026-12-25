@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-25T16:10:00-03:00",
-  "proxima": "2026-12-25T17:40:00-03:00",
+  "atualizado": "2026-12-25T17:43:00-03:00",
+  "proxima": "2026-12-26T08:00:00-03:00",
   "itens": [
     {
       "id": "decreto-13213-2026-salario-paternidade",
