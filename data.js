@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-24T17:46:00-03:00",
-  "proxima": "2026-12-25T08:00:00-03:00",
+  "atualizado": "2026-12-25T08:10:00-03:00",
+  "proxima": "2026-12-25T10:00:00-03:00",
   "itens": [
     {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
@@ -67,6 +67,17 @@ window.PAINEL = {
       "status": "Publicados em 23/12; cClassTrib v1.80 até 4/1/2027",
       "impacto": "medio",
       "link": "https://www.reformatributaria.com/documentos-fiscais/tabela-cclasstrib-ibs-cbs-9-codigos/"
+    },
+    {
+      "id": "mte-portaria-2246-2026-esocial-licenca-paternidade",
+      "data": "2026-12-24",
+      "cat": "Obrigações",
+      "orgao": "Ministério do Trabalho e Emprego",
+      "titulo": "Portaria MTE 2.246/2026 inclui a licença-paternidade nos motivos de afastamento informados no eSocial",
+      "resumo": "A portaria atualiza os Anexos I a III da Portaria Consolidada MTE 1/2025 e passa a listar a licença-paternidade, com antecipações e prorrogações, entre os afastamentos informados pelo eSocial. Vale a partir de 1/1/2027, junto com a ampliação da licença pela Lei 15.371/2026; convém revisar os eventos de afastamento da folha.",
+      "status": "Publicada (DOU extra de 24/12); em vigor em 1/1/2027",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/portaria-mte-n-2.246-de-23-de-dezembro-de-2026-752659600"
     },
     {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
@@ -146,17 +157,6 @@ window.PAINEL = {
       "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico"
     },
     {
-      "id": "atc-rfb-cgibs-17-2026-split-payment-documentacao",
-      "data": "2026-12-21",
-      "cat": "CGIBS",
-      "orgao": "Receita Federal · CGIBS",
-      "titulo": "Split payment: Ato Técnico Conjunto 17/2026 aprova a documentação técnica da plataforma pública",
-      "resumo": "Assinado em 17/12 e divulgado pelo Comitê Gestor em 21/12, aprova os documentos da Plataforma Pública do Split Payment: guia introdutório, manual de integração, OpenAPI e manuais de operações, segurança e tempos. Novas versões só podem corrigir erros, sem criar exigências. Interessa a bancos, credenciadoras e fornecedores de sistemas.",
-      "status": "Publicado",
-      "impacto": "medio",
-      "link": "https://www.cgibs.gov.br/atos-tecnicos-conjuntos"
-    },
-    {
       "id": "pgfn-portaria-3759-2026-suspensao-prazos",
       "data": "2026-12-18",
       "cat": "PGFN",
@@ -212,6 +212,17 @@ window.PAINEL = {
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/sancionada-lei-que-altera-tributacao-de-passagens-aereas-e-projetos-culturais"
     },
     {
+      "id": "plp-342-2026-diferimento-ibs-cbs-in-natura",
+      "data": "2026-12-16",
+      "cat": "Congresso",
+      "orgao": "Senado Federal",
+      "titulo": "PLP 342/2026: Senado aprova diferimento opcional de IBS e CBS na venda de produtos rurais in natura",
+      "resumo": "O projeto altera a LC 214/2025 para que o fornecedor possa, a cada operação e com indicação na nota, diferir o IBS e a CBS nas vendas de produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas in natura entre contribuintes do regime regular, mantidos os créditos. Traz também ajustes para cooperativas.",
+      "status": "Aprovado no Senado em 16/12; segue para a Câmara dos Deputados",
+      "impacto": "medio",
+      "link": "https://www.congressonacional.leg.br/web/atividade/materias/-/materia/176875"
+    },
+    {
       "id": "plp-80-2026-afrmm-norte-nordeste",
       "data": "2026-12-18",
       "cat": "Congresso",
@@ -221,17 +232,6 @@ window.PAINEL = {
       "status": "Aguardando sanção (prazo até 11/1/2027)",
       "impacto": "medio",
       "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516"
-    },
-    {
-      "id": "nfe-it-2026-004-tabelas-imposto-seletivo",
-      "data": "2026-12-18",
-      "cat": "Obrigações",
-      "orgao": "Portal Nacional da NF-e",
-      "titulo": "NF-e: Informe Técnico 2026.004 traz as tabelas do Imposto Seletivo (NCM e classificação tributária)",
-      "resumo": "Publicado em 18/12 no Portal Nacional da NF-e, traz duas planilhas para destacar o Imposto Seletivo na nota: a de NCM (149 linhas, com alíquota, fator de importação e regra de base) e a cClassTribIS (39 códigos em 5 CSTs). Foram previstas para 2/2/2027; com o adiamento homologado no STF em 21/12, o Imposto Seletivo começa em 1/3/2027.",
-      "status": "Publicado; uso com o início do Imposto Seletivo, adiado para 1/3/2027",
-      "impacto": "medio",
-      "link": "https://www.reformatributaria.com/documentos-fiscais/tabela-ncm-imposto-seletivo-nota-fiscal/"
     },
     {
       "id": "nfse-nt-011-2026-nfse-digi-plataformas",
@@ -598,6 +598,10 @@ window.PAINEL = {
       "txt": "Notas fiscais: destaque de teste com CBS de 10,4% e IBS de 0,1%, sem recolhimento até 28/2 (comunicado RFB/CGIBS)"
     },
     {
+      "data": "2027-01-01",
+      "txt": "eSocial: licença-paternidade entra na relação de motivos de afastamento (Portaria MTE 2.246)"
+    },
+    {
       "data": "2027-01-04",
       "txt": "NF-e e NFC-e: implantação da tabela cClassTrib v1.80 (Informe Técnico 2025.002)"
     },
@@ -728,6 +732,11 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-25",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo defende o diferimento de IBS e CBS para produtos in natura previsto no PLP 342/2026"
+    },
+    {
       "data": "2026-12-24",
       "fonte": "conjur.com.br",
       "chamada": "STJ: quem paga remessa ao exterior pode contestar o IRRF, mas imposto foi mantido no caso"
@@ -771,11 +780,6 @@ window.PAINEL = {
       "data": "2026-12-23",
       "fonte": "migalhas.com.br",
       "chamada": "STF vai decidir se uma só contribuição ao INSS garante o salário-maternidade (Tema 1.502)"
-    },
-    {
-      "data": "2026-12-23",
-      "fonte": "fenacon.org.br",
-      "chamada": "Teto do MEI vai a R$ 110 mil em 2027, mas não anistia quem estourou o limite em 2026"
     }
   ]
 };
