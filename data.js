@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-25T08:10:00-03:00",
-  "proxima": "2026-12-25T10:00:00-03:00",
+  "atualizado": "2026-12-25T10:09:00-03:00",
+  "proxima": "2026-12-25T13:30:00-03:00",
   "itens": [
     {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
@@ -734,6 +734,11 @@ window.PAINEL = {
     {
       "data": "2026-12-25",
       "fonte": "conjur.com.br",
+      "chamada": "STJ: empresa do Simples recupera ISS pago a mais sem provar que arcou com o encargo"
+    },
+    {
+      "data": "2026-12-25",
+      "fonte": "conjur.com.br",
       "chamada": "Artigo defende o diferimento de IBS e CBS para produtos in natura previsto no PLP 342/2026"
     },
     {
@@ -775,11 +780,6 @@ window.PAINEL = {
       "data": "2026-12-24",
       "fonte": "migalhas.com.br",
       "chamada": "Toffoli adota rito abreviado em ADI que pede alíquota reduzida de IBS e CBS para estética"
-    },
-    {
-      "data": "2026-12-23",
-      "fonte": "migalhas.com.br",
-      "chamada": "STF vai decidir se uma só contribuição ao INSS garante o salário-maternidade (Tema 1.502)"
     }
   ]
 };
