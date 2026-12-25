@@ -1,7 +1,40 @@
 window.PAINEL = {
-  "atualizado": "2026-12-25T10:09:00-03:00",
-  "proxima": "2026-12-25T13:30:00-03:00",
+  "atualizado": "2026-12-25T13:39:00-03:00",
+  "proxima": "2026-12-25T16:00:00-03:00",
   "itens": [
+    {
+      "id": "decreto-13213-2026-salario-paternidade",
+      "data": "2026-12-23",
+      "cat": "Previdenciário",
+      "orgao": "Presidência da República",
+      "titulo": "Decreto 13.213/2026 regulamenta o salário-paternidade: empresa paga e é reembolsada, com 10 dias em 2027",
+      "resumo": "Altera o Regulamento da Previdência Social para incluir o salário-paternidade: 10 dias a partir de 1/1/2027, 15 em 2028 e 20 em 2029. A empresa paga o benefício ao empregado e tem direito ao reembolso, em condições a serem fixadas pela Receita Federal. O valor integra o salário de contribuição para a contribuição do segurado.",
+      "status": "Publicado (DOU extra de 23/12); em vigor em 1/1/2027",
+      "impacto": "alto",
+      "link": "https://www.in.gov.br/web/dou/-/decreto-n-13.213-de-23-de-dezembro-de-2026-752381433"
+    },
+    {
+      "id": "stf-tema-1113-icms-tarifa-social-modulacao",
+      "data": "2026-12-15",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário (sessão virtual)",
+      "titulo": "STF modula o Tema 1.113: ICMS fora da subvenção da tarifa social de energia só após a ata do julgamento",
+      "resumo": "Por unanimidade, o Plenário acolheu em parte os embargos de São Paulo no RE 990.115: a decisão que afastou o ICMS sobre a subvenção da tarifa de energia de baixa renda vale a partir da publicação da ata do julgamento de mérito. Ficam ressalvadas as ações e os processos administrativos pendentes, sem restituição de períodos anteriores.",
+      "status": "Embargos acolhidos em parte; efeitos modulados",
+      "impacto": "medio",
+      "link": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/"
+    },
+    {
+      "id": "gecex-resolucao-1012-2026-imposto-exportacao-petroleo",
+      "data": "2026-12-24",
+      "cat": "Leis e decretos",
+      "orgao": "Camex · Gecex",
+      "titulo": "Resolução Gecex 1.012/2026 prorroga por 60 dias o imposto de exportação de 12% sobre petróleo bruto",
+      "resumo": "O Comitê-Executivo da Camex estendeu por sessenta dias a alíquota de 12% do imposto sobre a exportação de óleos brutos de petróleo ou de minerais betuminosos (posição 2709 da NCM), criada pela Resolução Gecex 938/2026. A prorrogação passa a valer em 1/1/2027.",
+      "status": "Publicada (DOU de 24/12); em vigor em 1/1/2027",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/web/dou/-/resolucao-gecex-n-1.012-de-23-de-dezembro-de-2026-752630450"
+    },
     {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
       "data": "2026-12-23",
@@ -83,10 +116,10 @@ window.PAINEL = {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
       "data": "2026-12-21",
       "cat": "Judiciário",
-      "orgao": "STF · Min. Dias Toffoli (ADIs 8.053 e 8.071)",
+      "orgao": "STF · Min. Dias Toffoli (ADIs 8.053, 8.071 e 8.078)",
       "titulo": "STF: adiamento da CBS, do IBS e do Imposto Seletivo para 1/3/2027 segue valendo; referendo vai ao plenário físico",
-      "resumo": "Toffoli homologou o acordo em 21/12, com eficácia imediata e alcance geral: em janeiro e fevereiro seguem PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS pelas regras de 31/12/2026. No referendo virtual, com 3 votos pela confirmação, Flávio Dino pediu destaque: o julgamento recomeça no plenário físico, sem data, e a decisão continua válida.",
-      "status": "Homologado em 21/12; referendo suspenso por destaque (plenário físico, sem data); mérito das ADIs pendente",
+      "resumo": "Toffoli homologou o acordo em 21/12, com eficácia imediata: em janeiro e fevereiro seguem PIS/Cofins, IPI, IOF-Seguros, ICMS e ISS pelas regras de 31/12/2026. O referendo foi ao plenário físico por destaque de Flávio Dino, sem data. A OAB ajuizou a ADI 8.078 e pede o adiamento para 1/1/2028 ou, ao menos, a noventena da CBS (12/3/2027).",
+      "status": "Homologado em 21/12; referendo no plenário físico, sem data; nova ADI da OAB (8.078) pede adiamento para 2028; mérito pendente",
       "impacto": "alto",
       "link": "https://www.reformatributaria.com/dino-destaque-adiamento-reforma-tributaria-stf/"
     },
@@ -271,11 +304,11 @@ window.PAINEL = {
       "data": "2026-12-17",
       "cat": "Congresso",
       "orgao": "Congresso Nacional",
-      "titulo": "Vetos derrubados: isenção de II e IPI para material esportivo e incentivos de informática sem prazo de 5 anos",
-      "resumo": "Na mesma sessão, o Congresso restabeleceu a isenção de Imposto de Importação e IPI para equipamentos esportivos sem similar nacional (Lei Geral do Esporte), dispensou o limite de cinco anos para os incentivos da Lei de Informática e do Padis, que vão até 2073, e estendeu até 2031 o desconto de metade da contribuição ao Fust.",
-      "status": "Vetos derrubados; aguardando promulgação",
+      "titulo": "Vetos derrubados: isenção de II e IPI para material esportivo é promulgada; informática e Fust ainda pendentes",
+      "resumo": "Foi promulgada a parte da Lei Geral do Esporte (art. 104) que isenta de Imposto de Importação e IPI os equipamentos e materiais esportivos sem similar nacional, homologados para competições oficiais. Não foi localizada no DOU a promulgação dos vetos derrubados sobre os incentivos da Lei de Informática e do Padis e sobre o desconto do Fust.",
+      "status": "Isenção esportiva promulgada (Lei 14.597, DOU extra de 23/12); demais aguardando promulgação",
       "impacto": "medio",
-      "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+      "link": "https://www.in.gov.br/web/dou/-/lei-n-14.597-de-14-de-junho-de-2023-752399292"
     },
     {
       "id": "stj-resp-2273095-horas-extras-contribuicao",
@@ -366,17 +399,6 @@ window.PAINEL = {
       "link": "https://rotadajurisprudencia.com.br/2026/12/tema-1-412-stj-publica-acordao-sobre-exclusao-de-descontos-e-bonificacoes-da-base-do-pis-cofins-com-ressalva-para-bonificacoes-em-dinheiro/"
     },
     {
-      "id": "stf-rcl-103725-difal-tema-1093",
-      "data": "2026-12-15",
-      "cat": "Judiciário",
-      "orgao": "STF · Min. Luiz Fux",
-      "titulo": "STF: ADI de entidade de classe vale como ação em curso na ressalva da modulação do Tema 1.093 (DIFAL)",
-      "resumo": "Em reclamação contra decisão do TJCE, o STF a julgou procedente e mandou o tribunal decidir de novo, considerando a ADI proposta antes do julgamento do Tema 1.093 como ação em curso. Com isso, a cobrança do DIFAL de 2021 pode ficar fora da modulação.",
-      "status": "Reclamação procedente",
-      "impacto": "alto",
-      "link": "https://rotadajurisprudencia.com.br/2026/12/stf-reconhece-adi-ajuizada-por-entidade-de-classe-como-acao-em-curso-para-fins-da-ressalva-a-modulacao-dos-efeitos-do-tema-1-093-sobre-icms-difal/"
-    },
-    {
       "id": "pl-1361-2025-incentivo-reciclagem",
       "data": "2026-12-15",
       "cat": "Congresso",
@@ -408,17 +430,6 @@ window.PAINEL = {
       "status": "Em vigor",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"
-    },
-    {
-      "id": "stj-pauta-dezembro-horas-extras-bonus",
-      "data": "2026-12-15",
-      "cat": "Judiciário",
-      "orgao": "STJ · 2ª Turma",
-      "titulo": "STJ · 2ª Turma: bônus de administradores é dedutível do IRPJ e IRRF incide em remessa a clube estrangeiro",
-      "resumo": "Em 15/12, a 2ª Turma admitiu deduzir do IRPJ a remuneração variável de administradores e conselheiros contratados, mesmo sem ser fixa e mensal (REsps 2.288.778 e 2.258.514). No AREsp 2.979.334, reconheceu por maioria que a fonte pagadora pode contestar o IRRF sobre remessa ao exterior, mas manteve o imposto na compra de direitos de atleta.",
-      "status": "Julgado",
-      "impacto": "alto",
-      "link": "https://www.migalhas.com.br/quentes/470642/stj-admite-deducao-da-remuneracao-variavel-de-administradores-do-irpj"
     },
     {
       "id": "in-rfb-2355-2026",
@@ -583,7 +594,7 @@ window.PAINEL = {
     },
     {
       "data": "2027-01-01",
-      "txt": "Licença-paternidade passa de 5 para 10 dias, com salário-paternidade reembolsado pela Previdência (Lei 15.371/2026)"
+      "txt": "Licença-paternidade passa de 5 para 10 dias, com salário-paternidade pago pela empresa e reembolsado (Lei 15.371 e Decreto 13.213)"
     },
     {
       "data": "2027-01-01",
@@ -600,6 +611,14 @@ window.PAINEL = {
     {
       "data": "2027-01-01",
       "txt": "eSocial: licença-paternidade entra na relação de motivos de afastamento (Portaria MTE 2.246)"
+    },
+    {
+      "data": "2027-01-01",
+      "txt": "Salário mínimo passa a R$ 1.743 (Decreto 13.219)"
+    },
+    {
+      "data": "2027-01-01",
+      "txt": "Imposto de exportação de 12% sobre petróleo bruto: começa a prorrogação de 60 dias (Resolução Gecex 1.012)"
     },
     {
       "data": "2027-01-04",
@@ -733,6 +752,21 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-25",
+      "fonte": "migalhas.com.br",
+      "chamada": "OAB vai ao STF para adiar a cobrança dos novos tributos da reforma para 2028"
+    },
+    {
+      "data": "2026-12-25",
+      "fonte": "conjur.com.br",
+      "chamada": "STJ: óleo de soja destinado a biodiesel também tem alíquota zero de PIS e Cofins"
+    },
+    {
+      "data": "2026-12-25",
+      "fonte": "conjur.com.br",
+      "chamada": "STF limita no tempo a decisão que tirou o ICMS da subvenção da tarifa social de energia"
+    },
+    {
+      "data": "2026-12-25",
       "fonte": "conjur.com.br",
       "chamada": "STJ: empresa do Simples recupera ISS pago a mais sem provar que arcou com o encargo"
     },
@@ -748,11 +782,6 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-24",
-      "fonte": "contabeis.com.br",
-      "chamada": "Salário mínimo de 2027 é fixado em R$ 1.743; valor da hora muda em 16 de dezembro"
-    },
-    {
-      "data": "2026-12-24",
       "fonte": "reformatributaria.com",
       "chamada": "Rio de Janeiro inclui IBS e CBS destacados na nota na base de cálculo do ISS"
     },
@@ -763,23 +792,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-24",
-      "fonte": "reformatributaria.com",
-      "chamada": "Passagens e contas de luz mostrarão o preço final com IBS e CBS a partir de março"
-    },
-    {
-      "data": "2026-12-24",
-      "fonte": "reformatributaria.com",
-      "chamada": "CT-e terá campos para mostrar o frete com IBS e CBS; produção prevista para 1º de março"
-    },
-    {
-      "data": "2026-12-24",
-      "fonte": "reformatributaria.com",
-      "chamada": "NF-e e NFC-e serão aceitas com alíquotas de IBS e CBS de 2026 ou de 2027 até o fim de fevereiro"
-    },
-    {
-      "data": "2026-12-24",
       "fonte": "migalhas.com.br",
       "chamada": "Toffoli adota rito abreviado em ADI que pede alíquota reduzida de IBS e CBS para estética"
+    },
+    {
+      "data": "2026-12-24",
+      "fonte": "reformatributaria.com",
+      "chamada": "Vendas ao governo terão CBS de 6,27% em 2027, com o redutor de 39,7%"
     }
   ]
 };
