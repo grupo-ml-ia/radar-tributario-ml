@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-26T13:37:00-03:00",
-  "proxima": "2026-12-26T16:00:00-03:00",
+  "atualizado": "2026-12-26T16:08:00-03:00",
+  "proxima": "2026-12-26T17:40:00-03:00",
   "itens": [
     {
       "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
@@ -788,7 +788,7 @@ window.PAINEL = {
     {
       "data": "2026-12-26",
       "fonte": "conjur.com.br",
-      "chamada": "Artigo avalia que a reforma tributária ampliou a insegurança que prometia reduzir"
+      "chamada": "TRF-1: seguro garantia em execução fiscal só é liquidado após o trânsito em julgado"
     },
     {
       "data": "2026-12-26",
