@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-26T08:10:00-03:00",
-  "proxima": "2026-12-26T10:00:00-03:00",
+  "atualizado": "2026-12-26T10:10:00-03:00",
+  "proxima": "2026-12-26T13:30:00-03:00",
   "itens": [
     {
       "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
@@ -782,6 +782,16 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-26",
+      "fonte": "migalhas.com.br",
+      "chamada": "OAB questiona no STF as regras da EC 143 para precatórios e benefícios do INSS"
+    },
+    {
+      "data": "2026-12-26",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo avalia que a reforma tributária ampliou a insegurança que prometia reduzir"
+    },
+    {
+      "data": "2026-12-26",
       "fonte": "conjur.com.br",
       "chamada": "STF invalida adicional de ICMS de Sergipe para fundo de pobreza cobrado em 2023"
     },
@@ -806,11 +816,6 @@ window.PAINEL = {
       "chamada": "STJ: empresa do Simples recupera ISS pago a mais sem provar que arcou com o encargo"
     },
     {
-      "data": "2026-12-25",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo discute se a cura da tuberculose encerra a isenção de IR do aposentado"
-    },
-    {
       "data": "2026-12-24",
       "fonte": "reformatributaria.com",
       "chamada": "Rio de Janeiro inclui IBS e CBS destacados na nota na base de cálculo do ISS"
@@ -824,11 +829,6 @@ window.PAINEL = {
       "data": "2026-12-24",
       "fonte": "migalhas.com.br",
       "chamada": "Toffoli adota rito abreviado em ADI que pede alíquota reduzida de IBS e CBS para estética"
-    },
-    {
-      "data": "2026-12-24",
-      "fonte": "reformatributaria.com",
-      "chamada": "Conta de luz mostrará o preço final com IBS e CBS a partir de março"
     }
   ]
 };
