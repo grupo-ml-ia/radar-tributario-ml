@@ -1,7 +1,29 @@
 window.PAINEL = {
-  "atualizado": "2026-12-25T17:43:00-03:00",
-  "proxima": "2026-12-26T08:00:00-03:00",
+  "atualizado": "2026-12-26T08:10:00-03:00",
+  "proxima": "2026-12-26T10:00:00-03:00",
   "itens": [
+    {
+      "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
+      "data": "2026-12-23",
+      "cat": "Obrigações",
+      "orgao": "Projetos CT-e e NF3e (notas técnicas)",
+      "titulo": "CT-e e NF3e: Nota Técnica 2027.001 cria campos de valor final com IBS e CBS, em produção em 1/3/2027",
+      "resumo": "As notas técnicas 2027.001 do CT-e e da NF3e criam campos para mostrar o valor final do serviço, com IBS e CBS somados ao valor bruto, sem mudar bases de cálculo nem tributos destacados. Teste em 8/2 e produção em 1/3/2027. Até 28/2, os sistemas aceitam as alíquotas de 2026 ou de 2027. Na NF3e, a totalização da fatura muda até 18/1.",
+      "status": "Publicadas (v1.00, dezembro de 2026); teste em 8/2 e produção em 1/3/2027",
+      "impacto": "medio",
+      "link": "https://www.reformatributaria.com/documentos-fiscais/nf3e-conta-de-luz-preco-final-ibs-cbs/"
+    },
+    {
+      "id": "stf-adi-sergipe-fecep-adicional-icms-lei-9177",
+      "data": "2026-12-26",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário (sessão virtual)",
+      "titulo": "STF derruba adicional de ICMS do fundo de pobreza de Sergipe cobrado em 2023 e exige lista de produtos em lei",
+      "resumo": "Em ação da OAB contra a Lei 9.177/2023 de Sergipe, o Plenário decidiu, por unanimidade, que o adicional de 1 ponto no ICMS não podia ser exigido de abril a dezembro de 2023, por desrespeito às anterioridades. Também fixou que os itens supérfluos sujeitos ao adicional devem constar de lei, e não de decreto, a partir de 1/1/2027.",
+      "status": "Julgado; divulgado em 26/12. Ações e processos pendentes ficam ressalvados",
+      "impacto": "baixo",
+      "link": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/"
+    },
     {
       "id": "decreto-13213-2026-salario-paternidade",
       "data": "2026-12-23",
@@ -661,6 +683,10 @@ window.PAINEL = {
       "txt": "NF-e sem inscrição estadual: regras da NT 2026.007 v1.12 (ICMS na importação) entram em produção"
     },
     {
+      "data": "2027-01-18",
+      "txt": "NF3e: data-limite para as novas regras de totalização da nota fiscal-fatura em produção (NT 2027.001)"
+    },
+    {
       "data": "2027-01-20",
       "txt": "Último dia do recesso forense: prazos processuais suspensos desde 20/12 (CPC, art. 220)"
     },
@@ -691,6 +717,10 @@ window.PAINEL = {
     {
       "data": "2027-02-01",
       "txt": "Nova API do PGDAS-D entra em operação (apuração de janeiro de 2027)"
+    },
+    {
+      "data": "2027-02-08",
+      "txt": "CT-e e NF3e: campos de valor final com IBS e CBS entram em teste (NT 2027.001; produção em 1/3)"
     },
     {
       "data": "2027-02-11",
@@ -751,6 +781,11 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-26",
+      "fonte": "conjur.com.br",
+      "chamada": "STF invalida adicional de ICMS de Sergipe para fundo de pobreza cobrado em 2023"
+    },
+    {
       "data": "2026-12-25",
       "fonte": "migalhas.com.br",
       "chamada": "OAB vai ao STF para adiar a cobrança dos novos tributos da reforma para 2028"
@@ -773,12 +808,7 @@ window.PAINEL = {
     {
       "data": "2026-12-25",
       "fonte": "conjur.com.br",
-      "chamada": "Artigo defende o diferimento de IBS e CBS para produtos in natura previsto no PLP 342/2026"
-    },
-    {
-      "data": "2026-12-24",
-      "fonte": "conjur.com.br",
-      "chamada": "STJ: quem paga remessa ao exterior pode contestar o IRRF, mas imposto foi mantido no caso"
+      "chamada": "Artigo discute se a cura da tuberculose encerra a isenção de IR do aposentado"
     },
     {
       "data": "2026-12-24",
@@ -798,7 +828,7 @@ window.PAINEL = {
     {
       "data": "2026-12-24",
       "fonte": "reformatributaria.com",
-      "chamada": "Vendas ao governo terão CBS de 6,27% em 2027, com o redutor de 39,7%"
+      "chamada": "Conta de luz mostrará o preço final com IBS e CBS a partir de março"
     }
   ]
 };
