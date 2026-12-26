@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-26T16:08:00-03:00",
-  "proxima": "2026-12-26T17:40:00-03:00",
+  "atualizado": "2026-12-26T17:43:00-03:00",
+  "proxima": "2026-12-27T08:00:00-03:00",
   "itens": [
     {
       "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
