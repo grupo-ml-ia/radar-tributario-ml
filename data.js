@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-27T13:39:00-03:00",
-  "proxima": "2026-12-27T16:00:00-03:00",
+  "atualizado": "2026-12-27T16:08:00-03:00",
+  "proxima": "2026-12-27T17:40:00-03:00",
   "itens": [
     {
       "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
@@ -188,6 +188,17 @@ window.PAINEL = {
       "status": "Em vigor (DOU extra de 21/12)",
       "impacto": "medio",
       "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155275"
+    },
+    {
+      "id": "atc-rfb-cgibs-17-2026-split-payment-documentacao",
+      "data": "2026-12-21",
+      "cat": "CGIBS",
+      "orgao": "RFB (Suara) e CGIBS (Diretoria-Executiva)",
+      "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 17/2026 aprova nova documentação da Plataforma Pública do Split Payment",
+      "resumo": "O ato de 17/12 aprova seis documentos técnicos do split payment da CBS e do IBS: guia introdutório (1.0.0), manual de integração e OpenAPI (1.2.0) e manuais de operações, segurança e tempos (1.1.0). É a referência para a integração de quem vai operar a plataforma; versões seguintes só podem corrigir erros e redação.",
+      "status": "Publicado em 21/12; em vigor",
+      "impacto": "medio",
+      "link": "https://www.reformatributaria.com/tecnologia/split-payment-documentacao-tecnica-ato-17/"
     },
     {
       "id": "cgibs-atos-conjuntos-20-21-2026-imoveis",
