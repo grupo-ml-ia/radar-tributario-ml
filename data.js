@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-26T17:43:00-03:00",
-  "proxima": "2026-12-27T08:00:00-03:00",
+  "atualizado": "2026-12-27T08:11:00-03:00",
+  "proxima": "2026-12-27T10:00:00-03:00",
   "itens": [
     {
       "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
@@ -23,6 +23,17 @@ window.PAINEL = {
       "status": "Julgado; divulgado em 26/12. Ações e processos pendentes ficam ressalvados",
       "impacto": "baixo",
       "link": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/"
+    },
+    {
+      "id": "stj-tema-1487-fundeb-contribuicao-patronal",
+      "data": "2026-12-27",
+      "cat": "Previdenciário",
+      "orgao": "STJ · 1ª Seção",
+      "titulo": "STJ vai definir em repetitivo se há contribuição previdenciária patronal sobre o rateio do Fundeb (Tema 1.487)",
+      "resumo": "A 1ª Seção afetou, por unanimidade, o REsp 2.270.423/PE, relatado pela ministra Regina Helena Costa, para decidir se os municípios recolhem a contribuição patronal sobre os valores do rateio ordinário do Fundeb e do Fundef pagos a profissionais da educação. Processos sobre o tema ficam suspensos no país, salvo pedidos urgentes.",
+      "status": "Afetado ao rito dos repetitivos (divulgado em 27/12); processos suspensos; mérito pendente",
+      "impacto": "baixo",
+      "link": "https://www.migalhas.com.br/quentes/470549/stj-decidira-se-rateio-do-fundeb-tera-contribuicao-previdenciaria"
     },
     {
       "id": "decreto-13213-2026-salario-paternidade",
@@ -781,6 +792,11 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-27",
+      "fonte": "migalhas.com.br",
+      "chamada": "STJ julgará em repetitivo a contribuição patronal sobre o rateio do Fundeb aos professores"
+    },
+    {
       "data": "2026-12-26",
       "fonte": "migalhas.com.br",
       "chamada": "OAB questiona no STF as regras da EC 143 para precatórios e benefícios do INSS"
@@ -824,11 +840,6 @@ window.PAINEL = {
       "data": "2026-12-24",
       "fonte": "conjur.com.br",
       "chamada": "Liminar em SP suspende IRPJ e CSLL maiores do lucro presumido criados pelas LCs 224 e 239"
-    },
-    {
-      "data": "2026-12-24",
-      "fonte": "migalhas.com.br",
-      "chamada": "Toffoli adota rito abreviado em ADI que pede alíquota reduzida de IBS e CBS para estética"
     }
   ]
 };
