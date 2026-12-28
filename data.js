@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-28T08:11:00-03:00",
-  "proxima": "2026-12-28T10:00:00-03:00",
+  "atualizado": "2026-12-28T10:08:00-03:00",
+  "proxima": "2026-12-28T13:30:00-03:00",
   "itens": [
     {
       "id": "rfb-portaria-comac-102-2026-forum-confia",
@@ -830,6 +830,11 @@ window.PAINEL = {
       "chamada": "MTE promete dupla visita antes de autuar empresas pela nova escala 5x2 e prepara manual"
     },
     {
+      "data": "2026-12-28",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo contesta o prazo de 120 dias para capitalizar Afac, ainda invocado em casos no Carf"
+    },
+    {
       "data": "2026-12-27",
       "fonte": "migalhas.com.br",
       "chamada": "STJ julgará em repetitivo a contribuição patronal sobre o rateio do Fundeb aos professores"
@@ -843,11 +848,6 @@ window.PAINEL = {
       "data": "2026-12-26",
       "fonte": "conjur.com.br",
       "chamada": "TRF-1: seguro garantia em execução fiscal só é liquidado após o trânsito em julgado"
-    },
-    {
-      "data": "2026-12-26",
-      "fonte": "conjur.com.br",
-      "chamada": "STF invalida adicional de ICMS de Sergipe para fundo de pobreza cobrado em 2023"
     },
     {
       "data": "2026-12-25",
