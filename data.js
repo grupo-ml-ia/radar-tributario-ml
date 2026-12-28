@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-28T13:40:00-03:00",
-  "proxima": "2026-12-28T16:00:00-03:00",
+  "atualizado": "2026-12-28T16:08:00-03:00",
+  "proxima": "2026-12-28T17:40:00-03:00",
   "itens": [
     {
       "id": "confaz-resolucao-79-2026-registro-deposito-ce",
