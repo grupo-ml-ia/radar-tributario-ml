@@ -1,7 +1,29 @@
 window.PAINEL = {
-  "atualizado": "2026-12-27T17:43:00-03:00",
-  "proxima": "2026-12-28T08:00:00-03:00",
+  "atualizado": "2026-12-28T08:11:00-03:00",
+  "proxima": "2026-12-28T10:00:00-03:00",
   "itens": [
+    {
+      "id": "rfb-portaria-comac-102-2026-forum-confia",
+      "data": "2026-12-28",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal · Coordenação Especial de Maiores Contribuintes",
+      "titulo": "Portaria Comac 102/2026 cria o Fórum de Diálogo do Confia, programa de conformidade cooperativa fiscal",
+      "resumo": "A Receita instituiu um fórum permanente de diálogo com as empresas admitidas no Confia e aprovou seu estatuto. O colegiado é consultivo e propositivo, pode sugerir ajustes normativos e operacionais ao programa, e suas propostas não vinculam o Fisco. Casos fiscais de um contribuinte específico ficam fora da pauta.",
+      "status": "Publicada (DOU de 28/12); em vigor",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/en/web/dou/-/portaria-comac-n-102-de-22-de-dezembro-de-2026-752673855"
+    },
+    {
+      "id": "rfb-ade-corat-185-2026-agenda-tributaria-janeiro",
+      "data": "2026-12-28",
+      "cat": "Obrigações",
+      "orgao": "Receita Federal · Corat",
+      "titulo": "ADE Corat 185/2026 divulga a Agenda Tributária de janeiro de 2027",
+      "resumo": "O ato traz, em anexo, o calendário de janeiro de 2027 para o pagamento de tributos federais e a entrega de declarações, demonstrativos e documentos exigidos pela Receita. As datas valem sem prejuízo do que a legislação de cada tributo ou obrigação acessória estabelecer.",
+      "status": "Publicado (DOU de 28/12)",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/en/web/dou/-/ato-declaratorio-executivo-corat-n-185-de-24-de-dezembro-de-2026-752693811"
+    },
     {
       "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
       "data": "2026-12-23",
@@ -803,6 +825,11 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-28",
+      "fonte": "conjur.com.br",
+      "chamada": "MTE promete dupla visita antes de autuar empresas pela nova escala 5x2 e prepara manual"
+    },
+    {
       "data": "2026-12-27",
       "fonte": "migalhas.com.br",
       "chamada": "STJ julgará em repetitivo a contribuição patronal sobre o rateio do Fundeb aos professores"
@@ -841,11 +868,6 @@ window.PAINEL = {
       "data": "2026-12-25",
       "fonte": "conjur.com.br",
       "chamada": "STJ: empresa do Simples recupera ISS pago a mais sem provar que arcou com o encargo"
-    },
-    {
-      "data": "2026-12-24",
-      "fonte": "reformatributaria.com",
-      "chamada": "Rio de Janeiro inclui IBS e CBS destacados na nota na base de cálculo do ISS"
     },
     {
       "data": "2026-12-24",
