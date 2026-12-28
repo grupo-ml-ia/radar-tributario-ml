@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-28T16:08:00-03:00",
-  "proxima": "2026-12-28T17:40:00-03:00",
+  "atualizado": "2026-12-28T17:43:00-03:00",
+  "proxima": "2026-12-29T08:00:00-03:00",
   "itens": [
     {
       "id": "confaz-resolucao-79-2026-registro-deposito-ce",
@@ -837,8 +837,8 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-28",
-      "fonte": "conjur.com.br",
-      "chamada": "STJ terá em 1/1 calculadora on-line das novas custas, com emissão da guia de recolhimento"
+      "fonte": "migalhas.com.br",
+      "chamada": "Turma recursal de MS aceita crédito judicial comprado de terceiro para quitar débito federal"
     },
     {
       "data": "2026-12-28",
