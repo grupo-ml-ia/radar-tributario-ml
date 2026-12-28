@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-28T10:08:00-03:00",
-  "proxima": "2026-12-28T13:30:00-03:00",
+  "atualizado": "2026-12-28T13:40:00-03:00",
+  "proxima": "2026-12-28T16:00:00-03:00",
   "itens": [
+    {
+      "id": "confaz-resolucao-79-2026-registro-deposito-ce",
+      "data": "2026-12-28",
+      "cat": "CONFAZ",
+      "orgao": "CONFAZ",
+      "titulo": "Resolução CONFAZ/MF 79/2026 autoriza o Ceará a registrar e depositar atos de benefícios fiscais de ICMS",
+      "resumo": "O CONFAZ autorizou Ceará, Amapá e Espírito Santo a registrar e depositar atos de benefícios de ICMS abrangidos pelo Convênio ICMS 190/17. Para o Ceará, entram complementações e alterações de atos concessivos de 2000 a 2025 e atos normativos e concessivos de maio e junho de 2026. O depósito é condição para a convalidação desses incentivos.",
+      "status": "Publicada (DOU de 28/12); em vigor",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/en/web/dou/-/resolucao-confaz/mf-n-79-de-17-de-dezembro-de-2026-752693918"
+    },
     {
       "id": "rfb-portaria-comac-102-2026-forum-confia",
       "data": "2026-12-28",
@@ -28,9 +39,9 @@ window.PAINEL = {
       "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
       "data": "2026-12-23",
       "cat": "Obrigações",
-      "orgao": "Projetos CT-e e NF3e (notas técnicas)",
-      "titulo": "CT-e e NF3e: Nota Técnica 2027.001 cria campos de valor final com IBS e CBS, em produção em 1/3/2027",
-      "resumo": "As notas técnicas 2027.001 do CT-e e da NF3e criam campos para mostrar o valor final do serviço, com IBS e CBS somados ao valor bruto, sem mudar bases de cálculo nem tributos destacados. Teste em 8/2 e produção em 1/3/2027. Até 28/2, os sistemas aceitam as alíquotas de 2026 ou de 2027. Na NF3e, a totalização da fatura muda até 18/1.",
+      "orgao": "Projetos CT-e, NF3e e NFCom (notas técnicas)",
+      "titulo": "CT-e, NF3e e NFCom: Notas Técnicas 2027.001 criam campos de valor final com IBS e CBS, em produção em 1/3/2027",
+      "resumo": "As notas técnicas 2027.001 do CT-e, da NF3e e da NFCom criam campos para mostrar o valor final do serviço, com IBS e CBS somados, sem mudar bases de cálculo nem tributos destacados. Teste em 8/2 e produção em 1/3/2027. Até 28/2, os sistemas aceitam as alíquotas de 2026 ou de 2027. Na NF3e e na NFCom, os totais da nota mudam até 18/1.",
       "status": "Publicadas (v1.00, dezembro de 2026); teste em 8/2 e produção em 1/3/2027",
       "impacto": "medio",
       "link": "https://www.reformatributaria.com/documentos-fiscais/nf3e-conta-de-luz-preco-final-ibs-cbs/"
@@ -728,7 +739,7 @@ window.PAINEL = {
     },
     {
       "data": "2027-01-18",
-      "txt": "NF3e: data-limite para as novas regras de totalização da nota fiscal-fatura em produção (NT 2027.001)"
+      "txt": "NF3e e NFCom: data-limite para as novas regras de totalização da nota em produção (NTs 2027.001)"
     },
     {
       "data": "2027-01-20",
@@ -764,7 +775,7 @@ window.PAINEL = {
     },
     {
       "data": "2027-02-08",
-      "txt": "CT-e e NF3e: campos de valor final com IBS e CBS entram em teste (NT 2027.001; produção em 1/3)"
+      "txt": "CT-e, NF3e e NFCom: campos de valor final com IBS e CBS entram em teste (NTs 2027.001; produção em 1/3)"
     },
     {
       "data": "2027-02-11",
@@ -827,6 +838,16 @@ window.PAINEL = {
     {
       "data": "2026-12-28",
       "fonte": "conjur.com.br",
+      "chamada": "STJ terá em 1/1 calculadora on-line das novas custas, com emissão da guia de recolhimento"
+    },
+    {
+      "data": "2026-12-28",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo: LC 224, EC 143 e súmula do STF apertam o controle sobre renúncias de receita"
+    },
+    {
+      "data": "2026-12-28",
+      "fonte": "conjur.com.br",
       "chamada": "MTE promete dupla visita antes de autuar empresas pela nova escala 5x2 e prepara manual"
     },
     {
@@ -851,18 +872,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-25",
-      "fonte": "migalhas.com.br",
-      "chamada": "OAB vai ao STF para adiar a cobrança dos novos tributos da reforma para 2028"
-    },
-    {
-      "data": "2026-12-25",
       "fonte": "conjur.com.br",
       "chamada": "STJ: óleo de soja destinado a biodiesel também tem alíquota zero de PIS e Cofins"
-    },
-    {
-      "data": "2026-12-25",
-      "fonte": "conjur.com.br",
-      "chamada": "STF limita no tempo a decisão que tirou o ICMS da subvenção da tarifa social de energia"
     },
     {
       "data": "2026-12-25",
