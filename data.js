@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-29T16:09:00-03:00",
-  "proxima": "2026-12-29T17:40:00-03:00",
+  "atualizado": "2026-12-29T17:46:00-03:00",
+  "proxima": "2026-12-30T08:00:00-03:00",
   "itens": [
     {
       "id": "rfb-orientacao-habilitacao-exportadoras-suspensao-ibs-cbs",
@@ -100,6 +100,17 @@ window.PAINEL = {
       "status": "Embargos acolhidos em parte; efeitos modulados",
       "impacto": "medio",
       "link": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/"
+    },
+    {
+      "id": "stf-adi-7660-custas-judiciais-valor-da-causa",
+      "data": "2026-12-15",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário (sessão virtual)",
+      "titulo": "STF: custas judiciais podem ser calculadas sobre o valor da causa, desde que a lei fixe piso e teto (ADI 7.660)",
+      "resumo": "Por unanimidade, o Plenário julgou improcedente a ação da OAB contra a lei do Maranhão que reajustou as custas forenses. O relator, ministro Gilmar Mendes, reafirmou que custas são taxa e que o cálculo sobre o valor da causa é válido quando há limites mínimo e máximo; também manteve a cobrança na homologação de acordos pré-processuais.",
+      "status": "Julgado em sessão virtual encerrada em 15/12; pedido improcedente",
+      "impacto": "baixo",
+      "link": "https://www.migalhas.com.br/quentes/471279/stf-custas-podem-seguir-valor-da-causa-desde-que-haja-limites"
     },
     {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
@@ -604,6 +615,10 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-30",
+      "txt": "PGFN: último dia para pagar as guias de dezembro (DARF, DAS, DAE e GPS); em 31/12 não há adesão a editais, parcelamento nem emissão de guias"
+    },
+    {
+      "data": "2026-12-30",
       "txt": "Adesão aos Editais de Transação RFB 9 e 10/2026 (contencioso administrativo): até 23h59 e 20h59"
     },
     {
@@ -838,6 +853,11 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-29",
+      "fonte": "migalhas.com.br",
+      "chamada": "STF valida custas judiciais atreladas ao valor da causa quando a lei fixa limites"
+    },
+    {
+      "data": "2026-12-29",
       "fonte": "fenacon.org.br",
       "chamada": "Fenacon e CFC pedem à Receita e ao CGIBS ajuste das normas ao novo calendário da reforma"
     },
@@ -880,11 +900,6 @@ window.PAINEL = {
       "data": "2026-12-28",
       "fonte": "migalhas.com.br",
       "chamada": "Turma recursal de MS aceita crédito judicial comprado de terceiro para quitar débito federal"
-    },
-    {
-      "data": "2026-12-28",
-      "fonte": "conjur.com.br",
-      "chamada": "MTE promete dupla visita antes de autuar empresas pela nova escala 5x2 e prepara manual"
     }
   ]
 };
