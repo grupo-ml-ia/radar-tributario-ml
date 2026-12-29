@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-28T17:43:00-03:00",
-  "proxima": "2026-12-29T08:00:00-03:00",
+  "atualizado": "2026-12-29T08:10:00-03:00",
+  "proxima": "2026-12-29T10:00:00-03:00",
   "itens": [
+    {
+      "id": "lei-15599-2026-afrmm-norte-nordeste",
+      "data": "2026-12-29",
+      "cat": "Leis e decretos",
+      "orgao": "Congresso Nacional",
+      "titulo": "Lei 15.599/2026 prorroga até 8/1/2027 a não incidência do AFRMM em fretes com origem ou destino no Norte e Nordeste",
+      "resumo": "Promulgada após a derrubada do veto total ao PL 1.765/2019. Mantém sem AFRMM, até 8/1/2027, a cabotagem e as navegações fluvial, lacustre e de longo curso com origem ou destino final em porto do Norte ou do Nordeste, o que inclui os portos do Ceará. A extensão até 2032 depende da sanção do PLP 80/2026.",
+      "status": "Promulgada (DOU de 29/12); em vigor",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/lei-n-15.599-de-28-de-dezembro-de-2026-753072753"
+    },
     {
       "id": "confaz-resolucao-79-2026-registro-deposito-ce",
       "data": "2026-12-28",
@@ -367,25 +378,25 @@ window.PAINEL = {
     },
     {
       "id": "congresso-veto-primeiro-emprego-pl-5228-2019",
-      "data": "2026-12-17",
+      "data": "2026-12-29",
       "cat": "Previdenciário",
       "orgao": "Congresso Nacional",
-      "titulo": "Congresso derruba veto e Contrato de Primeiro Emprego vira lei: contribuição patronal de 10% e FGTS menor",
-      "resumo": "Em sessão conjunta de 17/12, foi rejeitado o veto total ao PL 5.228/2019. Na contratação de jovens de 18 a 29 anos em primeiro emprego, a contribuição previdenciária patronal cai de 20% para 10% e o FGTS de 8% para 2% (microempresa), 4% (EPP e entidades sem fins lucrativos) ou 6% (demais). Contrato de 6 a 24 meses.",
-      "status": "Veto derrubado; aguardando promulgação",
+      "titulo": "Lei 15.601/2026 cria o Contrato de Primeiro Emprego: contribuição patronal de 10% e FGTS de 2% a 6%",
+      "resumo": "Promulgada após a derrubada do veto ao PL 5.228/2019. Na contratação de jovens de 18 a 29 anos sem vínculo formal anterior, por 6 a 24 meses, a contribuição patronal passa a 10% e o FGTS a 2% (microempresa), 4% (EPP e entidades sem fins lucrativos) ou 6% (demais). MEI e Simples ficam fora da redução; limite de 10% do quadro.",
+      "status": "Promulgada (DOU de 29/12); em vigor",
       "impacto": "alto",
-      "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+      "link": "https://www.in.gov.br/web/dou/-/lei-n-15.601-de-28-de-dezembro-de-2026-753054869"
     },
     {
       "id": "congresso-vetos-17-12-esporte-informatica-fust",
       "data": "2026-12-17",
       "cat": "Congresso",
       "orgao": "Congresso Nacional",
-      "titulo": "Vetos derrubados: isenção de II e IPI para material esportivo é promulgada; informática e Fust ainda pendentes",
-      "resumo": "Foi promulgada a parte da Lei Geral do Esporte (art. 104) que isenta de Imposto de Importação e IPI os equipamentos e materiais esportivos sem similar nacional, homologados para competições oficiais. Não foi localizada no DOU a promulgação dos vetos derrubados sobre os incentivos da Lei de Informática e do Padis e sobre o desconto do Fust.",
-      "status": "Isenção esportiva promulgada (Lei 14.597, DOU extra de 23/12); demais aguardando promulgação",
+      "titulo": "Vetos derrubados: promulgados a isenção de II e IPI para material esportivo e os benefícios do Fust até 2031",
+      "resumo": "Além da isenção de Imposto de Importação e IPI para materiais esportivos sem similar nacional (Lei Geral do Esporte), saiu no DOU de 29/12 a parte vetada da LC 240/2026: os benefícios tributários ligados ao Fust valem até 31/12/2031, com dispensa das exigências do art. 14 da LRF e do art. 5º da LC 224/2025. Os vetos sobre a Lei de Informática e o Padis não foram localizados no DOU.",
+      "status": "Esporte (DOU extra de 23/12) e Fust (LC 240, DOU de 29/12) promulgados; informática e Padis pendentes",
       "impacto": "medio",
-      "link": "https://www.in.gov.br/web/dou/-/lei-n-14.597-de-14-de-junho-de-2023-752399292"
+      "link": "https://www.in.gov.br/web/dou/-/lei-complementar-n-240-de-4-de-dezembro-de-2026-753052844"
     },
     {
       "id": "stj-resp-2273095-horas-extras-contribuicao",
@@ -603,7 +614,7 @@ window.PAINEL = {
       "orgao": "PGFN + RFB",
       "titulo": "Edital Conjunto PGFN/RFB 4/2026: transação de IRRF de investidor não residente até 29/12",
       "resumo": "Transação por adesão no contencioso sobre IRRF em ganho de capital e outros rendimentos de investidor não residente. Descontos de 25% a 65% conforme o número de parcelas e uso de prejuízo fiscal para até 30% do saldo. Adesão até 19h de 29/12/2026.",
-      "status": "Adesão aberta",
+      "status": "Adesão termina hoje, 29/12, às 19h",
       "impacto": "alto",
       "link": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/09/EDITAL-DE-TRANSACAO-CONJUNTO-PGFN_RFB-No-4_2026.pdf"
     }
@@ -716,6 +727,10 @@ window.PAINEL = {
     {
       "data": "2027-01-07",
       "txt": "Portaria PGFN 3.603 entra em vigor (aprox.)"
+    },
+    {
+      "data": "2027-01-08",
+      "txt": "AFRMM: termina a não incidência nos fretes do Norte e Nordeste prevista na Lei 15.599, salvo sanção do PLP 80/2026"
     },
     {
       "data": "2027-01-10",
@@ -836,6 +851,11 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-29",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo: corte de 10% previsto na EC 143 não se estende automaticamente às emendas estaduais"
+    },
+    {
       "data": "2026-12-28",
       "fonte": "migalhas.com.br",
       "chamada": "Turma recursal de MS aceita crédito judicial comprado de terceiro para quitar débito federal"
@@ -879,11 +899,6 @@ window.PAINEL = {
       "data": "2026-12-25",
       "fonte": "conjur.com.br",
       "chamada": "STJ: empresa do Simples recupera ISS pago a mais sem provar que arcou com o encargo"
-    },
-    {
-      "data": "2026-12-24",
-      "fonte": "conjur.com.br",
-      "chamada": "Liminar em SP suspende IRPJ e CSLL maiores do lucro presumido criados pelas LCs 224 e 239"
     }
   ]
 };
