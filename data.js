@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-29T08:10:00-03:00",
-  "proxima": "2026-12-29T10:00:00-03:00",
+  "atualizado": "2026-12-29T10:09:00-03:00",
+  "proxima": "2026-12-29T13:30:00-03:00",
   "itens": [
     {
       "id": "lei-15599-2026-afrmm-norte-nordeste",
@@ -852,6 +852,11 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-29",
+      "fonte": "migalhas.com.br",
+      "chamada": "Receita mantém aberta até 28/2 a regularização do CNPJ técnico de autônomos e produtores"
+    },
+    {
+      "data": "2026-12-29",
       "fonte": "conjur.com.br",
       "chamada": "Artigo: corte de 10% previsto na EC 143 não se estende automaticamente às emendas estaduais"
     },
@@ -894,11 +899,6 @@ window.PAINEL = {
       "data": "2026-12-25",
       "fonte": "conjur.com.br",
       "chamada": "STJ: óleo de soja destinado a biodiesel também tem alíquota zero de PIS e Cofins"
-    },
-    {
-      "data": "2026-12-25",
-      "fonte": "conjur.com.br",
-      "chamada": "STJ: empresa do Simples recupera ISS pago a mais sem provar que arcou com o encargo"
     }
   ]
 };
