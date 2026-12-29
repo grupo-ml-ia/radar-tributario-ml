@@ -1,7 +1,29 @@
 window.PAINEL = {
-  "atualizado": "2026-12-29T10:09:00-03:00",
-  "proxima": "2026-12-29T13:30:00-03:00",
+  "atualizado": "2026-12-29T13:40:00-03:00",
+  "proxima": "2026-12-29T16:00:00-03:00",
   "itens": [
+    {
+      "id": "stj-2t-resp-2288778-remuneracao-variavel-irpj",
+      "data": "2026-12-15",
+      "cat": "Judiciário",
+      "orgao": "STJ · 2ª Turma",
+      "titulo": "STJ: bônus e parcelas variáveis pagos a administradores contratados podem ser deduzidos do IRPJ",
+      "resumo": "Por unanimidade, nos REsps 2.288.778 e 2.258.514 (relator Marco Aurélio Bellizze), a turma admitiu deduzir do lucro real bônus, comissões e outras verbas variáveis de administradores, diretores e conselheiros contratados, se previstas em contrato e escrituradas. Não vale para retirada variável de sócio nem para PLR. A 1ª Turma já admitia a dedução.",
+      "status": "Julgado em 15/12; recursos dos contribuintes providos",
+      "impacto": "alto",
+      "link": "https://conjur.com.br/2026-dez-21/remuneracao-variavel-de-administrador-pode-ser-deduzida-do-lucro-real/"
+    },
+    {
+      "id": "rfb-adi-9-2026-habilitacoes-regimes-especiais-cbs",
+      "data": "2026-12-18",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "ADI RFB 9/2026: habilitações em regimes especiais de PIS/Cofins e IPI seguem válidas para a CBS, sem novo pedido",
+      "resumo": "A Receita declarou que as habilitações e coabilitações em regimes como Reidi, Reporto, Padis, Repetro-Industrialização, Rehidro, Recine e o RET da incorporação continuam eficazes desde 1/1/2027, pelo prazo restante, se o regime foi mantido na legislação da CBS e os requisitos seguem atendidos. Vale também para autorizações de veículo com isenção de IPI.",
+      "status": "Publicado (DOU de 18/12)",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/ato-declaratorio-interpretativo-rfb-n-9-de-10-de-dezembro-de-2026-751358944"
+    },
     {
       "id": "lei-15599-2026-afrmm-norte-nordeste",
       "data": "2026-12-29",
@@ -25,28 +47,6 @@ window.PAINEL = {
       "link": "https://www.in.gov.br/en/web/dou/-/resolucao-confaz/mf-n-79-de-17-de-dezembro-de-2026-752693918"
     },
     {
-      "id": "rfb-portaria-comac-102-2026-forum-confia",
-      "data": "2026-12-28",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal · Coordenação Especial de Maiores Contribuintes",
-      "titulo": "Portaria Comac 102/2026 cria o Fórum de Diálogo do Confia, programa de conformidade cooperativa fiscal",
-      "resumo": "A Receita instituiu um fórum permanente de diálogo com as empresas admitidas no Confia e aprovou seu estatuto. O colegiado é consultivo e propositivo, pode sugerir ajustes normativos e operacionais ao programa, e suas propostas não vinculam o Fisco. Casos fiscais de um contribuinte específico ficam fora da pauta.",
-      "status": "Publicada (DOU de 28/12); em vigor",
-      "impacto": "baixo",
-      "link": "https://www.in.gov.br/en/web/dou/-/portaria-comac-n-102-de-22-de-dezembro-de-2026-752673855"
-    },
-    {
-      "id": "rfb-ade-corat-185-2026-agenda-tributaria-janeiro",
-      "data": "2026-12-28",
-      "cat": "Obrigações",
-      "orgao": "Receita Federal · Corat",
-      "titulo": "ADE Corat 185/2026 divulga a Agenda Tributária de janeiro de 2027",
-      "resumo": "O ato traz, em anexo, o calendário de janeiro de 2027 para o pagamento de tributos federais e a entrega de declarações, demonstrativos e documentos exigidos pela Receita. As datas valem sem prejuízo do que a legislação de cada tributo ou obrigação acessória estabelecer.",
-      "status": "Publicado (DOU de 28/12)",
-      "impacto": "baixo",
-      "link": "https://www.in.gov.br/en/web/dou/-/ato-declaratorio-executivo-corat-n-185-de-24-de-dezembro-de-2026-752693811"
-    },
-    {
       "id": "dfe-nt-2027-001-valor-final-cte-nf3e",
       "data": "2026-12-23",
       "cat": "Obrigações",
@@ -56,17 +56,6 @@ window.PAINEL = {
       "status": "Publicadas (v1.00, dezembro de 2026); teste em 8/2 e produção em 1/3/2027",
       "impacto": "medio",
       "link": "https://www.reformatributaria.com/documentos-fiscais/nf3e-conta-de-luz-preco-final-ibs-cbs/"
-    },
-    {
-      "id": "stf-adi-sergipe-fecep-adicional-icms-lei-9177",
-      "data": "2026-12-26",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário (sessão virtual)",
-      "titulo": "STF derruba adicional de ICMS do fundo de pobreza de Sergipe cobrado em 2023 e exige lista de produtos em lei",
-      "resumo": "Em ação da OAB contra a Lei 9.177/2023 de Sergipe, o Plenário decidiu, por unanimidade, que o adicional de 1 ponto no ICMS não podia ser exigido de abril a dezembro de 2023, por desrespeito às anterioridades. Também fixou que os itens supérfluos sujeitos ao adicional devem constar de lei, e não de decreto, a partir de 1/1/2027.",
-      "status": "Julgado; divulgado em 26/12. Ações e processos pendentes ficam ressalvados",
-      "impacto": "baixo",
-      "link": "https://conjur.com.br/2026-dez-26/stf-invalida-regras-de-sergipe-sobre-adicional-de-icms-para-combate-a-pobreza/"
     },
     {
       "id": "stj-tema-1487-fundeb-contribuicao-patronal",
@@ -102,17 +91,6 @@ window.PAINEL = {
       "link": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/"
     },
     {
-      "id": "gecex-resolucao-1012-2026-imposto-exportacao-petroleo",
-      "data": "2026-12-24",
-      "cat": "Leis e decretos",
-      "orgao": "Camex · Gecex",
-      "titulo": "Resolução Gecex 1.012/2026 prorroga por 60 dias o imposto de exportação de 12% sobre petróleo bruto",
-      "resumo": "O Comitê-Executivo da Camex estendeu por sessenta dias a alíquota de 12% do imposto sobre a exportação de óleos brutos de petróleo ou de minerais betuminosos (posição 2709 da NCM), criada pela Resolução Gecex 938/2026. A prorrogação passa a valer em 1/1/2027.",
-      "status": "Publicada (DOU de 24/12); em vigor em 1/1/2027",
-      "impacto": "baixo",
-      "link": "https://www.in.gov.br/web/dou/-/resolucao-gecex-n-1.012-de-23-de-dezembro-de-2026-752630450"
-    },
-    {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
       "data": "2026-12-23",
       "cat": "Receita Federal",
@@ -122,17 +100,6 @@ window.PAINEL = {
       "status": "Divulgado em 23/12; ajustes nos atos normativos prometidos para os próximos dias",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
-    },
-    {
-      "id": "rfb-pnct-2027-manifestacoes-tecnicas-formulario",
-      "data": "2026-12-24",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal",
-      "titulo": "PNCT 2027: Receita abre formulário para manifestações técnicas de conformidade sobre a CBS",
-      "resumo": "Entidades de categorias econômicas que indicam representantes dos contribuintes nos órgãos de julgamento do IBS e da CBS e o Conselho Federal de Contabilidade podem enviar à Receita ou ao CGIBS, por processo digital, dúvidas relevantes de interpretação da legislação. O material pode embasar normas e orientações.",
-      "status": "Formulário disponível desde 24/12",
-      "impacto": "baixo",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-abre-canal-para-receber-manifestacoes-tecnicas-de-conformidade-no-ambito-do-pnct-2027"
     },
     {
       "id": "cgibs-ato-conjunto-27-2026-documentos-fiscais-marco",
@@ -852,6 +819,26 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-29",
+      "fonte": "jota.info",
+      "chamada": "STJ libera dedução no IRPJ de bônus e verbas variáveis pagos a administradores contratados"
+    },
+    {
+      "data": "2026-12-29",
+      "fonte": "contabeis.com.br",
+      "chamada": "Contrato de primeiro emprego: como calcular o FGTS reduzido e o limite de vagas da nova lei"
+    },
+    {
+      "data": "2026-12-29",
+      "fonte": "conjur.com.br",
+      "chamada": "TJ-SP dispensa laudo oficial para isenção de IR de aposentada com câncer"
+    },
+    {
+      "data": "2026-12-29",
+      "fonte": "jota.info",
+      "chamada": "Liminares barram uso do Natal e do Ano Novo como folga semanal na escala 5x2"
+    },
+    {
+      "data": "2026-12-29",
       "fonte": "migalhas.com.br",
       "chamada": "Receita mantém aberta até 28/2 a regularização do CNPJ técnico de autônomos e produtores"
     },
@@ -859,6 +846,11 @@ window.PAINEL = {
       "data": "2026-12-29",
       "fonte": "conjur.com.br",
       "chamada": "Artigo: corte de 10% previsto na EC 143 não se estende automaticamente às emendas estaduais"
+    },
+    {
+      "data": "2026-12-28",
+      "fonte": "jota.info",
+      "chamada": "Cide-Digital pode tratar concorrentes de forma desigual e acabar na Justiça, dizem especialistas"
     },
     {
       "data": "2026-12-28",
@@ -874,31 +866,6 @@ window.PAINEL = {
       "data": "2026-12-28",
       "fonte": "conjur.com.br",
       "chamada": "MTE promete dupla visita antes de autuar empresas pela nova escala 5x2 e prepara manual"
-    },
-    {
-      "data": "2026-12-28",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo contesta o prazo de 120 dias para capitalizar Afac, ainda invocado em casos no Carf"
-    },
-    {
-      "data": "2026-12-27",
-      "fonte": "migalhas.com.br",
-      "chamada": "STJ julgará em repetitivo a contribuição patronal sobre o rateio do Fundeb aos professores"
-    },
-    {
-      "data": "2026-12-26",
-      "fonte": "migalhas.com.br",
-      "chamada": "OAB questiona no STF as regras da EC 143 para precatórios e benefícios do INSS"
-    },
-    {
-      "data": "2026-12-26",
-      "fonte": "conjur.com.br",
-      "chamada": "TRF-1: seguro garantia em execução fiscal só é liquidado após o trânsito em julgado"
-    },
-    {
-      "data": "2026-12-25",
-      "fonte": "conjur.com.br",
-      "chamada": "STJ: óleo de soja destinado a biodiesel também tem alíquota zero de PIS e Cofins"
     }
   ]
 };
