@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-29T13:40:00-03:00",
-  "proxima": "2026-12-29T16:00:00-03:00",
+  "atualizado": "2026-12-29T16:09:00-03:00",
+  "proxima": "2026-12-29T17:40:00-03:00",
   "itens": [
+    {
+      "id": "rfb-orientacao-habilitacao-exportadoras-suspensao-ibs-cbs",
+      "data": "2026-12-29",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "Receita orienta a habilitação de exportadoras para comprar com suspensão de IBS e CBS; OEA tem habilitação automática",
+      "resumo": "Comerciais exportadoras certificadas como OEA até 31/12/2026, com patrimônio líquido de R$ 1 milhão ou mais, ficam habilitadas de 1/1 a 31/3/2027 sem pedido; depois, só com requerimento, aceito desde 1/1. Indústria que exporta mais de 30% da receita e compra produto agropecuário in natura dispensa o OEA, mas precisa requerer (Ato Conjunto 24/2026).",
+      "status": "Divulgado em 29/12; habilitação automática até 31/3/2027; requerimentos a partir de 1/1/2027",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-orienta-empresas-exportadoras-sobre-habilitacao-para-suspensao-do-ibs-e-da-cbs"
+    },
     {
       "id": "stj-2t-resp-2288778-remuneracao-variavel-irpj",
       "data": "2026-12-15",
@@ -632,6 +643,10 @@ window.PAINEL = {
       "txt": "e-BEF: confirmação anual dos beneficiários finais por quem já estava obrigado em 2026 (IN RFB 2.290/2025)"
     },
     {
+      "data": "2026-12-31",
+      "txt": "Comerciais exportadoras: certificação OEA obtida até esta data garante a habilitação automática à suspensão de IBS/CBS de 1/1 a 31/3/2027"
+    },
+    {
       "data": "2027-01-01",
       "txt": "IRRF de 5% sobre LCI, LCA, CRI, CRA e LIG emitidos a partir desta data (Lei 15.588)"
     },
@@ -788,6 +803,10 @@ window.PAINEL = {
       "txt": "Dirbi de janeiro de 2027, já com os 38 novos itens e a CBS (IN RFB 2.353)"
     },
     {
+      "data": "2027-03-31",
+      "txt": "Comerciais exportadoras com OEA: fim da habilitação automática à suspensão de IBS/CBS; depois, só com requerimento à Receita"
+    },
+    {
       "data": "2027-04-01",
       "txt": "Cide-Digital e CSLL de 25% para bancos passam a valer (Lei 15.588)"
     },
@@ -817,6 +836,11 @@ window.PAINEL = {
     }
   ],
   "portais": [
+    {
+      "data": "2026-12-29",
+      "fonte": "fenacon.org.br",
+      "chamada": "Fenacon e CFC pedem à Receita e ao CGIBS ajuste das normas ao novo calendário da reforma"
+    },
     {
       "data": "2026-12-29",
       "fonte": "jota.info",
@@ -856,11 +880,6 @@ window.PAINEL = {
       "data": "2026-12-28",
       "fonte": "migalhas.com.br",
       "chamada": "Turma recursal de MS aceita crédito judicial comprado de terceiro para quitar débito federal"
-    },
-    {
-      "data": "2026-12-28",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo: LC 224, EC 143 e súmula do STF apertam o controle sobre renúncias de receita"
     },
     {
       "data": "2026-12-28",
