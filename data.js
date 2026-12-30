@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-30T10:09:00-03:00",
-  "proxima": "2026-12-30T13:30:00-03:00",
+  "atualizado": "2026-12-30T13:40:00-03:00",
+  "proxima": "2026-12-30T16:00:00-03:00",
   "itens": [
     {
       "id": "confaz-ato-declaratorio-33-2026-ratificacao-203-reuniao",
@@ -742,6 +742,10 @@ window.PAINEL = {
       "txt": "Imposto de exportação de 12% sobre petróleo bruto: começa a prorrogação de 60 dias (Resolução Gecex 1.012)"
     },
     {
+      "data": "2027-01-01",
+      "txt": "Receitanet: transmissão de arquivos suspensa da 0h de 1/1 às 8h de 4/1/2027, para manutenção (aviso da Receita de 30/12)"
+    },
+    {
       "data": "2027-01-04",
       "txt": "NF-e e NFC-e: implantação da tabela cClassTrib v1.80 (Informe Técnico 2025.002)"
     },
@@ -898,6 +902,21 @@ window.PAINEL = {
     {
       "data": "2026-12-30",
       "fonte": "conjur.com.br",
+      "chamada": "STJ: venda de participação societária no lucro presumido tem presunção de 32% no IRPJ e na CSLL"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "reformatributaria.com",
+      "chamada": "Recusa, perda e devolução de mercadoria: o que muda nas notas com o Ajuste SINIEF 49 em janeiro"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "migalhas.com.br",
+      "chamada": "JCP ou dividendos: artigo refaz a conta das holdings diante da reforma do consumo"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "conjur.com.br",
       "chamada": "Artigo cobra regras processuais para as disputas de IBS e CBS antes do início da cobrança"
     },
     {
@@ -913,6 +932,11 @@ window.PAINEL = {
     {
       "data": "2026-12-29",
       "fonte": "migalhas.com.br",
+      "chamada": "IBS e CBS na importação: artigo alerta para novos custos e procedimentos aduaneiros"
+    },
+    {
+      "data": "2026-12-29",
+      "fonte": "migalhas.com.br",
       "chamada": "Aluguel em 2027: quando a pessoa física passa a dever IBS e CBS e precisa de CNPJ"
     },
     {
@@ -924,26 +948,6 @@ window.PAINEL = {
       "data": "2026-12-29",
       "fonte": "jota.info",
       "chamada": "STJ libera dedução no IRPJ de bônus e verbas variáveis pagos a administradores contratados"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "contabeis.com.br",
-      "chamada": "Contrato de primeiro emprego: como calcular o FGTS reduzido e o limite de vagas da nova lei"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "jota.info",
-      "chamada": "Liminares barram uso do Natal e do Ano Novo como folga semanal na escala 5x2"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "migalhas.com.br",
-      "chamada": "Receita mantém aberta até 28/2 a regularização do CNPJ técnico de autônomos e produtores"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "conjur.com.br",
-      "chamada": "Justiça dispensa laudo oficial e aceita exames para isentar de IR paciente com câncer"
     }
   ]
 };
