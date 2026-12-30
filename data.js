@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-30T13:40:00-03:00",
-  "proxima": "2026-12-30T16:00:00-03:00",
+  "atualizado": "2026-12-30T16:10:00-03:00",
+  "proxima": "2026-12-30T17:40:00-03:00",
   "itens": [
+    {
+      "id": "pgfn-rfb-transacao-individual-gpa-2026-12-30",
+      "data": "2026-12-30",
+      "cat": "PGFN",
+      "orgao": "PGFN · Receita Federal",
+      "titulo": "PGFN e Receita fecham transação individual de R$ 10,24 bilhões com o Grupo Pão de Açúcar",
+      "resumo": "O acordo encerra disputas de mais de 20 anos, como ágio no IRPJ/CSLL e glosas de créditos de PIS, Cofins e IPI. O desconto médio de 61% recai só sobre multa, juros e encargos. O saldo de cerca de R$ 4 bilhões será pago com R$ 2,5 bilhões em até 85 parcelas e R$ 1,55 bilhão em prejuízo fiscal e base negativa de CSLL.",
+      "status": "Acordo celebrado em 30/12 (notícia da PGFN)",
+      "impacto": "medio",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-firma-transacao-tributaria-historica-com-grupo-pao-de-acucar-e-encerra-litigios-de-mais-de-duas-decadas"
+    },
     {
       "id": "confaz-ato-declaratorio-33-2026-ratificacao-203-reuniao",
       "data": "2026-12-29",
@@ -901,6 +912,11 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-30",
+      "fonte": "reformatributaria.com",
+      "chamada": "Balanço de dezembro: portal resume os 26 atos e portarias do Fisco sobre IBS e CBS"
+    },
+    {
+      "data": "2026-12-30",
       "fonte": "conjur.com.br",
       "chamada": "STJ: venda de participação societária no lucro presumido tem presunção de 32% no IRPJ e na CSLL"
     },
@@ -928,11 +944,6 @@ window.PAINEL = {
       "data": "2026-12-30",
       "fonte": "reformatributaria.com",
       "chamada": "Advogados veem risco de litígio na largada da reforma e recomendam rever contratos"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "migalhas.com.br",
-      "chamada": "IBS e CBS na importação: artigo alerta para novos custos e procedimentos aduaneiros"
     },
     {
       "data": "2026-12-29",
