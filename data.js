@@ -1,7 +1,18 @@
 window.PAINEL = {
-  "atualizado": "2026-12-30T16:10:00-03:00",
-  "proxima": "2026-12-30T17:40:00-03:00",
+  "atualizado": "2026-12-30T17:44:00-03:00",
+  "proxima": "2026-12-31T08:00:00-03:00",
   "itens": [
+    {
+      "id": "rfb-cgibs-comunicado-split-payment-gradual-2026-12-30",
+      "data": "2026-12-30",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal · CGIBS",
+      "titulo": "Comunicado RFB/CGIBS: split payment começa de forma gradual em 2027, opcional e só entre empresas",
+      "resumo": "A primeira etapa do split payment será implantada aos poucos a partir de 2027, com conclusão prevista para 2028, opcional e restrita a operações entre empresas. A expectativa é de oferta pelos grandes bancos no 2º semestre de 2027. O início da cobrança em 1/3/2027 e o direito a crédito não mudam: valem as demais formas de extinção do débito.",
+      "status": "Divulgado em 30/12; implantação por etapas até 2028",
+      "impacto": "alto",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs"
+    },
     {
       "id": "pgfn-rfb-transacao-individual-gpa-2026-12-30",
       "data": "2026-12-30",
@@ -922,6 +933,11 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-30",
+      "fonte": "conjur.com.br",
+      "chamada": "ITCMD e holdings familiares: artigo calcula o custo de antecipar a sucessão"
+    },
+    {
+      "data": "2026-12-30",
       "fonte": "reformatributaria.com",
       "chamada": "Recusa, perda e devolução de mercadoria: o que muda nas notas com o Ajuste SINIEF 49 em janeiro"
     },
@@ -954,11 +970,6 @@ window.PAINEL = {
       "data": "2026-12-29",
       "fonte": "fenacon.org.br",
       "chamada": "Fenacon e CFC pedem à Receita e ao CGIBS ajuste das normas ao novo calendário da reforma"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "jota.info",
-      "chamada": "STJ libera dedução no IRPJ de bônus e verbas variáveis pagos a administradores contratados"
     }
   ]
 };
