@@ -1,7 +1,51 @@
 window.PAINEL = {
-  "atualizado": "2026-12-29T17:46:00-03:00",
-  "proxima": "2026-12-30T08:00:00-03:00",
+  "atualizado": "2026-12-30T08:24:00-03:00",
+  "proxima": "2026-12-30T10:00:00-03:00",
   "itens": [
+    {
+      "id": "cgibs-ato-conjunto-29-2026-aliquotas-2027",
+      "data": "2026-12-29",
+      "cat": "CGIBS",
+      "orgao": "Receita Federal · CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 29/2026 fixa as alíquotas de 2027: CBS com 0,1 ponto a menos e IBS de 0,1%",
+      "resumo": "Para fatos geradores de 2027, a CBS é a alíquota da lei específica (ou a referência de 10,5%) menos 0,1 ponto, e o IBS é de 0,05% estadual e 0,05% municipal. Fixa as alíquotas agregadas de serviços financeiros (10,85%), incorporação no regime especial (2,08%) e loteamento e locação de imóveis (3,65%). Compras públicas têm redutor de 39,7%.",
+      "status": "Publicado (DOU extra de 29/12); vale para fatos geradores de 2027",
+      "impacto": "alto",
+      "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155521"
+    },
+    {
+      "id": "cgibs-ato-conjunto-28-2026-conformidade-jan-fev",
+      "data": "2026-12-29",
+      "cat": "CGIBS",
+      "orgao": "Receita Federal · CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 28/2026 estende o Programa de Conformidade a janeiro e fevereiro de 2027",
+      "resumo": "As regras do Programa Nacional de Conformidade Tributária (Ato Conjunto 5/2026) passam a valer também de 1/1 a 28/2/2027, enquanto durar o acordo homologado no STF que adiou a cobrança de IBS e CBS. O prazo para corrigir as inconsistências comunicadas pelo fisco fica fixado em 28/2/2027.",
+      "status": "Publicado (DOU extra de 29/12); em vigor",
+      "impacto": "alto",
+      "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155524"
+    },
+    {
+      "id": "cgsn-resolucao-200-2026-suspensao-reforma-simples",
+      "data": "2026-12-29",
+      "cat": "Simples e ISS",
+      "orgao": "CGSN",
+      "titulo": "Resolução CGSN 200/2026 suspende em janeiro e fevereiro as mudanças do Simples ligadas ao IBS e à CBS",
+      "resumo": "De 1/1 a 28/2/2027 ficam sem efeito os dispositivos das Resoluções 186, 190, 196 e 199 que mudam a tributação por causa do IBS e da CBS; vale a sistemática de 31/12/2026, inclusive anexos, RBT12 e repartição. A opção pelo regime regular continua válida, mas só produz efeitos depois. Fim do regime de caixa e sublimite único não são suspensos.",
+      "status": "Publicada (DOU extra de 29/12); em vigor",
+      "impacto": "alto",
+      "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155520"
+    },
+    {
+      "id": "in-rfb-2357-2026-in-2110-previdenciaria",
+      "data": "2026-12-29",
+      "cat": "Previdenciário",
+      "orgao": "Receita Federal",
+      "titulo": "IN RFB 2.357/2026 atualiza as normas previdenciárias: 15 dias antes do auxílio-doença ficam fora da base",
+      "resumo": "Altera a IN 2.110/2022. Passam a constar como fora da base de cálculo a remuneração dos 15 primeiros dias antes do auxílio por incapacidade temporária, o auxílio-inclusão e a Bolsa-Atleta. Produtor rural pessoa física sem CNPJ não deve salário-educação. A retribuição da Receita sobre parte das contribuições de terceiros vai de 3,5% a 7% em 2027.",
+      "status": "Publicada (DOU extra de 29/12); em vigor",
+      "impacto": "medio",
+      "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155522"
+    },
     {
       "id": "rfb-orientacao-habilitacao-exportadoras-suspensao-ibs-cbs",
       "data": "2026-12-29",
@@ -102,24 +146,13 @@ window.PAINEL = {
       "link": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/"
     },
     {
-      "id": "stf-adi-7660-custas-judiciais-valor-da-causa",
-      "data": "2026-12-15",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário (sessão virtual)",
-      "titulo": "STF: custas judiciais podem ser calculadas sobre o valor da causa, desde que a lei fixe piso e teto (ADI 7.660)",
-      "resumo": "Por unanimidade, o Plenário julgou improcedente a ação da OAB contra a lei do Maranhão que reajustou as custas forenses. O relator, ministro Gilmar Mendes, reafirmou que custas são taxa e que o cálculo sobre o valor da causa é válido quando há limites mínimo e máximo; também manteve a cobrança na homologação de acordos pré-processuais.",
-      "status": "Julgado em sessão virtual encerrada em 15/12; pedido improcedente",
-      "impacto": "baixo",
-      "link": "https://www.migalhas.com.br/quentes/471279/stf-custas-podem-seguir-valor-da-causa-desde-que-haja-limites"
-    },
-    {
       "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
       "data": "2026-12-23",
       "cat": "Receita Federal",
       "orgao": "Receita Federal · CGIBS",
       "titulo": "Comunicado RFB/CGIBS: notas seguem com destaque de CBS e IBS em janeiro e fevereiro, como teste e sem cobrança",
       "resumo": "Mantido o cronograma de documentos fiscais: desde 1/1/2027, destaque de CBS de 10,4% e IBS de 0,1%, sem recolhimento até 28/2; o Simples fora do regime regular não precisa destacar. O Programa de Conformidade de 2026 será prorrogado até essa data, e créditos de PIS/Cofins de janeiro e fevereiro poderão abater a CBS desde março.",
-      "status": "Divulgado em 23/12; ajustes nos atos normativos prometidos para os próximos dias",
+      "status": "Divulgado em 23/12; em 29/12 saíram os Atos Conjuntos 28 e 29 e a Resolução CGSN 200; outros ajustes podem vir",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
     },
@@ -207,7 +240,7 @@ window.PAINEL = {
       "orgao": "CGSN",
       "titulo": "Resolução CGSN 199/2026 ajusta o Simples para 2027: dedução de IBS e CBS já recolhidos e novo Anexo V",
       "resumo": "Altera as Resoluções 140 e 196. Os recolhimentos de IBS e CBS do art. 45-B devem ser informados no PGDAS-D do período da operação, para dedução. Quem sai do Simei ou tem a opção efetivada com atraso em 2027 usa a 1ª faixa até informar receita e folha. Há novo Anexo V para 2027 e 2028, e o acesso via gov.br só será exigido em 5/4/2027.",
-      "status": "Publicada (DOU de 22/12); efeitos em 1/1/2027",
+      "status": "Publicada (DOU de 22/12); parte ligada ao IBS e à CBS suspensa até 28/2/2027 pela Resolução CGSN 200",
       "impacto": "alto",
       "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155314"
     },
@@ -581,7 +614,7 @@ window.PAINEL = {
       "orgao": "Receita Federal",
       "titulo": "Editais de Transação RFB 9 e 10/2026: adesão para débitos em discussão administrativa termina em 30/12",
       "resumo": "A Receita prorrogou até 30/12/2026 a adesão aos dois editais de julho. O nº 9 (contencioso de até R$ 50 milhões) dá desconto sobre multas, juros e encargos conforme a capacidade de pagamento. O nº 10 (pequeno valor, até 60 salários mínimos) vale para pessoa física, MEI, ME e EPP. Encerram às 23h59 e às 20h59, respectivamente.",
-      "status": "Adesão aberta até 30/12",
+      "status": "Adesão termina hoje, 30/12 (às 23h59 e às 20h59)",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro"
     },
@@ -595,24 +628,9 @@ window.PAINEL = {
       "status": "Adesão aberta",
       "impacto": "alto",
       "link": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026"
-    },
-    {
-      "id": "pgfn-rfb-edital-conjunto-4-2026-irrf-inr",
-      "data": "2026-09-04",
-      "cat": "PGFN",
-      "orgao": "PGFN + RFB",
-      "titulo": "Edital Conjunto PGFN/RFB 4/2026: transação de IRRF de investidor não residente até 29/12",
-      "resumo": "Transação por adesão no contencioso sobre IRRF em ganho de capital e outros rendimentos de investidor não residente. Descontos de 25% a 65% conforme o número de parcelas e uso de prejuízo fiscal para até 30% do saldo. Adesão até 19h de 29/12/2026.",
-      "status": "Adesão termina hoje, 29/12, às 19h",
-      "impacto": "alto",
-      "link": "https://rotadajurisprudencia.com.br/wp-content/uploads/2026/09/EDITAL-DE-TRANSACAO-CONJUNTO-PGFN_RFB-No-4_2026.pdf"
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-29",
-      "txt": "Adesão ao Edital Conjunto PGFN/RFB 4/2026 até 19h"
-    },
     {
       "data": "2026-12-30",
       "txt": "PGFN: último dia para pagar as guias de dezembro (DARF, DAS, DAE e GPS); em 31/12 não há adesão a editais, parcelamento nem emissão de guias"
@@ -636,10 +654,6 @@ window.PAINEL = {
     {
       "data": "2026-12-30",
       "txt": "Lucro Real: destinação de parte do IRPJ a fundos da criança e do idoso até o último expediente bancário de dezembro"
-    },
-    {
-      "data": "2026-12-31",
-      "txt": "Programa Nacional de Conformidade (IBS/CBS): retificar inconsistências (RFB e CGIBS anunciaram prorrogação até 28/2/2027; ato a publicar)"
     },
     {
       "data": "2026-12-31",
@@ -802,6 +816,14 @@ window.PAINEL = {
       "txt": "Comerciais exportadoras: habilitação para a suspensão de CBS/IBS; CNPJ técnico: regularizar o cadastro (comunicado RFB/CGIBS)"
     },
     {
+      "data": "2027-02-28",
+      "txt": "Programa Nacional de Conformidade (IBS/CBS): último dia para retificar as inconsistências comunicadas pelo fisco (AC 28/2026)"
+    },
+    {
+      "data": "2027-02-28",
+      "txt": "Simples Nacional: termina a suspensão das mudanças ligadas ao IBS e à CBS (Resolução CGSN 200)"
+    },
+    {
       "data": "2027-03-01",
       "txt": "Cashback da CBS: devolução vale para compras e serviços a partir de março (comunicado RFB/CGIBS de 23/12)"
     },
@@ -852,9 +874,24 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-30",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo cobra regras processuais para as disputas de IBS e CBS antes do início da cobrança"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo questiona a cobrança de PIS e Cofins em janeiro e fevereiro após o adiamento da CBS"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "reformatributaria.com",
+      "chamada": "Advogados veem risco de litígio na largada da reforma e recomendam rever contratos"
+    },
+    {
       "data": "2026-12-29",
       "fonte": "migalhas.com.br",
-      "chamada": "STF valida custas judiciais atreladas ao valor da causa quando a lei fixa limites"
+      "chamada": "Aluguel em 2027: quando a pessoa física passa a dever IBS e CBS e precisa de CNPJ"
     },
     {
       "data": "2026-12-29",
@@ -873,11 +910,6 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-29",
-      "fonte": "conjur.com.br",
-      "chamada": "TJ-SP dispensa laudo oficial para isenção de IR de aposentada com câncer"
-    },
-    {
-      "data": "2026-12-29",
       "fonte": "jota.info",
       "chamada": "Liminares barram uso do Natal e do Ano Novo como folga semanal na escala 5x2"
     },
@@ -885,16 +917,6 @@ window.PAINEL = {
       "data": "2026-12-29",
       "fonte": "migalhas.com.br",
       "chamada": "Receita mantém aberta até 28/2 a regularização do CNPJ técnico de autônomos e produtores"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo: corte de 10% previsto na EC 143 não se estende automaticamente às emendas estaduais"
-    },
-    {
-      "data": "2026-12-28",
-      "fonte": "jota.info",
-      "chamada": "Cide-Digital pode tratar concorrentes de forma desigual e acabar na Justiça, dizem especialistas"
     },
     {
       "data": "2026-12-28",
