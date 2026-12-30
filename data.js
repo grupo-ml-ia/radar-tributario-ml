@@ -1,7 +1,29 @@
 window.PAINEL = {
-  "atualizado": "2026-12-30T08:24:00-03:00",
-  "proxima": "2026-12-30T10:00:00-03:00",
+  "atualizado": "2026-12-30T10:09:00-03:00",
+  "proxima": "2026-12-30T13:30:00-03:00",
   "itens": [
+    {
+      "id": "confaz-ato-declaratorio-33-2026-ratificacao-203-reuniao",
+      "data": "2026-12-29",
+      "cat": "CONFAZ",
+      "orgao": "CONFAZ",
+      "titulo": "Ato Declaratório CONFAZ 33/2026 ratifica 13 convênios ICMS da 203ª Reunião Ordinária",
+      "resumo": "Ficam ratificados em âmbito nacional os Convênios ICMS 147 a 156, 159, 160 e 162/26, aprovados em 4/12. Entre eles há autorizações de remissão e anistia (148 e 150), de dispensa de constituição de créditos (153) e de isenção para barras de apoio a pessoas com deficiência (160). A aplicação em cada estado depende de ato local.",
+      "status": "Publicado (DOU extra de 29/12)",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/web/dou/-/ato-declaratorio-n-33-de-28-de-dezembro-de-2026-753086976"
+    },
+    {
+      "id": "lei-15621-2026-copa-feminina-2027-medidas-tributarias",
+      "data": "2026-12-30",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "Lei 15.621/2026 concede isenções de tributos federais para a Copa do Mundo Feminina de 2027",
+      "resumo": "Isenta de IRPJ, IRRF, IOF, CSLL, PIS/Cofins e Cides a FIFA, suas subsidiárias, a CBF e os prestadores de serviços ligados aos eventos, além de tributos federais na importação e de IPI nas compras internas. O benefício depende de habilitação na Receita e vale até 2028 ou 2029, conforme o beneficiário.",
+      "status": "Sancionada (DOU de 30/12); em vigor",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/web/dou/-/lei-n-15.621-de-29-de-dezembro-de-2026-753324142"
+    },
     {
       "id": "cgibs-ato-conjunto-29-2026-aliquotas-2027",
       "data": "2026-12-29",
@@ -565,14 +587,14 @@ window.PAINEL = {
     },
     {
       "id": "pl-2331-2022-condecine-streaming",
-      "data": "2026-12-09",
-      "cat": "Congresso",
-      "orgao": "Senado Federal",
-      "titulo": "PL 2.331/2022 (Condecine sobre serviços de streaming) é aprovado e segue para sanção",
-      "resumo": "O Senado aprovou o projeto em 9/12 e o enviou à sanção presidencial. O texto trata da cobrança da Condecine sobre plataformas de vídeo sob demanda. Alíquotas e início da cobrança devem ser conferidos no texto sancionado.",
-      "status": "Aguardando sanção (prazo até 6/1/2027)",
+      "data": "2026-12-29",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "Lei 15.616/2026 cria a Condecine do streaming: até 3% da receita de vídeo sob demanda, com vigência em um ano",
+      "resumo": "Sancionado com vetos o PL 2.331/2022. A contribuição incide sobre a receita bruta anual, com alíquotas progressivas de até 3% para vídeo sob demanda e TV por internet e de até 0,8% para plataformas de compartilhamento; até 60% pode ser deduzido com gastos de licenciamento de conteúdo brasileiro independente. Foi vetada a atribuição de lançamento e cobrança à Ancine.",
+      "status": "Sancionada com vetos (DOU extra de 29/12); entra em vigor um ano após a publicação",
       "impacto": "medio",
-      "link": "https://www.showmetech.com.br/o-que-e-cide-digital-big-techs/"
+      "link": "https://www.in.gov.br/web/dou/-/lei-n-15.616-de-29-de-dezembro-de-2026-753088085"
     },
     {
       "id": "ce-decreto-papai-noel-2026",
@@ -732,10 +754,6 @@ window.PAINEL = {
       "txt": "STF: último dia do regime de plantão (só pedidos urgentes)"
     },
     {
-      "data": "2027-01-06",
-      "txt": "Prazo de sanção do PL 2.331/2022 (Condecine sobre streaming)"
-    },
-    {
       "data": "2027-01-07",
       "txt": "Portaria PGFN 3.603 entra em vigor (aprox.)"
     },
@@ -870,6 +888,10 @@ window.PAINEL = {
     {
       "data": "2027-07-20",
       "txt": "MEI: último vencimento do DAS de janeiro a junho de 2027, que deve ficar em dia para manter o perdão (LC 238)"
+    },
+    {
+      "data": "2027-12-29",
+      "txt": "Condecine do streaming: Lei 15.616 entra em vigor um ano após a publicação (data aprox.)"
     }
   ],
   "portais": [
@@ -919,9 +941,9 @@ window.PAINEL = {
       "chamada": "Receita mantém aberta até 28/2 a regularização do CNPJ técnico de autônomos e produtores"
     },
     {
-      "data": "2026-12-28",
-      "fonte": "migalhas.com.br",
-      "chamada": "Turma recursal de MS aceita crédito judicial comprado de terceiro para quitar débito federal"
+      "data": "2026-12-29",
+      "fonte": "conjur.com.br",
+      "chamada": "Justiça dispensa laudo oficial e aceita exames para isentar de IR paciente com câncer"
     }
   ]
 };
