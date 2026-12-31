@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-31T13:45:00-03:00",
-  "proxima": "2026-12-31T16:00:00-03:00",
+  "atualizado": "2026-12-31T16:10:00-03:00",
+  "proxima": "2026-12-31T17:40:00-03:00",
   "itens": [
     {
       "id": "rfb-portarias-776-778-779-780-2026-jurisdicao-unidades",
@@ -155,6 +155,17 @@ window.PAINEL = {
       "status": "Divulgado em 30/12; implantação por etapas até 2028",
       "impacto": "alto",
       "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-rfb-cgibs"
+    },
+    {
+      "id": "pgfn-consulta-publica-cadastro-fiscal-positivo-regularize-mais",
+      "data": "2026-12-31",
+      "cat": "PGFN",
+      "orgao": "PGFN",
+      "titulo": "PGFN abre consulta pública sobre o Cadastro Fiscal Positivo e o selo Regularize+ para bons pagadores",
+      "resumo": "A minuta cria uma certificação voluntária, pedida no Regularize, em três níveis (prata, ouro e rubi), aberta a pessoas e empresas mesmo sem dívida inscrita. Os benefícios vão de prazo em dobro e suspensão de atos de cobrança a prioridade e análise mais rápida na transação individual. Sugestões até 31/3/2027.",
+      "status": "Consulta aberta até 31/3/2027 (notícia da PGFN de 31/12); regra ainda não editada",
+      "impacto": "medio",
+      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-abre-consulta-publica-para-ouvir-cidadaos-sobre-cadastro-positivo-fiscal"
     },
     {
       "id": "pgfn-rfb-transacao-individual-gpa-2026-12-30",
@@ -854,6 +865,10 @@ window.PAINEL = {
     },
     {
       "data": "2027-03-31",
+      "txt": "PGFN: fim da consulta pública sobre o Cadastro Fiscal Positivo e a certificação Regularize+"
+    },
+    {
+      "data": "2027-03-31",
       "txt": "Comerciais exportadoras com OEA: fim da habilitação automática à suspensão de IBS/CBS; depois, só com requerimento à Receita"
     },
     {
@@ -890,6 +905,11 @@ window.PAINEL = {
     }
   ],
   "portais": [
+    {
+      "data": "2026-12-31",
+      "fonte": "reformatributaria.com",
+      "chamada": "PGFN põe em consulta pública o selo que dará vantagens a quem mantém as dívidas em dia"
+    },
     {
       "data": "2026-12-31",
       "fonte": "conjur.com.br",
@@ -934,11 +954,6 @@ window.PAINEL = {
       "data": "2026-12-30",
       "fonte": "reformatributaria.com",
       "chamada": "Recusa, perda e devolução de mercadoria: o que muda nas notas com o Ajuste SINIEF 49 em janeiro"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "fenacon.org.br",
-      "chamada": "Fenacon e CFC pedem à Receita e ao CGIBS ajuste das normas ao novo calendário da reforma"
     }
   ]
 };
