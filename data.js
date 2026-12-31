@@ -1,7 +1,29 @@
 window.PAINEL = {
-  "atualizado": "2026-12-31T10:10:00-03:00",
-  "proxima": "2026-12-31T13:30:00-03:00",
+  "atualizado": "2026-12-31T13:45:00-03:00",
+  "proxima": "2026-12-31T16:00:00-03:00",
   "itens": [
+    {
+      "id": "rfb-portarias-776-778-779-780-2026-jurisdicao-unidades",
+      "data": "2026-12-31",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "Portarias RFB 776, 778, 779 e 780/2026 redefinem a jurisdição das delegacias da Receita",
+      "resumo": "As Demac têm jurisdição nacional, por tipo de contribuinte ou setor, sobre os maiores contribuintes especiais. As delegacias de risco (Deris) e de fiscalização (Defis) atuam integradas nos demais casos: entre os contribuintes diferenciados, a Defis Fortaleza I fica com calçados, locação, órgãos públicos e saúde; a Fortaleza II, com fraudes estruturadas.",
+      "status": "Publicadas (DOU extra de 30/12 e DOU de 31/12); em vigor desde 30/12",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/web/dou/-/portaria-rfb-n-780-de-29-de-dezembro-de-2026-753413073"
+    },
+    {
+      "id": "dere-ato-tecnico-conjunto-18-2026-versao-1-4-1",
+      "data": "2026-12-30",
+      "cat": "Obrigações",
+      "orgao": "Receita Federal e CGIBS",
+      "titulo": "DeRE: Ato Técnico Conjunto RFB/CGIBS nº 18/2026 aprova a versão 1.4.1 do manual e dos leiautes",
+      "resumo": "Receita e Comitê Gestor aprovaram a versão 1.4.1 do manual de orientação, dos leiautes dos eventos e das regras de validação da Declaração de Regimes Específicos (DeRE), obrigação acessória da CBS e do IBS. Os arquivos ficam nos portais do SPED e do CGIBS; quem entrega a DeRE deve conferir se os sistemas seguem a nova versão.",
+      "status": "Publicado (DOU extra de 30/12); em vigor",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/web/dou/-/ato-tecnico-conjunto-rfb/sufis/cgibs/diretoria-executiva-n-18-de-23-de-dezembro-de-2026-753413375"
+    },
     {
       "id": "rfb-perguntas-respostas-reforma-consumo-2026-12-30",
       "data": "2026-12-31",
@@ -870,23 +892,33 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-31",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo: compra de produtor rural em janeiro e fevereiro segue com crédito de PIS/Cofins"
+    },
+    {
+      "data": "2026-12-31",
+      "fonte": "contabeis.com.br",
+      "chamada": "Último dia do ano: portal lista as obrigações que ainda vencem, como a DOI"
+    },
+    {
+      "data": "2026-12-31",
       "fonte": "migalhas.com.br",
       "chamada": "Retrospectiva: as decisões tributárias do STF e do STJ que marcaram 2026"
     },
     {
       "data": "2026-12-30",
+      "fonte": "conjur.com.br",
+      "chamada": "ITCMD sobre quotas: artigo discute se a base a valor de mercado já vale nos estados"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo defende técnica e cautela ao incluir sócio na execução fiscal"
+    },
+    {
+      "data": "2026-12-30",
       "fonte": "migalhas.com.br",
       "chamada": "Pix em 2027: o que a Receita pode fiscalizar e quando há imposto a pagar"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "migalhas.com.br",
-      "chamada": "Imóveis em 2027: artigo explica o que muda para quem tem, aluga ou vende com a reforma"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "contabeis.com.br",
-      "chamada": "Nota fiscal em 2027: portal resume as mudanças que as empresas precisam acompanhar"
     },
     {
       "data": "2026-12-30",
@@ -902,16 +934,6 @@ window.PAINEL = {
       "data": "2026-12-30",
       "fonte": "reformatributaria.com",
       "chamada": "Recusa, perda e devolução de mercadoria: o que muda nas notas com o Ajuste SINIEF 49 em janeiro"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo cobra regras processuais para as disputas de IBS e CBS antes do início da cobrança"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo questiona a cobrança de PIS e Cofins em janeiro e fevereiro após o adiamento da CBS"
     },
     {
       "data": "2026-12-29",
