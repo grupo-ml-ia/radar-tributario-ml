@@ -1,7 +1,29 @@
 window.PAINEL = {
-  "atualizado": "2026-12-31T08:13:00-03:00",
-  "proxima": "2026-12-31T10:00:00-03:00",
+  "atualizado": "2026-12-31T10:10:00-03:00",
+  "proxima": "2026-12-31T13:30:00-03:00",
   "itens": [
+    {
+      "id": "rfb-perguntas-respostas-reforma-consumo-2026-12-30",
+      "data": "2026-12-31",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "Receita divulga nova edição do Perguntas e Respostas da reforma: estoques, créditos de PIS/Cofins e Simples",
+      "resumo": "A versão de 30/12 responde nove dúvidas sobre a passagem do PIS/Cofins para a CBS: crédito presumido sobre estoques após o adiamento, mercadorias em trânsito no estoque de abertura, uso de créditos antigos com retificação da escrituração e receitas a receber no fim do regime de caixa do Simples. Confirma que a CBS fica fora da receita bruta do lucro presumido.",
+      "status": "Divulgado em 31/12 (versão de 30/12); material de orientação, sem força normativa",
+      "impacto": "medio",
+      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-divulga-novo-perguntas-e-respostas-sobre-a-reforma-tributaria"
+    },
+    {
+      "id": "stf-tema-1113-icms-subvencao-energia-modulacao",
+      "data": "2026-12-30",
+      "cat": "Judiciário",
+      "orgao": "STF · Plenário (Tema 1.113, RE 990.115)",
+      "titulo": "STF modula a tese que afastou o ICMS sobre a subvenção da tarifa social de energia elétrica",
+      "resumo": "Ao acolher em parte os embargos do Estado de São Paulo, o plenário definiu que a tese só vale a partir da publicação da ata do julgamento de mérito. Ficam ressalvados os processos judiciais e administrativos pendentes, e não há restituição para fatos geradores anteriores. Foi rejeitado o pedido de compensação das perdas dos estados pela União.",
+      "status": "Embargos acolhidos em parte (relator Cristiano Zanin); noticiado em 30/12, data da sessão não conferida",
+      "impacto": "medio",
+      "link": "https://www.migalhas.com.br/quentes/471325/stf-limita-efeitos-de-decisao-que-afastou-icms-sobre-subsidio-de-luz"
+    },
     {
       "id": "cgibs-ato-conjunto-30-2026-efeitos-adiamento-stf",
       "data": "2026-12-30",
@@ -858,13 +880,13 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-30",
-      "fonte": "conjur.com.br",
-      "chamada": "ITCMD sobre quotas: artigo discute se a base a valor de mercado já vale nos estados"
+      "fonte": "migalhas.com.br",
+      "chamada": "Imóveis em 2027: artigo explica o que muda para quem tem, aluga ou vende com a reforma"
     },
     {
       "data": "2026-12-30",
-      "fonte": "conjur.com.br",
-      "chamada": "Sócio na execução fiscal: artigo aponta limites e cautelas para a inclusão"
+      "fonte": "contabeis.com.br",
+      "chamada": "Nota fiscal em 2027: portal resume as mudanças que as empresas precisam acompanhar"
     },
     {
       "data": "2026-12-30",
