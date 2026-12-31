@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2026-12-31T16:10:00-03:00",
-  "proxima": "2026-12-31T17:40:00-03:00",
+  "atualizado": "2026-12-31T17:45:00-03:00",
+  "proxima": "2027-01-01T08:00:00-03:00",
   "itens": [
     {
       "id": "rfb-portarias-776-778-779-780-2026-jurisdicao-unidades",
@@ -118,8 +118,8 @@ window.PAINEL = {
       "cat": "Previdenciário",
       "orgao": "Receita Federal",
       "titulo": "IN RFB 2.349/2026 extingue o fator de ajuste na regularização de obra de pessoa física a partir de 1/1/2027",
-      "resumo": "Datada de 10/11 e publicada só em edição extra do DOU de 30/12, a norma revoga o art. 33 e dispositivos correlatos da IN RFB 2.021/2021. Com isso, deixa de existir o fator de ajuste no procedimento de regularização de obras de construção civil sob responsabilidade de pessoa física, o que muda o cálculo da contribuição previdenciária da obra.",
-      "status": "Publicada (DOU extra de 30/12); em vigor em 1/1/2027",
+      "resumo": "A norma revoga o art. 33 e dispositivos correlatos da IN RFB 2.021/2021. O fator de ajuste dispensava a contribuição residual da obra quando a remuneração declarada atingia percentuais mínimos; a Receita aponta uso indevido, com MEI e autônomos no lugar de empregados. A isenção das obras de até 70 m² continua.",
+      "status": "Publicada (DOU extra de 30/12); explicada pela Receita em 31/12; em vigor em 1/1/2027",
       "impacto": "medio",
       "link": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.349-de-10-de-novembro-de-2026-753412338"
     },
@@ -908,6 +908,11 @@ window.PAINEL = {
     {
       "data": "2026-12-31",
       "fonte": "reformatributaria.com",
+      "chamada": "Portal detalha o ato que ajusta as datas da reforma ao adiamento para março"
+    },
+    {
+      "data": "2026-12-31",
+      "fonte": "reformatributaria.com",
       "chamada": "PGFN põe em consulta pública o selo que dará vantagens a quem mantém as dívidas em dia"
     },
     {
@@ -932,18 +937,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-30",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo defende técnica e cautela ao incluir sócio na execução fiscal"
-    },
-    {
-      "data": "2026-12-30",
       "fonte": "migalhas.com.br",
       "chamada": "Pix em 2027: o que a Receita pode fiscalizar e quando há imposto a pagar"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "reformatributaria.com",
-      "chamada": "Balanço de dezembro: portal resume os 26 atos e portarias do Fisco sobre IBS e CBS"
     },
     {
       "data": "2026-12-30",
@@ -954,6 +949,11 @@ window.PAINEL = {
       "data": "2026-12-30",
       "fonte": "reformatributaria.com",
       "chamada": "Recusa, perda e devolução de mercadoria: o que muda nas notas com o Ajuste SINIEF 49 em janeiro"
+    },
+    {
+      "data": "2026-12-29",
+      "fonte": "fenacon.org.br",
+      "chamada": "Fenacon e CFC pedem à Receita e ao Comitê Gestor ajustes nas normas após o adiamento"
     }
   ]
 };
