@@ -1,7 +1,106 @@
 window.PAINEL = {
-  "atualizado": "2026-12-30T17:44:00-03:00",
-  "proxima": "2026-12-31T08:00:00-03:00",
+  "atualizado": "2026-12-31T08:13:00-03:00",
+  "proxima": "2026-12-31T10:00:00-03:00",
   "itens": [
+    {
+      "id": "cgibs-ato-conjunto-30-2026-efeitos-adiamento-stf",
+      "data": "2026-12-30",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 30/2026 ajusta datas ao adiamento: CNPJ da pessoa física só em 1/3/2027",
+      "resumo": "Nos Atos Conjuntos 11, 21, 22 e 23, onde se lê 31/12/2026 e 1/1/2027 passa a valer 28/2 e 1/3/2027, com exceções no AC 11. A inscrição no CNPJ da pessoa física contribuinte de IBS e CBS fica para 1/3/2027. Os prazos das obrigações acessórias não mudam. O saldo a recuperar em 28/2/2027 não será aproveitado nem ressarcido.",
+      "status": "Publicado (DOU extra de 30/12); vale enquanto durar o acordo homologado no STF",
+      "impacto": "alto",
+      "link": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-30-de-30-de-dezembro-de-2026-753415551"
+    },
+    {
+      "id": "cgibs-ato-conjunto-32-2026-oea-postergacao-importacao",
+      "data": "2026-12-30",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 32/2026: importador OEA pode pagar CBS e IBS até o dia 20 do mês seguinte",
+      "resumo": "Empresas certificadas no Programa OEA poderão optar por pagar a CBS e o IBS da importação depois da entrega da mercadoria, até o dia 20 do mês seguinte, na importação definitiva e na compra de bens em entreposto aduaneiro. Exige despacho por DUIMP com enquadramento próprio. Quem atrasar perde a opção até regularizar.",
+      "status": "Publicado (DOU extra de 30/12); em vigor",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-32-de-30-de-dezembro-de-2026-753415658"
+    },
+    {
+      "id": "cgibs-atos-conjuntos-31-33-2026-combustiveis-remessas",
+      "data": "2026-12-30",
+      "cat": "CGIBS",
+      "orgao": "RFB + CGIBS",
+      "titulo": "Atos Conjuntos RFB/CGIBS nº 31 e 33/2026: volume de combustíveis a 20 °C e CBS e IBS nas remessas internacionais",
+      "resumo": "O nº 31 disciplina a conversão do volume de combustíveis líquidos a 20 °C para a base de cálculo e para os documentos fiscais, com fator de correção por estado. O nº 33 define que Correios e empresas de courier cobram do destinatário e recolhem a CBS e o IBS das remessas internacionais, com demonstrativo e comprovante separados por tributo.",
+      "status": "Publicados (DOU extra de 30/12); em vigor",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/ato-conjunto-rfb/cgibs-n-31-de-30-de-dezembro-de-2026-753415635"
+    },
+    {
+      "id": "decreto-13226-2026-gasolina-etanol-pis-cofins-cide",
+      "data": "2026-12-31",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "Decreto 13.226/2026 estende até 31/1/2027 a redução de PIS/Cofins e Cide sobre gasolina e etanol",
+      "resumo": "A Cide da gasolina segue zerada e o coeficiente de redução do PIS/Cofins do etanol hidratado segue em um inteiro até 31/1/2027. Na gasolina, o PIS e a Cofins de janeiro ficam em R$ 17,81 e R$ 82,21 por metro cúbico, cerca de R$ 0,10 por litro. A redução termina em 31/1/2027, salvo nova prorrogação.",
+      "status": "Publicado (DOU de 31/12); em vigor",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/decreto-n-13.226-de-30-de-dezembro-de-2026-753673452"
+    },
+    {
+      "id": "in-rfb-2358-2026-adicional-csll-lucros-exterior",
+      "data": "2026-12-30",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "IN RFB 2.358/2026 cria regra simplificadora permanente no Adicional da CSLL e ajusta lucros no exterior",
+      "resumo": "Inclui na IN 2.228 um teste simplificado de alíquota efetiva: atingidos os 15%, o Adicional da CSLL da jurisdição é zero, para anos fiscais iniciados em 2027. Na IN 1.520, declara, com caráter interpretativo, que consolidação fiscal no exterior não autoriza consolidar lucros de controladas e admite deduzir imposto mínimo doméstico pago lá fora.",
+      "status": "Publicada (DOU extra de 30/12); regra simplificadora vale para anos fiscais a partir de 1/1/2027",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.358-de-30-de-dezembro-de-2026-753415681"
+    },
+    {
+      "id": "rfb-ade-cosit-58-2026-cpc-51",
+      "data": "2026-12-31",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal · Cosit",
+      "titulo": "ADE Cosit 58/2026: CPC 51 não altera a apuração dos tributos federais",
+      "resumo": "A Receita declara que o CPC 51, sobre apresentação das demonstrações contábeis, e a Revisão 28 não trazem critério contábil novo com efeito tributário. Empresas do lucro real e do presumido devem elaborar balanço e DRE conforme a Lei das S.A. e a legislação tributária, seguindo a estrutura do plano de contas referencial.",
+      "status": "Publicado (DOU de 31/12); em vigor",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/ato-declaratorio-executivo-cosit-n-58-de-30-de-dezembro-de-2026-753658626"
+    },
+    {
+      "id": "in-rfb-2349-2026-obra-pessoa-fisica-fator-ajuste",
+      "data": "2026-12-30",
+      "cat": "Previdenciário",
+      "orgao": "Receita Federal",
+      "titulo": "IN RFB 2.349/2026 extingue o fator de ajuste na regularização de obra de pessoa física a partir de 1/1/2027",
+      "resumo": "Datada de 10/11 e publicada só em edição extra do DOU de 30/12, a norma revoga o art. 33 e dispositivos correlatos da IN RFB 2.021/2021. Com isso, deixa de existir o fator de ajuste no procedimento de regularização de obras de construção civil sob responsabilidade de pessoa física, o que muda o cálculo da contribuição previdenciária da obra.",
+      "status": "Publicada (DOU extra de 30/12); em vigor em 1/1/2027",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.349-de-10-de-novembro-de-2026-753412338"
+    },
+    {
+      "id": "chat-resolucao-1-2026-instalacao-comite-harmonizacao",
+      "data": "2026-12-30",
+      "cat": "CGIBS",
+      "orgao": "Comitê de Harmonização (RFB + CGIBS)",
+      "titulo": "Resolução CHAT 1/2026 instala o Comitê de Harmonização das Administrações Tributárias do IBS e da CBS",
+      "resumo": "O comitê previsto na LC 214 foi instalado com quatro titulares da Receita e quatro do Comitê Gestor e teve o regimento interno aprovado. É o colegiado que deve uniformizar a interpretação da legislação comum ao IBS e à CBS. A primeira presidência cabe à Receita, até 28/12/2027, e a vice ao CGIBS.",
+      "status": "Publicada (DOU extra de 30/12)",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/resolucao-chat-n-1-de-28-de-dezembro-de-2026-753413848"
+    },
+    {
+      "id": "confaz-despacho-64-2026-protocolos-icms-163-167",
+      "data": "2026-12-31",
+      "cat": "CONFAZ",
+      "orgao": "CONFAZ",
+      "titulo": "Despacho CONFAZ 64/2026 publica os Protocolos ICMS 163 a 167: sorvetes, autopeças e bebidas quentes",
+      "resumo": "Os protocolos alteram a substituição tributária de sorvetes (Protocolo 20/2005), retiram Minas Gerais dos acordos de autopeças e de bebidas quentes, revogam o Protocolo 96/2009 e incluem Pernambuco no acordo sobre remessas de petróleo e combustíveis para exportação. O Ceará não aparece no texto dos atos.",
+      "status": "Publicado (DOU de 31/12)",
+      "impacto": "baixo",
+      "link": "https://www.in.gov.br/web/dou/-/despacho-n-64-de-30-de-dezembro-de-2026-753639190"
+    },
     {
       "id": "rfb-cgibs-comunicado-split-payment-gradual-2026-12-30",
       "data": "2026-12-30",
@@ -23,17 +122,6 @@ window.PAINEL = {
       "status": "Acordo celebrado em 30/12 (notícia da PGFN)",
       "impacto": "medio",
       "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-firma-transacao-tributaria-historica-com-grupo-pao-de-acucar-e-encerra-litigios-de-mais-de-duas-decadas"
-    },
-    {
-      "id": "confaz-ato-declaratorio-33-2026-ratificacao-203-reuniao",
-      "data": "2026-12-29",
-      "cat": "CONFAZ",
-      "orgao": "CONFAZ",
-      "titulo": "Ato Declaratório CONFAZ 33/2026 ratifica 13 convênios ICMS da 203ª Reunião Ordinária",
-      "resumo": "Ficam ratificados em âmbito nacional os Convênios ICMS 147 a 156, 159, 160 e 162/26, aprovados em 4/12. Entre eles há autorizações de remissão e anistia (148 e 150), de dispensa de constituição de créditos (153) e de isenção para barras de apoio a pessoas com deficiência (160). A aplicação em cada estado depende de ato local.",
-      "status": "Publicado (DOU extra de 29/12)",
-      "impacto": "baixo",
-      "link": "https://www.in.gov.br/web/dou/-/ato-declaratorio-n-33-de-28-de-dezembro-de-2026-753086976"
     },
     {
       "id": "lei-15621-2026-copa-feminina-2027-medidas-tributarias",
@@ -124,17 +212,6 @@ window.PAINEL = {
       "link": "https://www.in.gov.br/web/dou/-/ato-declaratorio-interpretativo-rfb-n-9-de-10-de-dezembro-de-2026-751358944"
     },
     {
-      "id": "lei-15599-2026-afrmm-norte-nordeste",
-      "data": "2026-12-29",
-      "cat": "Leis e decretos",
-      "orgao": "Congresso Nacional",
-      "titulo": "Lei 15.599/2026 prorroga até 8/1/2027 a não incidência do AFRMM em fretes com origem ou destino no Norte e Nordeste",
-      "resumo": "Promulgada após a derrubada do veto total ao PL 1.765/2019. Mantém sem AFRMM, até 8/1/2027, a cabotagem e as navegações fluvial, lacustre e de longo curso com origem ou destino final em porto do Norte ou do Nordeste, o que inclui os portos do Ceará. A extensão até 2032 depende da sanção do PLP 80/2026.",
-      "status": "Promulgada (DOU de 29/12); em vigor",
-      "impacto": "medio",
-      "link": "https://www.in.gov.br/web/dou/-/lei-n-15.599-de-28-de-dezembro-de-2026-753072753"
-    },
-    {
       "id": "confaz-resolucao-79-2026-registro-deposito-ce",
       "data": "2026-12-28",
       "cat": "CONFAZ",
@@ -157,17 +234,6 @@ window.PAINEL = {
       "link": "https://www.reformatributaria.com/documentos-fiscais/nf3e-conta-de-luz-preco-final-ibs-cbs/"
     },
     {
-      "id": "stj-tema-1487-fundeb-contribuicao-patronal",
-      "data": "2026-12-27",
-      "cat": "Previdenciário",
-      "orgao": "STJ · 1ª Seção",
-      "titulo": "STJ vai definir em repetitivo se há contribuição previdenciária patronal sobre o rateio do Fundeb (Tema 1.487)",
-      "resumo": "A 1ª Seção afetou, por unanimidade, o REsp 2.270.423/PE, relatado pela ministra Regina Helena Costa, para decidir se os municípios recolhem a contribuição patronal sobre os valores do rateio ordinário do Fundeb e do Fundef pagos a profissionais da educação. Processos sobre o tema ficam suspensos no país, salvo pedidos urgentes.",
-      "status": "Afetado ao rito dos repetitivos (divulgado em 27/12); processos suspensos; mérito pendente",
-      "impacto": "baixo",
-      "link": "https://www.migalhas.com.br/quentes/470549/stj-decidira-se-rateio-do-fundeb-tera-contribuicao-previdenciaria"
-    },
-    {
       "id": "decreto-13213-2026-salario-paternidade",
       "data": "2026-12-23",
       "cat": "Previdenciário",
@@ -177,28 +243,6 @@ window.PAINEL = {
       "status": "Publicado (DOU extra de 23/12); em vigor em 1/1/2027",
       "impacto": "alto",
       "link": "https://www.in.gov.br/web/dou/-/decreto-n-13.213-de-23-de-dezembro-de-2026-752381433"
-    },
-    {
-      "id": "stf-tema-1113-icms-tarifa-social-modulacao",
-      "data": "2026-12-15",
-      "cat": "Judiciário",
-      "orgao": "STF · Plenário (sessão virtual)",
-      "titulo": "STF modula o Tema 1.113: ICMS fora da subvenção da tarifa social de energia só após a ata do julgamento",
-      "resumo": "Por unanimidade, o Plenário acolheu em parte os embargos de São Paulo no RE 990.115: a decisão que afastou o ICMS sobre a subvenção da tarifa de energia de baixa renda vale a partir da publicação da ata do julgamento de mérito. Ficam ressalvadas as ações e os processos administrativos pendentes, sem restituição de períodos anteriores.",
-      "status": "Embargos acolhidos em parte; efeitos modulados",
-      "impacto": "medio",
-      "link": "https://conjur.com.br/2026-dez-25/stf-modula-efeitos-de-decisao-que-afastou-icms-sobre-tarifa-social-de-energia/"
-    },
-    {
-      "id": "rfb-cgibs-comunicado-conjunto-adiamento-2026-12-23",
-      "data": "2026-12-23",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal · CGIBS",
-      "titulo": "Comunicado RFB/CGIBS: notas seguem com destaque de CBS e IBS em janeiro e fevereiro, como teste e sem cobrança",
-      "resumo": "Mantido o cronograma de documentos fiscais: desde 1/1/2027, destaque de CBS de 10,4% e IBS de 0,1%, sem recolhimento até 28/2; o Simples fora do regime regular não precisa destacar. O Programa de Conformidade de 2026 será prorrogado até essa data, e créditos de PIS/Cofins de janeiro e fevereiro poderão abater a CBS desde março.",
-      "status": "Divulgado em 23/12; em 29/12 saíram os Atos Conjuntos 28 e 29 e a Resolução CGSN 200; outros ajustes podem vir",
-      "impacto": "alto",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs"
     },
     {
       "id": "cgibs-ato-conjunto-27-2026-documentos-fiscais-marco",
@@ -234,28 +278,6 @@ window.PAINEL = {
       "link": "https://www.reformatributaria.com/documentos-fiscais/nfe-nfce-preco-de-gondola-ibs-cbs/"
     },
     {
-      "id": "nfe-it-2025-002-v1-80-nt-2025-002-v1-62",
-      "data": "2026-12-23",
-      "cat": "Obrigações",
-      "orgao": "Portal Nacional da NF-e · ENCAT",
-      "titulo": "NF-e: tabela cClassTrib ganha 9 códigos (IT 2025.002 v1.80) e a NT 2025.002 v1.62 aceita duas alíquotas até 28/2",
-      "resumo": "A versão 1.80 do informe técnico amplia a tabela de classificação tributária do IBS e da CBS, com implantação até 4/1/2027. A versão 1.62 da nota técnica da NF-e ajusta validações ao adiamento: até 28/2/2027 a produção aceita as alíquotas de 2026 e as de 2027, só para teste. Vale repassar ao fornecedor do emissor.",
-      "status": "Publicados em 23/12; cClassTrib v1.80 até 4/1/2027",
-      "impacto": "medio",
-      "link": "https://www.reformatributaria.com/documentos-fiscais/tabela-cclasstrib-ibs-cbs-9-codigos/"
-    },
-    {
-      "id": "mte-portaria-2246-2026-esocial-licenca-paternidade",
-      "data": "2026-12-24",
-      "cat": "Obrigações",
-      "orgao": "Ministério do Trabalho e Emprego",
-      "titulo": "Portaria MTE 2.246/2026 inclui a licença-paternidade nos motivos de afastamento informados no eSocial",
-      "resumo": "A portaria atualiza os Anexos I a III da Portaria Consolidada MTE 1/2025 e passa a listar a licença-paternidade, com antecipações e prorrogações, entre os afastamentos informados pelo eSocial. Vale a partir de 1/1/2027, junto com a ampliação da licença pela Lei 15.371/2026; convém revisar os eventos de afastamento da folha.",
-      "status": "Publicada (DOU extra de 24/12); em vigor em 1/1/2027",
-      "impacto": "medio",
-      "link": "https://www.in.gov.br/web/dou/-/portaria-mte-n-2.246-de-23-de-dezembro-de-2026-752659600"
-    },
-    {
       "id": "acordo-stf-adiamento-cbs-ibs-is-marco-2027",
       "data": "2026-12-21",
       "cat": "Judiciário",
@@ -265,17 +287,6 @@ window.PAINEL = {
       "status": "Homologado em 21/12; referendo no plenário físico, sem data; nova ADI da OAB (8.078) pede adiamento para 2028; mérito pendente",
       "impacto": "alto",
       "link": "https://www.reformatributaria.com/dino-destaque-adiamento-reforma-tributaria-stf/"
-    },
-    {
-      "id": "plp-108-2021-simples-adiado-2027",
-      "data": "2026-12-21",
-      "cat": "Congresso",
-      "orgao": "Câmara dos Deputados · Presidência",
-      "titulo": "Atualização dos limites do Simples Nacional (PLP 108/2021) fica para 2027, diz o presidente da Câmara",
-      "resumo": "Hugo Motta informou em 21/12 que o projeto que atualiza o Simples não será votado neste ano. O trabalho da comissão especial servirá de base para a discussão na próxima legislatura, com a condição de não gerar impacto fiscal.",
-      "status": "Votação adiada para 2027; Câmara em recesso",
-      "impacto": "medio",
-      "link": "https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta"
     },
     {
       "id": "cgsn-resolucao-199-2026-simples-ibs-cbs",
@@ -300,17 +311,6 @@ window.PAINEL = {
       "link": "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/155275"
     },
     {
-      "id": "atc-rfb-cgibs-17-2026-split-payment-documentacao",
-      "data": "2026-12-21",
-      "cat": "CGIBS",
-      "orgao": "RFB (Suara) e CGIBS (Diretoria-Executiva)",
-      "titulo": "Ato Técnico Conjunto RFB/CGIBS nº 17/2026 aprova nova documentação da Plataforma Pública do Split Payment",
-      "resumo": "O ato de 17/12 aprova seis documentos técnicos do split payment da CBS e do IBS: guia introdutório (1.0.0), manual de integração e OpenAPI (1.2.0) e manuais de operações, segurança e tempos (1.1.0). É a referência para a integração de quem vai operar a plataforma; versões seguintes só podem corrigir erros e redação.",
-      "status": "Publicado em 21/12; em vigor",
-      "impacto": "medio",
-      "link": "https://www.reformatributaria.com/tecnologia/split-payment-documentacao-tecnica-ato-17/"
-    },
-    {
       "id": "cgibs-atos-conjuntos-20-21-2026-imoveis",
       "data": "2026-12-22",
       "cat": "CGIBS",
@@ -319,17 +319,6 @@ window.PAINEL = {
       "resumo": "Assinados em 18/12 e divulgados pelo Comitê Gestor em 22/12. O nº 20 manda incorporadoras e loteadoras alocar créditos por empreendimento (CIB-Obra; CNO até lá) e veda crédito sobre contrapartidas do redutor de ajuste. O nº 21 regula o recálculo quando o redutor usou valor estimado: na conclusão da obra e, depois, a cada ano.",
       "status": "Publicados",
       "impacto": "alto",
-      "link": "https://cgibs.gov.br/atos-conjuntos"
-    },
-    {
-      "id": "cgibs-atos-conjuntos-19-22-23-2026",
-      "data": "2026-12-22",
-      "cat": "CGIBS",
-      "orgao": "RFB + CGIBS",
-      "titulo": "Atos Conjuntos RFB/CGIBS nº 19, 22 e 23/2026: importação, automóveis para pessoas com deficiência e seguros",
-      "resumo": "Divulgados em 22/12. O nº 19 inclui taxas do Inmetro, do Exército, da Suframa e de fiscalização agropecuária na base de CBS e IBS da importação. O nº 22 define o laudo e o pedido eletrônico da alíquota zero na compra de automóvel por pessoa com deficiência ou autismo. O nº 23 fixa critérios da base de cálculo em seguros.",
-      "status": "Publicados",
-      "impacto": "medio",
       "link": "https://cgibs.gov.br/atos-conjuntos"
     },
     {
@@ -342,17 +331,6 @@ window.PAINEL = {
       "status": "Anunciado; baixa automática a partir de 1/1/2027",
       "impacto": "medio",
       "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico"
-    },
-    {
-      "id": "pgfn-portaria-3759-2026-suspensao-prazos",
-      "data": "2026-12-18",
-      "cat": "PGFN",
-      "orgao": "PGFN",
-      "titulo": "Portaria PGFN/MF 3.759/2026 suspende prazos de manifestação administrativa de 20/12 a 20/1/2027",
-      "resumo": "Saiu em edição extra do DOU de 18/12. Param de correr os prazos do contribuinte na dívida ativa da União e do FGTS: pedido de revisão de dívida inscrita, oferta antecipada de garantia, impugnações e recursos (inclusive PARR e devedor contumaz) e exigências no Regularize. Parcelas e prazos de adesão a editais de transação não mudam.",
-      "status": "Em vigor; prazos voltam a correr após 20/1/2027",
-      "impacto": "medio",
-      "link": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/portaria-da-pgfn-suspende-prazos-de-manifestacao-administrativa-relacionados-a-divida-ativa-da-uniao-e-do-fgts"
     },
     {
       "id": "stf-psv-art-113-adct-impacto-fiscal",
@@ -375,17 +353,6 @@ window.PAINEL = {
       "status": "Publicadas; efeitos em 1/1/2027",
       "impacto": "alto",
       "link": "https://cgibs.gov.br/portarias-conjuntas"
-    },
-    {
-      "id": "simples-mei-reenquadramento-excesso-receita-2027",
-      "data": "2026-12-18",
-      "cat": "Simples e ISS",
-      "orgao": "CGSN · Receita Federal",
-      "titulo": "MEI desenquadrado por excesso de receita em 2026 (até R$ 110 mil) poderá voltar ao SIMEI em janeiro",
-      "resumo": "Com base na LC 238/2026 e na Portaria Conjunta RFB/PGFN 740/2026, quem comunicou excesso de receita de até 20% volta automaticamente a ser MEI em 1/1/2027. Quem passou de 20%, dentro do teto de R$ 110 mil, precisa pedir o reenquadramento no Portal do Simples de 4 a 29/1/2027. Desenquadramento de ofício por outro motivo fica de fora.",
-      "status": "Prazo de 4 a 29/1/2027",
-      "impacto": "medio",
-      "link": "https://www8.receita.fazenda.gov.br/SimplesNacional/Noticias/NoticiaCompleta.aspx?id=c89ad002-be81-401e-8b4f-9fdbd0879fd7"
     },
     {
       "id": "plp-321-2026-creditos-ibs-cbs-reciclaveis",
@@ -411,14 +378,14 @@ window.PAINEL = {
     },
     {
       "id": "plp-80-2026-afrmm-norte-nordeste",
-      "data": "2026-12-18",
-      "cat": "Congresso",
-      "orgao": "Senado Federal",
-      "titulo": "PLP 80/2026 vai à sanção: frete por cabotagem com origem ou destino no Norte e Nordeste segue sem AFRMM até 2032",
-      "resumo": "Aprovado pelo Senado em 9/12 e enviado à sanção em 18/12. Prorroga até janeiro de 2032 a não incidência do AFRMM na cabotagem e na navegação fluvial e lacustre com origem ou destino em porto do Norte ou do Nordeste, o que alcança os portos do Ceará. O prazo de sanção vai até 11/1/2027.",
-      "status": "Aguardando sanção (prazo até 11/1/2027)",
+      "data": "2026-12-31",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "LC 243/2026 prorroga até 8/1/2032 a não incidência do AFRMM em fretes com origem ou destino no Norte e Nordeste",
+      "resumo": "Sancionado o PLP 80/2026. A lei complementar altera a Lei 14.301/2022 e mantém fora do AFRMM, até 8/1/2032, a cabotagem e a navegação fluvial e lacustre com origem ou destino em porto do Norte ou do Nordeste, o que alcança os portos do Ceará. Substitui a prorrogação curta, até 8/1/2027, dada pela Lei 15.599.",
+      "status": "Sancionada (DOU de 31/12); em vigor",
       "impacto": "medio",
-      "link": "https://www25.senado.leg.br/web/atividade/materias/-/materia/175516"
+      "link": "https://www.in.gov.br/web/dou/-/lei-complementar-n-243-de-30-de-dezembro-de-2026-753660789"
     },
     {
       "id": "nfse-nt-011-2026-nfse-digi-plataformas",
@@ -524,11 +491,11 @@ window.PAINEL = {
       "data": "2026-12-16",
       "cat": "Receita Federal",
       "orgao": "Receita Federal",
-      "titulo": "IN RFB 2.356/2026: retenção na fonte fica só com IRRF e CSLL a partir de 1/1/2027, sem PIS/Cofins",
-      "resumo": "Publicada em edição extra do DOU de 16/12, consolida as regras de retenção e revoga 20 instruções normativas. Entre empresas, a retenção de contribuições cai de 4,65% para 1% (só CSLL). Nos pagamentos de órgãos federais, passa a 2,2% (bens) ou 5,8% (serviços em geral). As informações vão na EFD-Reinf e na DCTFWeb. Exige ajuste de sistemas.",
-      "status": "Publicada; em vigor em 1/1/2027",
+      "titulo": "IN RFB 2.356/2026: retenção na fonte só com IRRF e CSLL, sem PIS/Cofins, fica para 1/3/2027 (IN RFB 2.359)",
+      "resumo": "A IN RFB 2.359, publicada em edição extra do DOU de 30/12, adiou de 1/1 para 1/3/2027 a entrada em vigor da IN 2.356, por causa do acordo homologado no STF. Até lá seguem as regras atuais de retenção. Depois, entre empresas, a retenção de contribuições cai de 4,65% para 1% (só CSLL); órgãos federais retêm 2,2% (bens) ou 5,8% (serviços).",
+      "status": "Vigência adiada para 1/3/2027 pela IN RFB 2.359 (DOU extra de 30/12)",
       "impacto": "alto",
-      "link": "https://www.contabeis.com.br/noticias/81924/retencao-na-fonte-mudancas-em-irrf-e-csll-comecam-em-2027/"
+      "link": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.359-de-30-de-dezembro-de-2026-753415409"
     },
     {
       "id": "ce-alece-ipva-apps-itcmd-devedor-contumaz",
@@ -562,17 +529,6 @@ window.PAINEL = {
       "status": "Aguardando sanção",
       "impacto": "medio",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-torna-permanente-incentivo-fiscal-a-industria-da-reciclagem"
-    },
-    {
-      "id": "stf-adis-jornada-6x1-cronograma",
-      "data": "2026-12-15",
-      "cat": "Previdenciário",
-      "orgao": "STF · Plenário virtual",
-      "titulo": "STF mantém o início da transição da jornada 6x1 em 16/12 e flexibiliza regras do período (EC 141/2026)",
-      "resumo": "O plenário virtual encerrou em 15/12 o julgamento das ações de confederações empresariais: só dois ministros votaram pelo adiamento, e sete seguiram por inteiro o relator, Flávio Dino. Desde 16/12 valem 42 horas semanais em cinco dias, que podem ter até 8h24 sem hora extra. Há 90 dias para renegociar acordos coletivos.",
-      "status": "Julgado",
-      "impacto": "alto",
-      "link": "https://conjur.com.br/2026-dez-15/embarg-stf-forma-maioria-para-manter-cronograma-que-reduz-jornada-6x1/"
     },
     {
       "id": "cgibs-ato-conjunto-15-2026",
@@ -652,17 +608,6 @@ window.PAINEL = {
       "link": "https://www.gov.br/esocial/pt-br/noticias/fim-da-escala-6x1-empregadores-devem-informar-as-mudancas-nas-jornadas-de-trabalho-no-esocial-ate-15-de-janeiro"
     },
     {
-      "id": "rfb-editais-transacao-9-10-2026",
-      "data": "2026-11-03",
-      "cat": "Receita Federal",
-      "orgao": "Receita Federal",
-      "titulo": "Editais de Transação RFB 9 e 10/2026: adesão para débitos em discussão administrativa termina em 30/12",
-      "resumo": "A Receita prorrogou até 30/12/2026 a adesão aos dois editais de julho. O nº 9 (contencioso de até R$ 50 milhões) dá desconto sobre multas, juros e encargos conforme a capacidade de pagamento. O nº 10 (pequeno valor, até 60 salários mínimos) vale para pessoa física, MEI, ME e EPP. Encerram às 23h59 e às 20h59, respectivamente.",
-      "status": "Adesão termina hoje, 30/12 (às 23h59 e às 20h59)",
-      "impacto": "alto",
-      "link": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-prorroga-prazo-para-adesao-a-editais-de-transacao-tributaria-ate-30-de-dezembro"
-    },
-    {
       "id": "pgfn-editais-pgdau-6-10-2026",
       "data": "2026-10-01",
       "cat": "PGFN",
@@ -675,38 +620,6 @@ window.PAINEL = {
     }
   ],
   "prazos": [
-    {
-      "data": "2026-12-30",
-      "txt": "PGFN: último dia para pagar as guias de dezembro (DARF, DAS, DAE e GPS); em 31/12 não há adesão a editais, parcelamento nem emissão de guias"
-    },
-    {
-      "data": "2026-12-30",
-      "txt": "Adesão aos Editais de Transação RFB 9 e 10/2026 (contencioso administrativo): até 23h59 e 20h59"
-    },
-    {
-      "data": "2026-12-30",
-      "txt": "Refis 2026 do Ceará: pagamento da 1ª parcela ou cota única"
-    },
-    {
-      "data": "2026-12-30",
-      "txt": "Novo Regimento Interno da Receita Federal passa a produzir efeitos (Portaria MF 3.709)"
-    },
-    {
-      "data": "2026-12-30",
-      "txt": "Pagamento do lote residual de restituição do IRPF 2026 (consulta a partir de 22/12)"
-    },
-    {
-      "data": "2026-12-30",
-      "txt": "Lucro Real: destinação de parte do IRPJ a fundos da criança e do idoso até o último expediente bancário de dezembro"
-    },
-    {
-      "data": "2026-12-31",
-      "txt": "Data-base do valor de mercado de imóveis para o redutor de ajuste (AC 11/2026)"
-    },
-    {
-      "data": "2026-12-31",
-      "txt": "Fim da redução de PIS/Cofins e Cide sobre gasolina e etanol (Decreto 13.200)"
-    },
     {
       "data": "2026-12-31",
       "txt": "Bancos: opção pelo crédito de perdas com inadimplência (Lei 15.588)"
@@ -722,10 +635,6 @@ window.PAINEL = {
     {
       "data": "2027-01-01",
       "txt": "IRRF de 5% sobre LCI, LCA, CRI, CRA e LIG emitidos a partir desta data (Lei 15.588)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Retenção na fonte: sai PIS/Cofins e fica 1% de CSLL entre empresas (IN RFB 2.356) (data a confirmar após o adiamento para 1/3/2027 homologado no STF)"
     },
     {
       "data": "2027-01-01",
@@ -768,6 +677,10 @@ window.PAINEL = {
       "txt": "Receitanet: transmissão de arquivos suspensa da 0h de 1/1 às 8h de 4/1/2027, para manutenção (aviso da Receita de 30/12)"
     },
     {
+      "data": "2027-01-01",
+      "txt": "Obras de pessoa física: regularização passa a ser feita sem o fator de ajuste (IN RFB 2.349)"
+    },
+    {
       "data": "2027-01-04",
       "txt": "NF-e e NFC-e: implantação da tabela cClassTrib v1.80 (Informe Técnico 2025.002)"
     },
@@ -784,16 +697,12 @@ window.PAINEL = {
       "txt": "Portaria PGFN 3.603 entra em vigor (aprox.)"
     },
     {
-      "data": "2027-01-08",
-      "txt": "AFRMM: termina a não incidência nos fretes do Norte e Nordeste prevista na Lei 15.599, salvo sanção do PLP 80/2026"
-    },
-    {
       "data": "2027-01-10",
       "txt": "MEI: a partir desta data, conferir no Regularize a baixa das dívidas perdoadas (LC 238)"
     },
     {
       "data": "2027-01-11",
-      "txt": "Prazo de sanção do PLP 80/2026 (AFRMM no Norte e Nordeste) e do PL 1.361/2025 (incentivo à reciclagem)"
+      "txt": "Prazo de sanção do PL 1.361/2025 (incentivo à reciclagem)"
     },
     {
       "data": "2027-01-15",
@@ -840,6 +749,10 @@ window.PAINEL = {
       "txt": "MEI com excesso de receita acima de 20% (até R$ 110 mil): pedir reenquadramento no SIMEI, de 4 a 29/1"
     },
     {
+      "data": "2027-01-31",
+      "txt": "Fim da redução de PIS/Cofins e Cide sobre gasolina e etanol, prorrogada pelo Decreto 13.226"
+    },
+    {
       "data": "2027-02-01",
       "txt": "Nova API do PGDAS-D entra em operação (apuração de janeiro de 2027)"
     },
@@ -857,6 +770,10 @@ window.PAINEL = {
     },
     {
       "data": "2027-02-28",
+      "txt": "Imóveis: referência de 31/12/2026 para o valor de mercado do redutor de ajuste passa a 28/2/2027 (AC 11 e AC 30/2026, com exceções)"
+    },
+    {
+      "data": "2027-02-28",
       "txt": "Comerciais exportadoras: habilitação para a suspensão de CBS/IBS; CNPJ técnico: regularizar o cadastro (comunicado RFB/CGIBS)"
     },
     {
@@ -869,6 +786,10 @@ window.PAINEL = {
     },
     {
       "data": "2027-03-01",
+      "txt": "Retenção na fonte: sai PIS/Cofins e fica 1% de CSLL entre empresas (IN RFB 2.356, adiada pela IN RFB 2.359)"
+    },
+    {
+      "data": "2027-03-01",
       "txt": "Cashback da CBS: devolução vale para compras e serviços a partir de março (comunicado RFB/CGIBS de 23/12)"
     },
     {
@@ -878,6 +799,10 @@ window.PAINEL = {
     {
       "data": "2027-03-01",
       "txt": "NFS-e de locações, condomínios e bens imateriais e documentos do Simples fora do regime regular passam a ser obrigatórios (AC 27/2026)"
+    },
+    {
+      "data": "2027-03-01",
+      "txt": "Pessoa física contribuinte de IBS e CBS: inscrição no CNPJ passa a ser obrigatória (AC 30/2026)"
     },
     {
       "data": "2027-03-20",
@@ -922,6 +847,26 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2026-12-31",
+      "fonte": "migalhas.com.br",
+      "chamada": "Retrospectiva: as decisões tributárias do STF e do STJ que marcaram 2026"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "migalhas.com.br",
+      "chamada": "Pix em 2027: o que a Receita pode fiscalizar e quando há imposto a pagar"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "conjur.com.br",
+      "chamada": "ITCMD sobre quotas: artigo discute se a base a valor de mercado já vale nos estados"
+    },
+    {
+      "data": "2026-12-30",
+      "fonte": "conjur.com.br",
+      "chamada": "Sócio na execução fiscal: artigo aponta limites e cautelas para a inclusão"
+    },
+    {
       "data": "2026-12-30",
       "fonte": "reformatributaria.com",
       "chamada": "Balanço de dezembro: portal resume os 26 atos e portarias do Fisco sobre IBS e CBS"
@@ -933,18 +878,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-30",
-      "fonte": "conjur.com.br",
-      "chamada": "ITCMD e holdings familiares: artigo calcula o custo de antecipar a sucessão"
-    },
-    {
-      "data": "2026-12-30",
       "fonte": "reformatributaria.com",
       "chamada": "Recusa, perda e devolução de mercadoria: o que muda nas notas com o Ajuste SINIEF 49 em janeiro"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "migalhas.com.br",
-      "chamada": "JCP ou dividendos: artigo refaz a conta das holdings diante da reforma do consumo"
     },
     {
       "data": "2026-12-30",
@@ -955,16 +890,6 @@ window.PAINEL = {
       "data": "2026-12-30",
       "fonte": "conjur.com.br",
       "chamada": "Artigo questiona a cobrança de PIS e Cofins em janeiro e fevereiro após o adiamento da CBS"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "reformatributaria.com",
-      "chamada": "Advogados veem risco de litígio na largada da reforma e recomendam rever contratos"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "migalhas.com.br",
-      "chamada": "Aluguel em 2027: quando a pessoa física passa a dever IBS e CBS e precisa de CNPJ"
     },
     {
       "data": "2026-12-29",
