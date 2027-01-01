@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2027-01-01T16:08:00-03:00",
-  "proxima": "2027-01-01T17:40:00-03:00",
+  "atualizado": "2027-01-01T17:44:00-03:00",
+  "proxima": "2027-01-02T08:00:00-03:00",
   "itens": [
     {
       "id": "in-rfb-2360-2026-reducao-linear-beneficios-20",
@@ -939,14 +939,14 @@ window.PAINEL = {
       "chamada": "Agenda tributária de janeiro está disponível, com os vencimentos federais do mês"
     },
     {
-      "data": "2026-12-31",
-      "fonte": "conjur.com.br",
-      "chamada": "Procuradores da Fazenda preveem disputas sobre a transição e os regimes específicos da reforma"
+      "data": "2027-01-01",
+      "fonte": "contabeis.com.br",
+      "chamada": "Guia de janeiro: vencimentos, Simples só por competência e novos documentos fiscais"
     },
     {
       "data": "2026-12-31",
-      "fonte": "reformatributaria.com",
-      "chamada": "Receita e Comitê Gestor instalam o colegiado que vai uniformizar a leitura de CBS e IBS"
+      "fonte": "conjur.com.br",
+      "chamada": "Procuradores da Fazenda preveem disputas sobre a transição e os regimes específicos da reforma"
     },
     {
       "data": "2026-12-31",
@@ -969,9 +969,9 @@ window.PAINEL = {
       "chamada": "Artigo: compra de produtor rural em janeiro e fevereiro segue com crédito de PIS/Cofins"
     },
     {
-      "data": "2026-12-31",
-      "fonte": "migalhas.com.br",
-      "chamada": "Retrospectiva: as decisões tributárias do STF e do STJ que marcaram 2026"
+      "data": "2026-12-30",
+      "fonte": "reformatributaria.com",
+      "chamada": "Artigo: recusa e devolução de mercadoria têm regra nacional de nota fiscal desde 1/1"
     }
   ]
 };
