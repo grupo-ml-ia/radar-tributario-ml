@@ -1,7 +1,29 @@
 window.PAINEL = {
-  "atualizado": "2026-12-31T17:45:00-03:00",
-  "proxima": "2027-01-01T08:00:00-03:00",
+  "atualizado": "2027-01-01T08:15:00-03:00",
+  "proxima": "2027-01-01T10:00:00-03:00",
   "itens": [
+    {
+      "id": "in-rfb-2360-2026-reducao-linear-beneficios-20",
+      "data": "2026-12-31",
+      "cat": "Receita Federal",
+      "orgao": "Receita Federal",
+      "titulo": "IN RFB 2.360/2026 ajusta o corte linear de benefícios fiscais a 20%, com regra de transição no lucro presumido",
+      "resumo": "Adapta a IN 2.305/2025 ao corte de 20% nos benefícios federais (LC 224, alterada pela LC 239). No lucro presumido, o acréscimo na presunção vai a 20% sobre a receita acima do limite; no 1º trimestre de 2027, a CSLL usa 10% em janeiro e fevereiro e 20% em março. Prouni, CPRB, informática e Lei Rouanet ficam fora do corte.",
+      "status": "Publicada (DOU extra de 31/12); efeitos em 1/1/2027 e, para tributos sujeitos à noventena, em 1/3/2027",
+      "impacto": "alto",
+      "link": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.360-de-30-de-dezembro-de-2026-753682761"
+    },
+    {
+      "id": "portarias-conjuntas-mf-cgibs-19-20-2026-medicamentos-defensivos",
+      "data": "2026-12-31",
+      "cat": "CGIBS",
+      "orgao": "Ministério da Fazenda + CGIBS",
+      "titulo": "Portarias MF/CGIBS 19 e 20/2026: 875 medicamentos com alíquota zero de CBS e IBS e insumos de defensivos",
+      "resumo": "A nº 20 divulga os medicamentos com alíquota zero de CBS e IBS, por princípio ativo, NCM e registro: 875 itens, sobretudo de oncologia, doenças raras e cardiovasculares, além de vacinas, diabetes, HIV e Farmácia Popular. A nº 19 revisa a lista de insumos de defensivos agropecuários com redução de 60%, agora com 116 itens.",
+      "status": "Publicadas (DOU extra de 31/12); em vigor",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/portaria-conjunta-mf/cgibs-n-20-de-31-de-dezembro-de-2026-753683411"
+    },
     {
       "id": "rfb-portarias-776-778-779-780-2026-jurisdicao-unidades",
       "data": "2026-12-31",
@@ -119,7 +141,7 @@ window.PAINEL = {
       "orgao": "Receita Federal",
       "titulo": "IN RFB 2.349/2026 extingue o fator de ajuste na regularização de obra de pessoa física a partir de 1/1/2027",
       "resumo": "A norma revoga o art. 33 e dispositivos correlatos da IN RFB 2.021/2021. O fator de ajuste dispensava a contribuição residual da obra quando a remuneração declarada atingia percentuais mínimos; a Receita aponta uso indevido, com MEI e autônomos no lugar de empregados. A isenção das obras de até 70 m² continua.",
-      "status": "Publicada (DOU extra de 30/12); explicada pela Receita em 31/12; em vigor em 1/1/2027",
+      "status": "Publicada (DOU extra de 30/12); explicada pela Receita em 31/12; em vigor desde 1/1/2027",
       "impacto": "medio",
       "link": "https://www.in.gov.br/web/dou/-/instrucao-normativa-rfb-n-2.349-de-10-de-novembro-de-2026-753412338"
     },
@@ -295,7 +317,7 @@ window.PAINEL = {
       "orgao": "Presidência da República",
       "titulo": "Decreto 13.213/2026 regulamenta o salário-paternidade: empresa paga e é reembolsada, com 10 dias em 2027",
       "resumo": "Altera o Regulamento da Previdência Social para incluir o salário-paternidade: 10 dias a partir de 1/1/2027, 15 em 2028 e 20 em 2029. A empresa paga o benefício ao empregado e tem direito ao reembolso, em condições a serem fixadas pela Receita Federal. O valor integra o salário de contribuição para a contribuição do segurado.",
-      "status": "Publicado (DOU extra de 23/12); em vigor em 1/1/2027",
+      "status": "Publicado (DOU extra de 23/12); em vigor desde 1/1/2027",
       "impacto": "alto",
       "link": "https://www.in.gov.br/web/dou/-/decreto-n-13.213-de-23-de-dezembro-de-2026-752381433"
     },
@@ -676,18 +698,6 @@ window.PAINEL = {
   ],
   "prazos": [
     {
-      "data": "2026-12-31",
-      "txt": "Bancos: opção pelo crédito de perdas com inadimplência (Lei 15.588)"
-    },
-    {
-      "data": "2026-12-31",
-      "txt": "e-BEF: confirmação anual dos beneficiários finais por quem já estava obrigado em 2026 (IN RFB 2.290/2025)"
-    },
-    {
-      "data": "2026-12-31",
-      "txt": "Comerciais exportadoras: certificação OEA obtida até esta data garante a habilitação automática à suspensão de IBS/CBS de 1/1 a 31/3/2027"
-    },
-    {
       "data": "2027-01-01",
       "txt": "IRRF de 5% sobre LCI, LCA, CRI, CRA e LIG emitidos a partir desta data (Lei 15.588)"
     },
@@ -734,6 +744,10 @@ window.PAINEL = {
     {
       "data": "2027-01-01",
       "txt": "Obras de pessoa física: regularização passa a ser feita sem o fator de ajuste (IN RFB 2.349)"
+    },
+    {
+      "data": "2027-01-01",
+      "txt": "Corte linear de 20% nos benefícios fiscais federais passa a valer para tributos sem noventena, como o IRPJ (IN RFB 2.360)"
     },
     {
       "data": "2027-01-04",
@@ -860,6 +874,10 @@ window.PAINEL = {
       "txt": "Pessoa física contribuinte de IBS e CBS: inscrição no CNPJ passa a ser obrigatória (AC 30/2026)"
     },
     {
+      "data": "2027-03-01",
+      "txt": "Corte linear de 20% nos benefícios fiscais alcança os tributos sujeitos à noventena, como a CSLL (IN RFB 2.360)"
+    },
+    {
       "data": "2027-03-20",
       "txt": "Dirbi de janeiro de 2027, já com os 38 novos itens e a CBS (IN RFB 2.353)"
     },
@@ -907,8 +925,28 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-31",
+      "fonte": "conjur.com.br",
+      "chamada": "Procuradores da Fazenda preveem disputas sobre a transição e os regimes específicos da reforma"
+    },
+    {
+      "data": "2026-12-31",
       "fonte": "reformatributaria.com",
-      "chamada": "Portal detalha o ato que ajusta as datas da reforma ao adiamento para março"
+      "chamada": "Receita e Comitê Gestor instalam o colegiado que vai uniformizar a leitura de CBS e IBS"
+    },
+    {
+      "data": "2026-12-31",
+      "fonte": "conjur.com.br",
+      "chamada": "Contrato de primeiro emprego já está valendo, com encargos menores na contratação de jovens"
+    },
+    {
+      "data": "2026-12-31",
+      "fonte": "contabeis.com.br",
+      "chamada": "Simples: tabelas atuais valem até fevereiro, mas o regime de caixa termina em janeiro"
+    },
+    {
+      "data": "2026-12-31",
+      "fonte": "contabeis.com.br",
+      "chamada": "MEI em 2027: portal reúne o que muda para o microempreendedor no novo ano"
     },
     {
       "data": "2026-12-31",
@@ -922,38 +960,18 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-31",
-      "fonte": "contabeis.com.br",
-      "chamada": "Último dia do ano: portal lista as obrigações que ainda vencem, como a DOI"
-    },
-    {
-      "data": "2026-12-31",
       "fonte": "migalhas.com.br",
       "chamada": "Retrospectiva: as decisões tributárias do STF e do STJ que marcaram 2026"
     },
     {
       "data": "2026-12-30",
-      "fonte": "conjur.com.br",
-      "chamada": "ITCMD sobre quotas: artigo discute se a base a valor de mercado já vale nos estados"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "migalhas.com.br",
-      "chamada": "Pix em 2027: o que a Receita pode fiscalizar e quando há imposto a pagar"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "conjur.com.br",
-      "chamada": "STJ: venda de participação societária no lucro presumido tem presunção de 32% no IRPJ e na CSLL"
+      "fonte": "reformatributaria.com",
+      "chamada": "Advogados veem risco de mais contencioso na estreia da reforma tributária em 2027"
     },
     {
       "data": "2026-12-30",
       "fonte": "reformatributaria.com",
-      "chamada": "Recusa, perda e devolução de mercadoria: o que muda nas notas com o Ajuste SINIEF 49 em janeiro"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "fenacon.org.br",
-      "chamada": "Fenacon e CFC pedem à Receita e ao Comitê Gestor ajustes nas normas após o adiamento"
+      "chamada": "Balanço: o que dizem os 26 atos e portarias de IBS e CBS publicados pelo Fisco em dezembro"
     }
   ]
 };
