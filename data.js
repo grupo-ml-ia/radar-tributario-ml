@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2027-01-01T10:10:00-03:00",
-  "proxima": "2027-01-01T13:30:00-03:00",
+  "atualizado": "2027-01-01T13:38:00-03:00",
+  "proxima": "2027-01-01T16:00:00-03:00",
   "itens": [
     {
       "id": "in-rfb-2360-2026-reducao-linear-beneficios-20",
@@ -924,9 +924,19 @@ window.PAINEL = {
   ],
   "portais": [
     {
-      "data": "2026-12-31",
+      "data": "2027-01-01",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo questiona se acordo homologado no STF poderia adiar regras constitucionais da reforma"
+    },
+    {
+      "data": "2027-01-01",
+      "fonte": "migalhas.com.br",
+      "chamada": "Custas do STJ já seguem o novo modelo; tribunal oferece calculadora para emitir a guia"
+    },
+    {
+      "data": "2027-01-01",
       "fonte": "contabeis.com.br",
-      "chamada": "Simples no regime de caixa: vendas de 2026 ainda não recebidas entram na apuração de dezembro"
+      "chamada": "Agenda tributária de janeiro está disponível, com os vencimentos federais do mês"
     },
     {
       "data": "2026-12-31",
@@ -962,16 +972,6 @@ window.PAINEL = {
       "data": "2026-12-31",
       "fonte": "migalhas.com.br",
       "chamada": "Retrospectiva: as decisões tributárias do STF e do STJ que marcaram 2026"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "reformatributaria.com",
-      "chamada": "Balanço: o que dizem os 26 atos e portarias de IBS e CBS publicados pelo Fisco em dezembro"
-    },
-    {
-      "data": "2026-12-29",
-      "fonte": "fenacon.org.br",
-      "chamada": "Fenacon e CFC pedem ajustes nas normas depois do adiamento da reforma para março"
     }
   ]
 };
