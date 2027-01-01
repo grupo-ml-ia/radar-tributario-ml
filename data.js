@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2027-01-01T08:15:00-03:00",
-  "proxima": "2027-01-01T10:00:00-03:00",
+  "atualizado": "2027-01-01T10:10:00-03:00",
+  "proxima": "2027-01-01T13:30:00-03:00",
   "itens": [
     {
       "id": "in-rfb-2360-2026-reducao-linear-beneficios-20",
@@ -925,6 +925,11 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2026-12-31",
+      "fonte": "contabeis.com.br",
+      "chamada": "Simples no regime de caixa: vendas de 2026 ainda não recebidas entram na apuração de dezembro"
+    },
+    {
+      "data": "2026-12-31",
       "fonte": "conjur.com.br",
       "chamada": "Procuradores da Fazenda preveem disputas sobre a transição e os regimes específicos da reforma"
     },
@@ -945,11 +950,6 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-31",
-      "fonte": "contabeis.com.br",
-      "chamada": "MEI em 2027: portal reúne o que muda para o microempreendedor no novo ano"
-    },
-    {
-      "data": "2026-12-31",
       "fonte": "reformatributaria.com",
       "chamada": "PGFN põe em consulta pública o selo que dará vantagens a quem mantém as dívidas em dia"
     },
@@ -966,12 +966,12 @@ window.PAINEL = {
     {
       "data": "2026-12-30",
       "fonte": "reformatributaria.com",
-      "chamada": "Advogados veem risco de mais contencioso na estreia da reforma tributária em 2027"
+      "chamada": "Balanço: o que dizem os 26 atos e portarias de IBS e CBS publicados pelo Fisco em dezembro"
     },
     {
-      "data": "2026-12-30",
-      "fonte": "reformatributaria.com",
-      "chamada": "Balanço: o que dizem os 26 atos e portarias de IBS e CBS publicados pelo Fisco em dezembro"
+      "data": "2026-12-29",
+      "fonte": "fenacon.org.br",
+      "chamada": "Fenacon e CFC pedem ajustes nas normas depois do adiamento da reforma para março"
     }
   ]
 };
