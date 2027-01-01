@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2027-01-01T13:38:00-03:00",
-  "proxima": "2027-01-01T16:00:00-03:00",
+  "atualizado": "2027-01-01T16:08:00-03:00",
+  "proxima": "2027-01-01T17:40:00-03:00",
   "itens": [
     {
       "id": "in-rfb-2360-2026-reducao-linear-beneficios-20",
