@@ -1,7 +1,40 @@
 window.PAINEL = {
-  "atualizado": "2027-01-02T10:08:00-03:00",
-  "proxima": "2027-01-02T13:30:00-03:00",
+  "atualizado": "2027-01-02T13:40:00-03:00",
+  "proxima": "2027-01-02T16:00:00-03:00",
   "itens": [
+    {
+      "id": "decreto-13219-2026-salario-minimo-2027",
+      "data": "2026-12-23",
+      "cat": "Previdenciário",
+      "orgao": "Presidência da República",
+      "titulo": "Decreto 13.219/2026 fixa o salário mínimo em R$ 1.743 desde 1/1/2027, piso das contribuições ao INSS",
+      "resumo": "O mínimo mensal passa a R$ 1.743,00 (R$ 58,10 por dia e R$ 8,30 por hora; R$ 8,72 por hora a partir de 16/12/2027, com o divisor 200). O valor é o piso do salário de contribuição e eleva a parcela previdenciária do MEI, de 5% do mínimo, a R$ 87,15. As faixas e o teto do INSS dependem da portaria anual.",
+      "status": "Publicado (DOU extra de 23/12); em vigor desde 1/1/2027",
+      "impacto": "medio",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
+    },
+    {
+      "id": "mp-1412-2026-etanol-subvencao-dados-fiscais-anp",
+      "data": "2026-12-31",
+      "cat": "Leis e decretos",
+      "orgao": "Presidência da República",
+      "titulo": "MP 1.412/2026: Receita enviará à ANP notas fiscais de venda de etanol para o rateio da subvenção",
+      "resumo": "Altera a LC 235/2026 para definir a apuração e o rateio da subvenção aos produtores de etanol hidratado habilitados pela ANP. A Receita deve fornecer à agência, em até 30 dias do pedido, dados e documentos fiscais das vendas, inclusive chaves das NF-e, e o sigilo fiscal passa a obrigar também a ANP.",
+      "status": "Publicada (DOU de 31/12); em vigor; em tramitação no Congresso",
+      "impacto": "baixo",
+      "link": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1412.htm"
+    },
+    {
+      "id": "portaria-pgfn-mf-3866-2026-partes-relacionadas",
+      "data": "2026-12-31",
+      "cat": "PGFN",
+      "orgao": "PGFN",
+      "titulo": "Portaria PGFN/MF 3.866/2026 cria regras para o atendimento de autoridades, ex-autoridades e seus representantes",
+      "resumo": "Trata como partes relacionadas políticos com mandato, ministros, dirigentes e membros da AGU, quem ocupou esses postos nos últimos cinco anos e seus advogados e contadores. A condição deve ser autodeclarada ao pedir atendimento ou protocolar requerimento; o processo é sinalizado e a reunião exige ao menos dois procuradores.",
+      "status": "Publicada (DOU extra de 31/12); entra em vigor 30 dias após a publicação",
+      "impacto": "medio",
+      "link": "https://www.in.gov.br/web/dou/-/portaria-pgfn/mf-n-3.866-de-29-de-dezembro-de-2026-753682998"
+    },
     {
       "id": "in-rfb-2360-2026-reducao-linear-beneficios-20",
       "data": "2026-12-31",
@@ -770,6 +803,10 @@ window.PAINEL = {
       "txt": "MEI com excesso de receita acima de 20% (até R$ 110 mil): pedir reenquadramento no SIMEI, de 4 a 29/1"
     },
     {
+      "data": "2027-01-30",
+      "txt": "Portaria PGFN/MF 3.866 entra em vigor: autodeclaração de parte relacionada nos atendimentos da PGFN"
+    },
+    {
       "data": "2027-01-31",
       "txt": "Fim da redução de PIS/Cofins e Cide sobre gasolina e etanol, prorrogada pelo Decreto 13.226"
     },
@@ -886,6 +923,16 @@ window.PAINEL = {
       "chamada": "Artigo defende a arbitragem tributária para prevenir litígios ainda na fase de fiscalização"
     },
     {
+      "data": "2027-01-02",
+      "fonte": "conjur.com.br",
+      "chamada": "TJ-SP anula ITBI lançado antes do registro do imóvel integralizado ao capital social"
+    },
+    {
+      "data": "2027-01-02",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo vê risco de litígio na habilitação ao fundo que compensa benefícios de ICMS"
+    },
+    {
       "data": "2027-01-01",
       "fonte": "conjur.com.br",
       "chamada": "Artigo questiona se acordo homologado no STF poderia adiar regras constitucionais da reforma"
@@ -901,29 +948,19 @@ window.PAINEL = {
       "chamada": "Guia de janeiro: vencimentos, Simples só por competência e novos documentos fiscais"
     },
     {
+      "data": "2027-01-01",
+      "fonte": "reformatributaria.com",
+      "chamada": "Transação com PGFN e Receita reduz a dívida do Pão de Açúcar de R$ 10,2 bi para R$ 4 bi"
+    },
+    {
       "data": "2026-12-31",
       "fonte": "conjur.com.br",
       "chamada": "Procuradores da Fazenda preveem disputas sobre a transição e os regimes específicos da reforma"
     },
     {
       "data": "2026-12-31",
-      "fonte": "conjur.com.br",
-      "chamada": "Contrato de primeiro emprego já está valendo, com encargos menores na contratação de jovens"
-    },
-    {
-      "data": "2026-12-31",
       "fonte": "contabeis.com.br",
       "chamada": "Simples: tabelas atuais valem até fevereiro, mas o regime de caixa termina em janeiro"
-    },
-    {
-      "data": "2026-12-31",
-      "fonte": "reformatributaria.com",
-      "chamada": "PGFN põe em consulta pública o selo que dará vantagens a quem mantém as dívidas em dia"
-    },
-    {
-      "data": "2026-12-31",
-      "fonte": "conjur.com.br",
-      "chamada": "Artigo: compra de produtor rural em janeiro e fevereiro segue com crédito de PIS/Cofins"
     }
   ]
 };
