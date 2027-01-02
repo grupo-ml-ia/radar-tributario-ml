@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2027-01-02T08:12:00-03:00",
-  "proxima": "2027-01-02T10:00:00-03:00",
+  "atualizado": "2027-01-02T10:08:00-03:00",
+  "proxima": "2027-01-02T13:30:00-03:00",
   "itens": [
     {
       "id": "in-rfb-2360-2026-reducao-linear-beneficios-20",
@@ -877,6 +877,11 @@ window.PAINEL = {
   "portais": [
     {
       "data": "2027-01-02",
+      "fonte": "contabeis.com.br",
+      "chamada": "FGTS: primeira liberação do saque-aniversário de 2027 sai na segunda-feira, dia 4"
+    },
+    {
+      "data": "2027-01-02",
       "fonte": "conjur.com.br",
       "chamada": "Artigo defende a arbitragem tributária para prevenir litígios ainda na fase de fiscalização"
     },
@@ -919,11 +924,6 @@ window.PAINEL = {
       "data": "2026-12-31",
       "fonte": "conjur.com.br",
       "chamada": "Artigo: compra de produtor rural em janeiro e fevereiro segue com crédito de PIS/Cofins"
-    },
-    {
-      "data": "2026-12-30",
-      "fonte": "migalhas.com.br",
-      "chamada": "Pix em 2027: receber por Pix não gera imposto por si só; conta a origem do dinheiro"
     }
   ]
 };
