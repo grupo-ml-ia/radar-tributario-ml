@@ -1,6 +1,6 @@
 window.PAINEL = {
-  "atualizado": "2027-01-01T17:44:00-03:00",
-  "proxima": "2027-01-02T08:00:00-03:00",
+  "atualizado": "2027-01-02T08:12:00-03:00",
+  "proxima": "2027-01-02T10:00:00-03:00",
   "itens": [
     {
       "id": "in-rfb-2360-2026-reducao-linear-beneficios-20",
@@ -698,56 +698,8 @@ window.PAINEL = {
   ],
   "prazos": [
     {
-      "data": "2027-01-01",
-      "txt": "IRRF de 5% sobre LCI, LCA, CRI, CRA e LIG emitidos a partir desta data (Lei 15.588)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Fomento cultural: recursos ficam sem IRPJ/CSLL e fora da receita bruta do Simples (LC 242)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "MEI: PGFN e Receita começam a baixar automaticamente as dívidas previdenciárias vencidas até 13/10/2026 (LC 238)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Licença-paternidade passa de 5 para 10 dias, com salário-paternidade pago pela empresa e reembolsado (Lei 15.371 e Decreto 13.213)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "STJ: custas do recurso especial passam a 2% do valor da causa, de R$ 1.325,45 a R$ 107.332,80 (Resolução STJ/GP 52/2026)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Receita: novos limites para classificar maiores contribuintes (Portaria RFB 773)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Notas fiscais: destaque de teste com CBS de 10,4% e IBS de 0,1%, sem recolhimento até 28/2 (comunicado RFB/CGIBS)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "eSocial: licença-paternidade entra na relação de motivos de afastamento (Portaria MTE 2.246)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Salário mínimo passa a R$ 1.743 (Decreto 13.219)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Imposto de exportação de 12% sobre petróleo bruto: começa a prorrogação de 60 dias (Resolução Gecex 1.012)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Receitanet: transmissão de arquivos suspensa da 0h de 1/1 às 8h de 4/1/2027, para manutenção (aviso da Receita de 30/12)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Obras de pessoa física: regularização passa a ser feita sem o fator de ajuste (IN RFB 2.349)"
-    },
-    {
-      "data": "2027-01-01",
-      "txt": "Corte linear de 20% nos benefícios fiscais federais passa a valer para tributos sem noventena, como o IRPJ (IN RFB 2.360)"
+      "data": "2027-01-04",
+      "txt": "Receitanet volta a receber arquivos às 8h, após a manutenção iniciada em 1/1 (aviso da Receita de 30/12)"
     },
     {
       "data": "2027-01-04",
@@ -924,6 +876,11 @@ window.PAINEL = {
   ],
   "portais": [
     {
+      "data": "2027-01-02",
+      "fonte": "conjur.com.br",
+      "chamada": "Artigo defende a arbitragem tributária para prevenir litígios ainda na fase de fiscalização"
+    },
+    {
       "data": "2027-01-01",
       "fonte": "conjur.com.br",
       "chamada": "Artigo questiona se acordo homologado no STF poderia adiar regras constitucionais da reforma"
@@ -932,11 +889,6 @@ window.PAINEL = {
       "data": "2027-01-01",
       "fonte": "migalhas.com.br",
       "chamada": "Custas do STJ já seguem o novo modelo; tribunal oferece calculadora para emitir a guia"
-    },
-    {
-      "data": "2027-01-01",
-      "fonte": "contabeis.com.br",
-      "chamada": "Agenda tributária de janeiro está disponível, com os vencimentos federais do mês"
     },
     {
       "data": "2027-01-01",
@@ -970,8 +922,8 @@ window.PAINEL = {
     },
     {
       "data": "2026-12-30",
-      "fonte": "reformatributaria.com",
-      "chamada": "Artigo: recusa e devolução de mercadoria têm regra nacional de nota fiscal desde 1/1"
+      "fonte": "migalhas.com.br",
+      "chamada": "Pix em 2027: receber por Pix não gera imposto por si só; conta a origem do dinheiro"
     }
   ]
 };
